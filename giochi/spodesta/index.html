@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spodesta | Genova mApp</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+  <div class="topbar-left">
+<a class="icon-btn" href="../../index.html?home=giochi" title="Torna ai Giochi di Genova mApp" aria-label="Torna ai Giochi di Genova mApp">
+  <img class="icon-img" src="./assets/back-128.png" alt="" aria-hidden="true">
+</a>
+  </div>
+
+<div class="brand">
+  <img class="brand-logo" src="./assets/spodesta-title.svg" alt="sPodestà — Doria VS Fieschi">
+  <span class="sr-only">sPodestà — Doria VS Fieschi</span>
+</div>
+
+
+  <div class="topbar-actions">
+    <button id="btnNew" class="btn btn-secondary" type="button" title="Nuova partita" aria-label="Nuova partita">⟲</button>
+    <button id="btnRules" class="btn btn-secondary" type="button" title="Istruzioni" aria-label="Istruzioni">?</button>
+  </div>
+</header>
+
+
+  <main class="layout">
+    <!-- Setup -->
+    <section id="setup" class="card setup">
+      <div class="card-title">Impostazioni partita</div>
+
+      <div class="grid2">
+        <label class="field">
+          <span>Modalità</span>
+          <select id="mode">
+            <option value="pvp">Umano vs Umano (stesso schermo)</option>
+            <option value="cpu" selected>Umano vs Computer</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Giocatore 1</span>
+          <select id="factionP0">
+            <option value="DORIA" selected>Doria</option>
+            <option value="FIESCHI">Fieschi</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Giocatore 2</span>
+          <select id="factionP1">
+            <option value="FIESCHI" selected>Fieschi</option>
+            <option value="DORIA">Doria</option>
+          </select>
+        </label>
+
+        <div class="field">
+          <span>&nbsp;</span>
+          <button id="btnStart" class="btn btn-primary" type="button">Inizia</button>
+        </div>
+      </div>
+
+      <div class="hint">
+        Gioco: nel tuo mazzo (Doria o Fieschi) hai 40 carte suddivise nelle 3 categorie Soldati (da 1 a 15 punti), Nobili (da 16 a 30 punti), Eventi (da 10 a 19 punti). Regole: si inizia con 3 carte a testa, si tira una carta (eccezione per Nobili) e vince la mano più alta (a parità di punti vince la DIFESA). Carte speciali: le carte Nobili possono essere tirate assieme a una carta Soldati (se in possesso in mano). Se uno dei due mazzi finisce, la partita termina. Vince chi ha accumulato più punti.
+      </div>
+    </section>
+
+    <!-- Game -->
+    <section id="game" class="game" hidden>
+      <section class="status-pane card">
+        <div class="status-row">
+          <div>
+            <div class="status-label">Turno</div>
+            <div id="turnLabel" class="status-value">—</div>
+          </div>
+          <div>
+            <div class="status-label">Attacca</div>
+            <div id="attackerLabel" class="status-value">—</div>
+          </div>
+          <div>
+            <div class="status-label">Fase</div>
+            <div id="phaseLabel" class="status-value">—</div>
+          </div>
+          <div>
+            <div class="status-label">Prese</div>
+            <div id="scoreLabel" class="status-value">—</div>
+          </div>
+        </div>
+      
+        <div class="status-legend" aria-label="Legenda valori carte">
+          <span class="legend-chip" title="Soldati: valori da 1 a 15"><span class="legend-ico" aria-hidden="true">🛡</span><span class="legend-name">Soldati</span><span class="legend-range">1–15</span></span>
+          <span class="legend-chip" title="Eventi: valori da 10 a 19"><span class="legend-ico" aria-hidden="true">📜</span><span class="legend-name">Eventi</span><span class="legend-range">10–19</span></span>
+          <span class="legend-chip" title="Nobili: valori da 16 a 30"><span class="legend-ico" aria-hidden="true">👑</span><span class="legend-name">Nobili</span><span class="legend-range">16–30</span></span>
+        </div>
+
+      </section>
+
+      <section class="table">
+        <!-- Tavolo unico -->
+        <section class="table-card card" aria-label="Tavolo">
+          <div class="card-title">Tavolo</div>
+
+          <div class="game-table" id="gameTable">
+
+<div class="table-status table-status--panel" aria-label="Stato partita">
+  <div class="ts-row">
+    <div class="ts-k">Turno</div>
+    <div id="tableTurnLabel" class="ts-v">—</div>
+  </div>
+  <div class="ts-row">
+    <div class="ts-k">Attacca</div>
+    <div id="tableAttackerLabel" class="ts-v">—</div>
+  </div>
+</div>
+
+
+
+            <!-- 1) Giocatore 2 / Computer -->
+            <div class="lane lane-cpu-hand">
+              <div class="lane-head">
+                <div id="p1Title" class="lane-title">Giocatore 2</div>
+                <div class="hand-meta">
+                  <span id="p1Deck">Mazzo: —</span>
+                  <span id="p1Won">Prese: —</span>
+                </div>
+              </div>
+
+              <div id="p1Combo" class="combo" hidden>
+                <label class="check">
+                  <input id="p1UseSoldier" type="checkbox" />
+                  <span>Usa anche un Soldato (solo se giochi un Nobile)</span>
+                </label>
+              </div>
+
+              <!-- PvP: carte visibili -->
+              <div id="handP1" class="cards"></div>
+
+              <!-- CPU: carte coperte -->
+              <div id="handP1Cover" class="cards cards-cover" aria-hidden="true">
+                <div class="card-back"></div>
+                <div class="card-back"></div>
+                <div class="card-back"></div>
+              </div>
+            </div>
+
+            <!-- 2) Carte giocate CPU -->
+            <div class="lane lane-cpu-play">
+              <div class="lane-title">Giocate CPU</div>
+              <div id="playP1" class="play-slot">—</div>
+            </div>
+
+
+            <!-- 2.5) Azione (Conferma / Continua) -->
+            <div class="lane lane-action">
+              <div class="controls card controls-inline">
+                <div class="controls-row">
+                  <button id="btnAction" class="btn btn-primary" type="button">Conferma</button>
+                </div>
+                <div id="controlsHint" class="controls-hint">—</div>
+              </div>
+            </div>
+
+            <!-- 3) Carte giocate Giocatore 1 -->
+            <div class="lane lane-p0-play">
+              <div class="lane-title">Giocate Giocatore 1</div>
+              <div id="playP0" class="play-slot">—</div>
+            </div>
+
+            <!-- 4) Giocatore 1 -->
+            <div class="lane lane-p0-hand">
+              <div id="p0Combo" class="combo" hidden>
+                <label class="check">
+                  <input id="p0UseSoldier" type="checkbox" />
+                  <span>Aggiungi una carta Soldati</span>
+                </label>
+              </div>
+
+              <div id="handP0" class="cards"></div>
+
+              <!-- Meta sotto le carte (simmetria con la parte superiore) -->
+              <div class="lane-head lane-head-bottom">
+                <div class="hand-meta">
+                  <span id="p0Deck">Mazzo: —</span>
+                  <span id="p0Won">Prese: —</span>
+                </div>
+              </div>
+
+              <!-- Titolo giocatore sotto le carte -->
+              <div id="p0Title" class="lane-title lane-title-bottom">Giocatore 1</div>
+            </div>
+          </div>
+        </section>
+        <details class="card log-card" open>
+          <summary class="card-title card-summary">Registro</summary>
+          <div id="log" class="log" aria-live="polite"></div>
+        </details>
+      </section>
+    </section>
+  </main>
+
+  <!-- Rules modal -->
+  <div id="modalBackdrop" class="modal-backdrop" hidden></div>
+  <div id="rulesModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Istruzioni">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">Istruzioni rapide</div>
+        <button id="btnCloseRules" class="btn btn-secondary" type="button" aria-label="Chiudi">✕</button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Ogni giocatore inizia con 3 carte in mano.</li>
+          <li>Chi ha vinto la mano precedente attacca per primo (primo turno casuale).</li>
+          <li>Si sceglie una carta da giocare. Se giochi un <b>Nobile</b>, puoi aggiungere un <b>Soldato</b> (somma valori).</li>
+          <li>Vince il valore più alto; a parità vince il difensore (chi gioca per secondo).</li>
+          <li>Il vincitore prende le carte giocate. Poi entrambi pescano fino a tornare a 3 carte (se il mazzo non è finito).</li>
+          <li>Se un giocatore finisce mazzo e mano prima dell’altro, la partita termina e si contano le carte prese.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="./data/cards.js"></script>
+  <script src="./js/game.js"></script>
+</body>
+</html>

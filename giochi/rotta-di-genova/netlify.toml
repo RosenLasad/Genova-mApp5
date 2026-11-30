@@ -1,0 +1,22 @@
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Service worker: always revalidate so updates propagate reliably
+[[headers]]
+  for = "/service-worker.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Index entrypoint: always revalidate (prevents stale app shell)
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Root path ("/") usually serves index.html too
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"

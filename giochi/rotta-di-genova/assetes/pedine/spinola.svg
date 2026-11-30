@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <defs>
+    <clipPath id="shield">
+      <path d="M15 12 Q50 2 85 12 L85 56 Q85 92 50 114 Q15 92 15 56 Z"></path>
+    </clipPath>
+
+    <!-- checkered pattern for the band -->
+    <pattern id="check" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#d6b44a"></rect>
+      <rect x="0" y="0" width="5" height="5" fill="#c73b3b"></rect>
+      <rect x="5" y="5" width="5" height="5" fill="#c73b3b"></rect>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#shield)">
+    <rect width="100" height="120" fill="#d6b44a"></rect>
+
+    <!-- diagonal checkered band -->
+    <g transform="rotate(-18 50 60)">
+      <rect x="-20" y="48" width="140" height="26" fill="url(#check)" stroke="#141414" stroke-opacity="0.35" stroke-width="2"></rect>
+    </g>
+
+    <!-- black thorn (simple spiky stem) -->
+    <g fill="#111" stroke="#111" stroke-width="2" stroke-linecap="round">
+      <path d="M50 26 L50 92"></path>
+      <path d="M50 40 L42 36"></path>
+      <path d="M50 52 L58 48"></path>
+      <path d="M50 64 L42 60"></path>
+      <path d="M50 76 L58 72"></path>
+    </g>
+
+    <path d="M18 14 Q50 5 82 14 L82 55 Q82 88 50 110 Q18 88 18 55 Z" fill="none" stroke="#000" stroke-opacity="0.25" stroke-width="2"></path>
+  </g>
+
+  <path d="M15 12 Q50 2 85 12 L85 56 Q85 92 50 114 Q15 92 15 56 Z" fill="none" stroke="#141414" stroke-width="4" stroke-linejoin="round"></path>
+</svg>

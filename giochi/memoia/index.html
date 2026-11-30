@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memoia | Genova mApp</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+
+    <!-- MENU -->
+    <section id="screenMenu" class="screen screen-menu" aria-label="Menu principale">
+      <header class="menu-topbar" aria-label="Barra superiore menu">
+        <a
+          class="icon-btn menu-icon-btn"
+          href="../../index.html?home=giochi"
+          title="Torna ai Giochi di Genova mApp"
+          aria-label="Torna ai Giochi di Genova mApp"
+        >
+          <img src="../images/menu-giochi.svg" alt="" class="menu-icon-img" />
+        </a>
+
+        <div class="menu-logo-wrap" aria-label="Logo Memoia">
+          <img
+            src="./assets/ui/memoia-title.png"
+            alt="Memoia"
+            class="menu-logo"
+          />
+        </div>
+
+        <button
+          id="btnMenuHelp"
+          class="icon-btn menu-icon-btn"
+          type="button"
+          title="Istruzioni"
+          aria-label="Apri istruzioni"
+        >
+          <img src="./assets/ui/icon_settings.png" alt="" class="menu-icon-img" />
+        </button>
+      </header>
+
+      <div class="menu-card">
+        <div class="menu-row">
+          <div class="menu-label">Scegli la difficoltà</div>
+          <div class="segmented" role="radiogroup" aria-label="Seleziona difficoltà">
+            <button class="seg-btn is-active" data-diff="easy" role="radio" aria-checked="true">Facile</button>
+            <button class="seg-btn" data-diff="medium" role="radio" aria-checked="false">Medio</button>
+            <button class="seg-btn" data-diff="hard" role="radio" aria-checked="false">Difficile</button>
+          </div>
+        </div>
+
+        <div class="menu-row menu-row-inline">
+          <div class="menu-label">Timer</div>
+
+          <label class="checkline" for="chkTimerEnabled">
+            <input
+              id="chkTimerEnabled"
+              class="checkline-input"
+              type="checkbox"
+              checked
+            />
+            <span class="checkline-box" aria-hidden="true"></span>
+            <span class="checkline-text">Attivo</span>
+          </label>
+        </div>
+
+        <div class="menu-row menu-row-inline">
+          <div class="menu-label">Stile carte</div>
+          <select id="selCardStyle" aria-label="Seleziona stile carte"></select>
+        </div>
+
+        <button id="btnStartRun" class="primary-btn" type="button">Inizia partita</button>
+
+        <p class="menu-desc">
+          Trova tutte le coppie prima che scada il tempo. Ogni livello aumenta il numero di carte.
+        </p>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screenGame" class="screen screen-game is-hidden" aria-label="Schermata di gioco">
+      <header class="topbar">
+        <a class="icon-btn" href="../../index.html?home=giochi" title="Torna ai Giochi di Genova mApp" aria-label="Torna ai Giochi di Genova mApp">
+          <span aria-hidden="true">←</span>
+        </a>
+
+        <div class="brand" aria-label="Memoia">
+  <img
+    src="./assets/ui/memoia-title.png"
+    alt="Memoia"
+    class="brand-logo"
+  />
+</div>
+
+        <div class="topbar-actions">
+          <button id="btnNewRun" class="btn">Nuova partita</button>
+          <button id="btnHelp" class="btn">Istruzioni</button>
+        </div>
+      </header>
+
+      <main class="game-wrap">
+        <div class="hud">
+          <div class="hud-left">
+            <div class="hud-pill"><span class="k">Difficoltà</span> <span id="hudDiff" class="v">—</span></div>
+            <div class="hud-pill"><span class="k">Livello</span> <span id="hudLevel" class="v">—</span></div>
+          </div>
+
+          <div class="hud-center">
+            <div class="timer" aria-label="Timer">
+              <span id="hudTime">00:00</span>
+            </div>
+          </div>
+
+          <div class="hud-right">
+            <button id="btnPause" class="btn">Pausa</button>
+          </div>
+        </div>
+
+        <section class="board-wrap" aria-label="Tabellone">
+          <div id="board" class="board" role="grid" aria-label="Griglia carte"></div>
+        </section>
+
+        <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+      </main>
+    </section>
+
+    <!-- OVERLAYS -->
+    <div id="overlay" class="overlay is-hidden" aria-hidden="true">
+      <div class="overlay-card" role="dialog" aria-modal="true" aria-label="Finestra">
+        <div id="overlayTitle" class="overlay-title">—</div>
+        <div id="overlayBody" class="overlay-body">—</div>
+        <div class="overlay-actions">
+          <button id="overlayPrimary" class="primary-btn">OK</button>
+          <button id="overlaySecondary" class="btn is-hidden">Annulla</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="./data/levels.js"></script>
+  <script src="./data/card-styles.js"></script>
+  <script src="./js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Puzzle | Genova mApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOPBAR: Menu -->
+  <header class="menu-topbar" aria-label="Barra superiore">
+    <a
+      class="icon-btn menu-icon-btn"
+      href="../../index.html?home=giochi"
+      title="Torna ai Giochi di Genova mApp"
+      aria-label="Torna ai Giochi di Genova mApp"
+    >
+      <img src="../images/menu-giochi.svg" alt="" class="menu-icon-img" />
+    </a>
+
+    <div class="menu-logo-wrap" aria-label="Titolo del gioco">
+      <img
+        src="./assets/ui/puzzle-title.png"
+        alt="Puzzle"
+        class="menu-logo"
+      />
+    </div>
+
+    <!-- In menu: Impostazioni. In gioco: Menu. Gestito via JS cambiando icona/label -->
+    <button
+      id="btnTopRight"
+      class="icon-btn menu-icon-btn"
+      type="button"
+      title="Impostazioni"
+      aria-label="Impostazioni"
+    >
+      <img id="imgTopRight" src="./assets/ui/icon_settings.png" alt="" class="menu-icon-img" />
+    </button>
+  </header>
+
+  <main class="app">
+
+    <!-- MENU -->
+    <section id="screenMenu" class="screen screen--active" aria-label="Menu principale">
+      <div class="card">
+        <h2 class="card-title">Impostazioni partita</h2>
+
+        <div class="form-grid">
+          <div class="form-block">
+            <div class="label-row">
+              <span class="label">Categoria</span>
+            </div>
+            <div id="categoryGroup" class="pill-group" role="radiogroup" aria-label="Categoria"></div>
+          </div>
+
+          <div class="form-block">
+            <div class="label-row">
+              <span class="label">Difficoltà</span>
+            </div>
+            <div id="difficultyGroup" class="pill-group" role="radiogroup" aria-label="Difficoltà"></div>
+          </div>
+
+          <div class="form-block form-block--inline">
+            <div class="label-row">
+              <span class="label">Timer</span>
+            </div>
+            <label class="toggle">
+              <input id="timerToggle" type="checkbox" />
+              <span class="toggle-ui" aria-hidden="true"></span>
+              <span class="toggle-text">Attivo</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button id="btnStart" class="btn btn--primary" type="button">Inizia</button>
+        </div>
+
+        <p class="hint">
+          Ogni partita ha <strong>5 round</strong>. Completa ogni puzzle per passare al successivo.
+        </p>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screenGame" class="screen" aria-label="Partita">
+      <div class="game-hud">
+        <div class="hud-left">
+          <div id="timerBox" class="hud-pill" aria-label="Timer">
+            <span class="hud-label">Tempo</span>
+            <span id="timerText" class="hud-value">00:00</span>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="hud-pill" aria-label="Round">
+            <span class="hud-label">Round</span>
+            <span id="roundText" class="hud-value">1/5</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <div id="puzzleBoard" class="puzzle-board" role="application" aria-label="Puzzle a scorrimento"></div>
+      </div>
+
+      <div class="game-controls">
+        <button id="btnShuffle" class="btn" type="button">Rimescola</button>
+      </div>
+
+      <!-- overlay completamento round -->
+      <div id="overlayWin" class="overlay overlay--hidden" role="dialog" aria-modal="true" aria-label="Puzzle completato">
+        <div class="overlay-card">
+          <h2 id="winTitle" class="overlay-title">Bravo!</h2>
+          <p id="winBody" class="overlay-text">Puzzle completato.</p>
+          <div class="btn-row">
+            <button id="btnNextRound" class="btn btn--primary" type="button">Prosegui</button>
+            <button id="btnToMenuFromWin" class="btn" type="button">Menu principale</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section id="screenFinal" class="screen" aria-label="Fine partita">
+      <div class="card">
+        <h2 class="card-title">Complimenti! 🎉</h2>
+        <p id="finalText" class="final-text">Hai completato tutti i puzzle.</p>
+
+        <div class="btn-row">
+          <button id="btnRestart" class="btn btn--primary" type="button">Ricomincia partita</button>
+          <button id="btnBackMenu" class="btn" type="button">Menu principale</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL: Istruzioni -->
+  <div id="modalSettings" class="modal modal--hidden" role="dialog" aria-modal="true" aria-label="Impostazioni / Istruzioni">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Come si gioca</h3>
+        <button id="btnCloseSettings" class="icon-btn" type="button" aria-label="Chiudi">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <ul class="bullets">
+          <li>Ricostruisci l'immagine spostando le tessere nello spazio vuoto.</li>
+          <li>Su PC: clicca una tessera adiacente al vuoto per spostarla.</li>
+          <li>Su mobile: puoi toccare (sempre) e anche trascinare verso il vuoto.</li>
+          <li>Completa 5 round per finire la partita.</li>
+        </ul>
+        <p class="hint">Suggerimento: se vuoi un gioco più rilassante, disattiva il timer 🙂</p>
+      </div>
+    </div>
+    <div class="modal-backdrop" aria-hidden="true"></div>
+  </div>
+
+  <!-- MODAL: Conferma torna al menu (in partita) -->
+  <div id="modalExit" class="modal modal--hidden" role="dialog" aria-modal="true" aria-label="Torna al menu">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Tornare al menu?</h3>
+        <button id="btnCloseExit" class="icon-btn" type="button" aria-label="Chiudi">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Se torni al menu principale, abbandonerai la partita in corso.</p>
+        <div class="btn-row">
+          <button id="btnExitCancel" class="btn" type="button">Annulla</button>
+          <button id="btnExitConfirm" class="btn btn--primary" type="button">Vai al menu</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-backdrop" aria-hidden="true"></div>
+  </div>
+
+  <div id="toast" class="toast toast--hidden" role="status" aria-live="polite"></div>
+
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

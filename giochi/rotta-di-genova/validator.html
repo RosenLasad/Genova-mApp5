@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rotta di Genova - Validatore contenuti</title>
+  <style>
+    :root{ color-scheme: light dark; }
+    body{ font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 18px; line-height: 1.35; }
+    h1{ font-size: 18px; margin: 0 0 6px; }
+    .sub{ opacity: 0.8; margin: 0 0 14px; }
+    .row{ display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0 16px; }
+    button{ appearance: none; border: 1px solid rgba(127,127,127,0.4); border-radius: 10px; padding: 8px 10px; background: rgba(127,127,127,0.12); cursor: pointer; }
+    button:active{ transform: translateY(1px); }
+    a{ color: inherit; }
+    .badge{ display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(127,127,127,0.4); font-size: 12px; }
+    .report{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+             white-space: pre-wrap; border: 1px solid rgba(127,127,127,0.35); border-radius: 12px; padding: 12px; }
+    .line{ margin: 0; }
+    .ok{ color: #1a7f37; }
+    .warn{ color: #9a6700; }
+    .err{ color: #d1242f; }
+    @media (prefers-color-scheme: dark){
+      .ok{ color: #3fb950; }
+      .warn{ color: #d29922; }
+      .err{ color: #ff7b72; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Validatore contenuti (layout, caselle, quiz, scelte)</h1>
+  <p class="sub">
+    Apri questa pagina dentro la stessa cartella del gioco (es. <code>/validator.html</code>) per controllare coerenza e riferimenti.
+  </p>
+
+  <div class="row">
+    <button id="runBtn">Esegui controlli</button>
+    <button id="copyBtn">Copia report</button>
+    <a href="index.html" class="badge">Torna al gioco</a>
+    <span id="summary" class="badge">In attesa</span>
+  </div>
+
+  <div id="report" class="report"></div>
+
+  <!-- Carica gli stessi dati del gioco -->
+  <script defer src="data/layout.js"></script>
+  <script defer src="data/squares.js"></script>
+  <script defer src="data/choices.js"></script>
+  <script defer src="data/quiz.js"></script>
+
+  <script>
+  (function(){
+    const reportEl = document.getElementById('report');
+    const summaryEl = document.getElementById('summary');
+    const runBtn = document.getElementById('runBtn');
+    const copyBtn = document.getElementById('copyBtn');
+
+    let _lastText = '';
+
+    function clearReport(){
+      reportEl.innerHTML = '';
+      _lastText = '';
+    }
+
+    function addLine(kind, text){
+      const p = document.createElement('div');
+      p.className = 'line ' + (kind || '');
+      p.textContent = text;
+      reportEl.appendChild(p);
+      _lastText += text + '\n';
+    }
+
+    function isNum(n){
+      return typeof n === 'number' && Number.isFinite(n);
+    }
+
+    function inRange(n, min, max){
+      return isNum(n) && n >= min && n <= max;
+    }
+
+    function keysToInt(obj){
+      return Object.keys(obj || {}).map(k => Number(k)).filter(n => Number.isInteger(n));
+    }
+
+    function validate(){
+      clearReport();
+
+      const layout = window.GOG_LAYOUT;
+      const squares = window.GOG_SQUARES;
+      const choices = window.GOG_CHOICES;
+      const quizBank = window.GOG_QUIZ_BANK;
+
+      const errors = [];
+      const warnings = [];
+      const infos = [];
+
+      function err(msg){ errors.push(msg); }
+      function warn(msg){ warnings.push(msg); }
+      function info(msg){ infos.push(msg); }
+
+      // --- Check globals loaded ---
+      if(!layout) err('Manca window.GOG_LAYOUT (data/layout.js non caricato o path errato).');
+      if(!Array.isArray(squares)) err('Manca window.GOG_SQUARES (data/squares.js non caricato o path errato).');
+      if(!choices) warn('Manca window.GOG_CHOICES (data/choices.js non caricato). Scelte alternative non validate.');
+      if(!quizBank) warn('Manca window.GOG_QUIZ_BANK (data/quiz.js non caricato). Quiz bank non validato.');
+
+      // Deriva total
+      let total = null;
+      if(layout && isNum(layout.total)) total = layout.total;
+      if(total === null && Array.isArray(squares)){
+        const maxId = Math.max.apply(null, squares.map(s => Number(s && s.id)).filter(n => Number.isFinite(n)));
+        if(Number.isFinite(maxId)) total = maxId;
+      }
+
+      if(total === null) total = 80;
+
+      // --- Layout checks ---
+      if(layout){
+        if(!Array.isArray(layout.nodes)) err('layout.nodes non è un array.');
+        if(isNum(layout.total) && layout.total !== total){
+          warn(`layout.total (${layout.total}) diverso dal total derivato (${total}).`);
+        }
+        if(Array.isArray(layout.nodes)){
+          const expectedLen = total + 1;
+          if(layout.nodes.length !== expectedLen){
+            warn(`layout.nodes ha ${layout.nodes.length} elementi, attesi ${expectedLen} (0..${total}).`);
+          }
+          const seen = new Set();
+          for(const node of layout.nodes){
+            const id = node && node.id;
+            if(!Number.isInteger(id)) err(`layout.nodes contiene un nodo con id non intero: ${String(id)}`);
+            else{
+              if(seen.has(id)) err(`layout.nodes contiene id duplicato: ${id}`);
+              seen.add(id);
+              if(id < 0 || id > total) warn(`layout node id fuori range: ${id} (range 0..${total})`);
+            }
+            if(node){
+              if(!inRange(node.x, 0, 100) || !inRange(node.y, 0, 100)){
+                warn(`layout node ${id}: x/y fuori 0..100 (x=${node.x}, y=${node.y}).`);
+              }
+              if(node.w !== undefined && (!isNum(node.w) || node.w <= 0)) warn(`layout node ${id}: w non valido (${node.w}).`);
+              if(node.h !== undefined && (!isNum(node.h) || node.h <= 0)) warn(`layout node ${id}: h non valido (${node.h}).`);
+            }
+          }
+
+          // missing ids
+          for(let i=0;i<=total;i++){
+            if(!seen.has(i)) warn(`layout: manca il nodo id=${i}.`);
+          }
+        }
+      }
+
+      // --- Squares checks ---
+      if(Array.isArray(squares)){
+        const seen = new Set();
+        const expectedLen = total + 1;
+        if(squares.length !== expectedLen){
+          warn(`GOG_SQUARES ha ${squares.length} elementi, attesi ${expectedLen} (0..${total}).`);
+        }
+
+        for(const sq of squares){
+          if(!sq || typeof sq !== 'object'){
+            err('GOG_SQUARES contiene un elemento non-oggetto.');
+            continue;
+          }
+          const id = sq.id;
+          if(!Number.isInteger(id)){
+            err(`Casella con id non intero: ${String(id)}.`);
+            continue;
+          }
+          if(seen.has(id)) err(`ID casella duplicato: ${id}.`);
+          seen.add(id);
+          if(id < 0 || id > total) warn(`Casella ${id} fuori range 0..${total}.`);
+
+          if(!sq.title || typeof sq.title !== 'string') warn(`Casella ${id}: title mancante o non stringa.`);
+          if(!sq.text || typeof sq.text !== 'string') warn(`Casella ${id}: text mancante o non stringa.`);
+
+          // pos optional
+          if(sq.pos){
+            if(!inRange(sq.pos.x, 0, 100) || !inRange(sq.pos.y, 0, 100)) warn(`Casella ${id}: pos fuori 0..100 (x=${sq.pos.x}, y=${sq.pos.y}).`);
+          }
+
+          // effect
+          const e = sq.effect;
+          if(e !== undefined && e !== null){
+            if(typeof e !== 'object'){
+              err(`Casella ${id}: effect non è un oggetto.`);
+            }else{
+              const type = e.type;
+              const allowed = new Set(['coins','rollAgain','skipTurn','moveTo','prison','hospital','quiz']);
+              if(typeof type !== 'string') err(`Casella ${id}: effect.type mancante o non stringa.`);
+              else if(!allowed.has(type)) warn(`Casella ${id}: effect.type "${type}" non è tra quelli noti (${Array.from(allowed).join(', ')}).`);
+
+              if(type === 'coins'){
+                if(!isNum(e.amount)) warn(`Casella ${id}: coins.amount mancante o non numero.`);
+              }
+              if(type === 'skipTurn'){
+                if(!isNum(e.turns) || e.turns < 1) warn(`Casella ${id}: skipTurn.turns mancante o < 1.`);
+              }
+              if(type === 'moveTo'){
+                if(!Number.isInteger(e.to) || e.to < 0 || e.to > total) warn(`Casella ${id}: moveTo.to non valido (${e.to}).`);
+              }
+              if(type === 'prison'){
+                if(e.cost !== undefined && (!isNum(e.cost) || e.cost < 0)) warn(`Casella ${id}: prison.cost non valido (${e.cost}).`);
+                if(e.to !== undefined && (!Number.isInteger(e.to) || e.to < 0 || e.to > total)) warn(`Casella ${id}: prison.to non valido (${e.to}).`);
+              }
+              if(type === 'hospital'){
+                if(e.to !== undefined && (!Number.isInteger(e.to) || e.to < 0 || e.to > total)) warn(`Casella ${id}: hospital.to non valido (${e.to}).`);
+              }
+              if(type === 'quiz'){
+                const bankHas = !!(quizBank && quizBank[String(id)] && Array.isArray(quizBank[String(id)]) && quizBank[String(id)].length);
+                const inlineHas = typeof e.question === 'string' && Array.isArray(e.options) && Number.isInteger(e.correctIndex);
+
+                if(!bankHas && !inlineHas){
+                  warn(`Casella ${id}: quiz senza banca (quiz.js) e senza quiz inline (question/options/correctIndex).`);
+                }
+                if(inlineHas){
+                  if(e.options.length < 2) warn(`Casella ${id}: quiz inline ha meno di 2 opzioni.`);
+                  if(e.correctIndex < 0 || e.correctIndex >= e.options.length) warn(`Casella ${id}: quiz inline correctIndex fuori range.`);
+                }
+              }
+
+              // choice injection check (se presente)
+              if(e.choice){
+                const ch = e.choice;
+                if(!ch || typeof ch !== 'object') warn(`Casella ${id}: effect.choice non è un oggetto.`);
+                else{
+                  if(typeof ch.label !== 'string') warn(`Casella ${id}: choice.label mancante/non stringa.`);
+                  if(!isNum(ch.cost) || ch.cost < 0) warn(`Casella ${id}: choice.cost non valido (${ch.cost}).`);
+                  if(ch.kind !== undefined && typeof ch.kind !== 'string') warn(`Casella ${id}: choice.kind non stringa.`);
+                  if(ch.kind === 'avoid'){
+                    if(!e.type) warn(`Casella ${id}: choice.kind=avoid ma la casella non ha un effect.type da evitare.`);
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        for(let i=0;i<=total;i++){
+          if(!seen.has(i)) warn(`Caselle: manca la casella id=${i}.`);
+        }
+
+        info(`Caselle lette: ${squares.length}. Range atteso: 0..${total}.`);
+      }
+
+      // --- Choices checks ---
+      if(choices && typeof choices === 'object'){
+        const ids = keysToInt(choices);
+        for(const id of ids){
+          const ch = choices[String(id)];
+          if(!ch || typeof ch !== 'object'){
+            warn(`choices[${id}] non è un oggetto.`);
+            continue;
+          }
+          if(typeof ch.label !== 'string') warn(`choices[${id}].label mancante/non stringa.`);
+          if(!isNum(ch.cost) || ch.cost < 0) warn(`choices[${id}].cost non valido (${ch.cost}).`);
+          if(ch.kind !== undefined && typeof ch.kind !== 'string') warn(`choices[${id}].kind non stringa.`);
+        }
+        info(`Scelte lette: ${ids.length}.`);
+      }
+
+      // --- Quiz bank checks ---
+      if(quizBank && typeof quizBank === 'object'){
+        const keys = Object.keys(quizBank);
+        let quizCount = 0;
+        for(const k of keys){
+          const list = quizBank[k];
+          const id = Number(k);
+          if(!Number.isInteger(id)) warn(`quizBank ha una chiave non numerica: "${k}".`);
+          if(Number.isInteger(id) && (id < 0 || id > total)) warn(`quizBank[${k}] si riferisce a una casella fuori range 0..${total}.`);
+          if(!Array.isArray(list)){
+            warn(`quizBank[${k}] non è un array.`);
+            continue;
+          }
+          if(list.length === 0) warn(`quizBank[${k}] è vuoto.`);
+          for(let i=0;i<list.length;i++){
+            quizCount++;
+            const q = list[i];
+            if(!q || typeof q !== 'object'){
+              warn(`quizBank[${k}][${i}] non è un oggetto.`);
+              continue;
+            }
+            if(typeof q.question !== 'string' || !q.question.trim()) warn(`quizBank[${k}][${i}].question mancante.`);
+            if(!Array.isArray(q.options) || q.options.length < 2) warn(`quizBank[${k}][${i}].options mancanti o < 2.`);
+            if(!Number.isInteger(q.correctIndex)) warn(`quizBank[${k}][${i}].correctIndex mancante/non intero.`);
+            else if(Array.isArray(q.options) && (q.correctIndex < 0 || q.correctIndex >= q.options.length)) warn(`quizBank[${k}][${i}].correctIndex fuori range.`);
+          }
+        }
+        info(`Quiz letti: ${quizCount} (chiavi: ${keys.length}).`);
+      }
+
+      // --- Output ---
+      const now = new Date();
+      addLine('', `Validazione eseguita: ${now.toLocaleString()}`);
+      addLine('', `Total stimato: ${total}`);
+
+      addLine('', '');
+      addLine('err', `ERRORI: ${errors.length}`);
+      for(const m of errors) addLine('err', '  - ' + m);
+
+      addLine('', '');
+      addLine('warn', `WARNING: ${warnings.length}`);
+      for(const m of warnings) addLine('warn', '  - ' + m);
+
+      addLine('', '');
+      addLine('ok', `INFO: ${infos.length}`);
+      for(const m of infos) addLine('ok', '  - ' + m);
+
+      const status = errors.length ? `ERRORI: ${errors.length}` : (warnings.length ? `WARNING: ${warnings.length}` : 'OK');
+      summaryEl.textContent = status;
+      summaryEl.style.borderColor = errors.length ? 'rgba(255,0,0,0.4)' : (warnings.length ? 'rgba(255,165,0,0.4)' : 'rgba(0,128,0,0.35)');
+    }
+
+    runBtn.addEventListener('click', validate);
+
+    copyBtn.addEventListener('click', async () => {
+      try{
+        await navigator.clipboard.writeText(_lastText || '');
+        copyBtn.textContent = 'Copiato';
+        setTimeout(() => copyBtn.textContent = 'Copia report', 900);
+      }catch(e){
+        alert('Copia negli appunti non disponibile in questo contesto.');
+      }
+    });
+
+    // Esegui automaticamente una volta caricati gli script defer
+    window.addEventListener('load', () => {
+      validate();
+    });
+  })();
+  </script>
+</body>
+</html>

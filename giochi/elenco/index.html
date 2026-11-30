@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elenco | Genova mApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="menu-topbar" aria-label="Barra superiore menu">
+        <a
+          class="icon-btn menu-icon-btn"
+          href="../../index.html?home=giochi"
+          title="Torna ai Giochi di Genova mApp"
+          aria-label="Torna ai Giochi di Genova mApp"
+        >
+          <img src="../images/menu-giochi.svg" alt="" class="menu-icon-img" />
+        </a>
+
+        <div class="menu-logo-wrap" aria-label="Titolo del gioco">
+          <img
+            src="../images/game-elenco.svg"
+            alt="Elenco"
+            class="menu-logo"
+          />
+        </div>
+
+        <button
+          id="btnHome"
+          class="icon-btn menu-icon-btn"
+          type="button"
+          title="Menu"
+          aria-label="Menu"
+        >
+          <img src="./assets/ui/icon_settings.png" alt="" class="menu-icon-img" />
+        </button>
+      </header>
+
+
+
+  <main class="app">
+    <section id="screenMenu" class="screen screen--active" aria-label="Menu principale">
+      <div class="card">
+        <h1 class="h1">Elenco</h1>
+        <p class="muted">Scegli categoria, difficoltà e (opzionale) timer. Ogni partita è composta da <strong>3 round</strong>.</p>
+
+        <div class="grid grid--2">
+          <div>
+            <div class="label">Categoria</div>
+            <div id="categoryGrid" class="pillgrid" role="radiogroup" aria-label="Categoria"></div>
+          </div>
+
+          <div>
+            <div class="label">Difficoltà</div>
+            <div class="row">
+              <select id="difficultySelect" class="select" aria-label="Difficoltà">
+                <option value="easy">Facile (5 nomi)</option>
+                <option value="medium">Medio (6 nomi)</option>
+                <option value="hard">Difficile (7 nomi)</option>
+              </select>
+            </div>
+
+            <div class="spacer"></div>
+
+            <div class="label">Timer</div>
+            <label class="toggle">
+              <input id="timerToggle" type="checkbox" />
+              <span class="toggle__ui" aria-hidden="true"></span>
+              <span>Attivo (2:00 per round)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="row row--between">
+          <div class="muted small">Suggerimento: in “Misto” potresti trovare nomi uguali tra categorie (es. “Lanterna”).</div>
+          <button id="btnStart" class="btn btn--primary" type="button">Inizia</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenGame" class="screen" aria-label="Partita">
+      <div class="hud">
+        <div class="hud__left">
+          <div class="chip">Round: <span id="hudRound">1</span>/3</div>
+          <div class="chip">Punti: <span id="hudScore">0</span></div>
+          <div class="chip">Streak: <span id="hudStreak">0</span></div>
+          <div class="chip" id="timerChip" hidden>Tempo: <span id="hudTime">2:00</span></div>
+        </div>
+        <div class="hud__right">
+          <div class="chip chip--ghost">Errori: <span id="hudWrong">0</span></div>
+          <div class="chip chip--ghost">Skip: <span id="hudSkips">0</span></div>
+        </div>
+      </div>
+
+      <div class="gameLayout">
+        <aside class="namesPanel">
+          <div class="panelTitle">Seleziona il nome giusto</div>
+          <ul id="namesList" class="namesList" aria-label="Elenco nomi"></ul>
+        </aside>
+
+        <section class="cardPanel">
+          <div class="cardWrap">
+            <img id="cardImage" class="cardImage" alt="Carta" />
+            <div class="cardOverlay" aria-hidden="true"></div>
+          </div>
+          <div class="cardActions">
+            <button id="btnSkip" class="btn btn--ghost btn--icon" type="button" title="Skip (-5 punti)">
+              <span class="icon" aria-hidden="true">↷</span> Skip (-5)
+            </button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="screenResult" class="screen" aria-label="Risultato">
+      <div class="card">
+        <h2 class="h2">Risultato</h2>
+        <div class="results">
+          <div class="resultRow"><span>Punteggio finale</span><strong id="resScore">0</strong></div>
+          <div class="resultRow"><span>Corrette</span><strong id="resCorrect">0</strong></div>
+          <div class="resultRow"><span>Errori</span><strong id="resWrong">0</strong></div>
+          <div class="resultRow"><span>Skip</span><strong id="resSkips">0</strong></div>
+        </div>
+        <div class="spacer"></div>
+        <div class="row row--end">
+          <button id="btnBackToMenu" class="btn btn--primary" type="button">Torna al Menu</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- CONFIRM MODAL -->
+    <div id="confirmModal" class="modal" hidden aria-hidden="true">
+      <div class="modal__backdrop" data-close="1"></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+        <h3 id="confirmTitle" class="h2">Uscire dalla partita?</h3>
+        <p class="muted">Tornando al menu, la partita in corso verrà chiusa e i progressi del round andranno persi.</p>
+        <div class="row row--end">
+          <button id="btnConfirmCancel" class="btn btn--ghost" type="button">Annulla</button>
+          <button id="btnConfirmExit" class="btn btn--primary" type="button">Vai al menu</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </main>
+
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

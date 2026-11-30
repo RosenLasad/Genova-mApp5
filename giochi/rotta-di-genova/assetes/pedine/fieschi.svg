@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <defs>
+    <clipPath id="shield">
+      <path d="M15 12 Q50 2 85 12 L85 56 Q85 92 50 114 Q15 92 15 56 Z"></path>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#shield)">
+    <rect width="100" height="120" fill="#1f5ea8"></rect>
+
+    <!-- three diagonal silver bends -->
+    <g opacity="0.98">
+      <rect x="-40" y="18" width="160" height="12" fill="#f3f3f3" transform="rotate(-20 50 60)"></rect>
+      <rect x="-40" y="44" width="160" height="12" fill="#f3f3f3" transform="rotate(-20 50 60)"></rect>
+      <rect x="-40" y="70" width="160" height="12" fill="#f3f3f3" transform="rotate(-20 50 60)"></rect>
+    </g>
+
+    <!-- subtle inner rim -->
+    <path d="M18 14 Q50 5 82 14 L82 55 Q82 88 50 110 Q18 88 18 55 Z" fill="none" stroke="#000" stroke-opacity="0.25" stroke-width="2"></path>
+  </g>
+
+  <path d="M15 12 Q50 2 85 12 L85 56 Q85 92 50 114 Q15 92 15 56 Z" fill="none" stroke="#141414" stroke-width="4" stroke-linejoin="round"></path>
+</svg>

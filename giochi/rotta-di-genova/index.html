@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rotta di Genova | Genova mApp</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#151925">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title-row">
+      <div class="header-title" aria-label="Titolo gioco">
+<button id="btnHelp" class="game-title game-title-btn title-logo-btn" type="button" aria-label="Apri istruzioni">
+  <img class="title-logo" src="assetes/ui/rotta-di-genova.svg" alt="Rotta di Genova">
+</button>
+
+      </div>
+    </div>
+
+    <div class="buttons-row">
+      <div class="controls">
+        
+<a id="btnBackToMenu"
+   class="btn btn-secondary"
+   href="../../index.html?home=giochi"
+   title="Torna ai Giochi di Genova mApp"
+   aria-label="Torna ai Giochi di Genova mApp">
+  ⟵
+</a>
+
+<div class="controls-left">
+          <button id="btnNew" class="btn btn-secondary toolbtn" aria-label="Nuova partita" title="Nuova partita">
+            <img class="toolbtn-ico" src="assetes/ui/refresh.svg" alt="" aria-hidden="true">
+          </button>
+
+ </div>
+<div class="controls-center">
+          <div class="turn-dropdown" id="turnDropdown">
+  <button id="btnTurn" class="turn turn-clickable" type="button"
+          aria-label="Turno: vai alla pedina" title="Vai alla pedina del turno">
+    <div class="turn-label">
+      <img class="toolbar-ico" src="assetes/ui/flag.svg" alt="" aria-hidden="true">
+      <span class="sr-only">Turno</span>
+    </div>
+    <div id="turnText" class="turn-value">—</div>
+  </button>
+ 
+  <div id="turnMenu" class="turn-menu" hidden>
+    <div class="turn-menu-title">Vai alla pedina di…</div>
+    <div id="turnMenuList"></div>
+  </div>
+</div>
+
+
+          <div class="coins">
+            <div class="turn-label">
+              <img class="toolbar-ico" src="assetes/ui/coins.svg" alt="" aria-hidden="true">
+              <span class="sr-only">Monete</span>
+            </div>
+            <div id="coinsText" class="turn-value">—</div>
+          </div>
+
+          <div class="dice">
+            <div class="turn-label">
+              <img class="toolbar-ico" src="assetes/ui/bubble.svg" alt="" aria-hidden="true">
+              <span class="sr-only">Risultato</span>
+            </div>
+            <div id="diceText" class="turn-value">—</div>
+          </div>
+        </div>
+
+        <div class="controls-right">
+          <button id="btnRoll" class="btn btn-primary toolbtn" aria-label="Tira dado" title="Tira dado">
+            <img class="toolbtn-ico" src="assetes/ui/dice.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="viewport" class="viewport">
+        <div class="zoom-controls zoom-overlay" aria-label="Zoom">
+          <button id="btnFit" class="btn btn-secondary" title="Centra e adatta">▢</button>
+          <button id="btnZoomIn" class="btn btn-secondary" title="Zoom +">+</button>
+          <button id="btnZoomOut" class="btn btn-secondary" title="Zoom -">−</button>
+        </div>
+
+        <div id="board" class="board" aria-label="Tabellone">
+          <!-- nodi e pedine generati via JS -->
+        </div>
+      </div>
+
+     </section>
+
+    <aside class="panel">
+      <div class="panel-card">
+        <div class="panel-title" id="squareTitle">Seleziona una casella</div>
+        <div class="panel-meta" id="squareMeta">—</div>
+        <div class="panel-body" id="squareBody">—</div>
+      </div>
+
+      <div class="panel-card">
+<div class="panel-title panel-title-toggle" id="logTitle" role="button" tabindex="0" aria-expanded="true">Log</div>
+<div class="panel-body panel-log" id="log"></div>
+
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal setup giocatori -->
+  <div id="setupModal" class="modal modal-open" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-title">Nuova partita</div>
+      <div class="modal-body">
+<label class="field">
+  <span>Scegli pedina (Giocatore 1)</span>
+
+  <div class="pawn-picker">
+    <img id="pawnPreview" class="pawn-preview" src="" alt="" />
+    <select id="pawnChoice">
+      <option value="0" selected>Doria</option>
+      <option value="1">Fieschi</option>
+      <option value="2">Spinola</option>
+      <option value="3">Grimaldi</option>
+    </select>
+  </div>
+</label>
+
+        <label class="field">
+          <span>Giocatori (1–4)</span>
+          <select id="playerCount">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Lunghezza percorso (caselle)</span>
+          <select id="totalSquares">
+            <option value="63">63</option>
+            <option value="70">70</option>
+            <option value="80" selected>80</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Monete iniziali</span>
+          <input id="startCoins" type="number" min="0" max="999" value="0" />
+        </label>
+
+        <div class="modal-note">
+          Il percorso da 80 caselle è su tutto il tabellone. I percorsi da 63 e 70 caselle partono rispettivamente dalle caselle 11 e 18.
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button id="btnStartAI" class="btn btn-secondary">Gioca contro il PC</button>
+        <button id="btnStart" class="btn btn-primary">Gioca (umani)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal quiz -->
+  <div id="quizModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-title" id="quizTitle">Quiz</div>
+      <div class="modal-body">
+        <div id="quizQuestion" class="quiz-question"></div>
+        <div id="quizOptions" class="quiz-options"></div>
+        <div id="quizFeedback" class="quiz-feedback"></div>
+      </div>
+      <div class="modal-actions">
+        <button id="btnQuizClose" class="btn btn-secondary">Chiudi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal immagine casella -->
+<div id="tileModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-card tile-modal-card">
+    <div id="tileFlip" class="tile-flip" role="button" tabindex="0" aria-label="Gira carta (tocca per leggere)">
+      <div id="tileFlipInner" class="tile-flip-inner">
+        <div class="tile-face tile-front">
+          <img id="tileModalImg" class="tile-modal-img" alt="Immagine casella" />
+          <div id="tileModalHint" class="tile-flip-hint" aria-hidden="true">Tocca per leggere</div>
+        </div>
+        <div class="tile-face tile-back">
+          <div class="tile-back-scroll">
+            <div id="tileBackTitle" class="tile-back-title"></div>
+            <div id="tileBackText" class="tile-back-text"></div>
+          </div>
+          <div class="tile-back-footer" aria-hidden="true">Tocca per tornare all’immagine</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tileModalCaption" class="tile-modal-caption"></div>
+
+    <div class="tile-modal-actions">
+      <button id="btnTileContinue" class="btn btn-primary">Continua</button>
+      <button id="btnTileAlt" class="btn btn-secondary" style="display:none"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal istruzioni -->
+<div id="helpModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-card">
+    <div class="modal-title">Istruzioni</div>
+    <div class="modal-body">
+<iframe
+  id="helpFrame"
+  class="help-frame"
+  src="istruzioni/istruzioni.html"
+  title="Istruzioni Rotta di Genova"
+></iframe>
+    </div>
+    <div class="modal-actions">
+      <button id="btnHelpClose" class="btn btn-primary">Chiudi</button>
+    </div>
+  </div>
+</div>
+
+
+  <script defer src="data/layout.js"></script>
+  <script defer src="data/squares.js"></script>  
+  <script defer src="data/choices.js"></script>
+  <script defer src="data/quiz.js"></script>
+  <script defer src="js/board.js"></script>
+  <script defer src="js/game.js"></script>
+</body>
+</html>
