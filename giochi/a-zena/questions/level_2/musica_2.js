@@ -738,5 +738,115 @@ window.QUIZ_QUESTIONS.push(
   ],
   "answer": 1,
   "explain": "Il Count Basie Jazz Club prende il nome dal pianista e direttore d'orchestra statunitense."
+},
+{
+  "category": "musica",
+  "question": "Con quale cantautore Alfa duettò durante la serata delle cover di Sanremo 2024?",
+  "choices": [
+    "Francesco De Gregori",
+    "Roberto Vecchioni",
+    "Claudio Baglioni"
+  ],
+  "answer": 1,
+  "explain": "Alfa e Roberto Vecchioni interpretarono Sogna, ragazzo, sogna."
+},
+{
+  "category": "musica",
+  "question": "Quale personaggio della letteratura medievale ha ispirato il titolo di un album di Tedua del 2023?",
+  "choices": [
+    "Giovanni Boccaccio",
+    "Francesco Petrarca",
+    "Dante Alighieri"
+  ],
+  "answer": 2,
+  "explain": "La Divina Commedia di Tedua richiama l'opera di Dante Alighieri."
+},
+{
+  "category": "musica",
+  "question": "Con quale artista Bresh interpretò «Crêuza de mä» a Sanremo 2025?",
+  "choices": [
+    "Cristiano De André",
+    "Mauro Pagani",
+    "Francesco Baccini"
+  ],
+  "answer": 0,
+  "explain": "Bresh duettò con Cristiano De André nella serata delle cover."
+},
+{
+  "category": "musica",
+  "question": "Qual è il vero nome di Olly?",
+  "choices": [
+    "Andrea De Filippi",
+    "Federico Olivieri",
+    "Mario Molinari"
+  ],
+  "answer": 1,
+  "explain": "Olly è il nome d'arte di Federico Olivieri."
+},
+{
+  "category": "musica",
+  "question": "In quale film diretto da Michele Placido ha recitato il rapper Tedua?",
+  "choices": [
+    "Romanzo criminale",
+    "Vallanzasca",
+    "L'ombra di Caravaggio"
+  ],
+  "answer": 2,
+  "explain": "Tedua compare nel film L'ombra di Caravaggio del 2022."
+},
+{
+  "category": "musica",
+  "question": "In quale attività artistica si cimentò Gino Paoli prima di affermarsi come cantante?",
+  "choices": [
+    "Pittura",
+    "Scultura",
+    "Recitazione"
+  ],
+  "answer": 0,
+  "explain": "Prima della carriera musicale Paoli si dedicò anche alla pittura."
+},
+{
+  "category": "musica",
+  "question": "In quale luogo di Genova è stato girato il videoclip di «A me mi piace» di Alfa e Manu Chao?",
+  "choices": [
+    "Piazza delle Erbe",
+    "Giardini Luzzati",
+    "Villa Bombrini"
+  ],
+  "answer": 1,
+  "explain": "Il videoclip è legato ai Giardini Luzzati nel centro storico genovese."
+},
+{
+  "category": "musica",
+  "question": "Quale cantautore genovese collaborò con i Ladri di Biciclette nel brano «Sotto questo sole»?",
+  "choices": [
+    "Bruno Lauzi",
+    "Ivano Fossati",
+    "Francesco Baccini"
+  ],
+  "answer": 2,
+  "explain": "Francesco Baccini e i Ladri di Biciclette pubblicarono Sotto questo sole nel 1990."
+},
+{
+  "category": "musica",
+  "question": "Con quale cantante Olly realizzò il brano «Per due come noi» nel 2024?",
+  "choices": [
+    "Angelina Mango",
+    "Annalisa",
+    "Emma Marrone"
+  ],
+  "answer": 0,
+  "explain": "Per due come noi è un duetto di Olly e Angelina Mango."
+},
+{
+  "category": "musica",
+  "question": "Quale canzone di Gino Paoli racconta un incontro ispirato a una stanza del centro storico genovese?",
+  "choices": [
+    "Sapore di sale",
+    "Il cielo in una stanza",
+    "Una lunga storia d'amore"
+  ],
+  "answer": 1,
+  "explain": "Il cielo in una stanza trae ispirazione da un'esperienza vissuta da Paoli a Genova."
 }
 );

@@ -683,5 +683,115 @@ window.QUIZ_QUESTIONS.push(
   ],
   "answer": 2,
   "explain": "Le origini del Conservatorio risalgono alla Scuola gratuita di canto del 1830."
+},
+{
+  "category": "musica",
+  "question": "Quale sassofonista argentino suonò nella registrazione originale di «Sapore di sale» di Gino Paoli?",
+  "choices": [
+    "Astor Piazzolla",
+    "Stan Getz",
+    "Gato Barbieri"
+  ],
+  "answer": 2,
+  "explain": "Il sassofonista Gato Barbieri partecipò alla registrazione del brano."
+},
+{
+  "category": "musica",
+  "question": "Quale associazione benefica ricevette il ricavato dell'asta della chitarra di De André nel 2001?",
+  "choices": [
+    "Emergency",
+    "Medici Senza Frontiere",
+    "Croce Rossa"
+  ],
+  "answer": 0,
+  "explain": "L'asta della chitarra fu organizzata a favore di Emergency."
+},
+{
+  "category": "musica",
+  "question": "Quale compositore genovese fondò il progetto musicale Rondò Veneziano nel 1979?",
+  "choices": [
+    "Gian Franco Reverberi",
+    "Gian Piero Reverberi",
+    "Oscar Prudente"
+  ],
+  "answer": 1,
+  "explain": "Gian Piero Reverberi ideò il progetto Rondò Veneziano."
+},
+{
+  "category": "musica",
+  "question": "In quale Paese africano fu realizzata una struttura sanitaria grazie al ricavato dell'asta della chitarra di De André?",
+  "choices": [
+    "Senegal",
+    "Etiopia",
+    "Sierra Leone"
+  ],
+  "answer": 2,
+  "explain": "Il ricavato dell'iniziativa benefica fu destinato a un progetto sanitario in Sierra Leone."
+},
+{
+  "category": "musica",
+  "question": "Quale genere musicale contribuì a diffondere in Italia il cantante ligure Natalino Otto?",
+  "choices": [
+    "Swing",
+    "Tango",
+    "Charleston"
+  ],
+  "answer": 0,
+  "explain": "Natalino Otto fu tra i protagonisti della diffusione dello swing in Italia."
+},
+{
+  "category": "musica",
+  "question": "In quale località siciliana nacque la canzone «Sapore di sale» di Gino Paoli?",
+  "choices": [
+    "Taormina",
+    "Capo d'Orlando",
+    "Cefalù"
+  ],
+  "answer": 1,
+  "explain": "Paoli compose Sapore di sale durante un soggiorno a Capo d'Orlando."
+},
+{
+  "category": "musica",
+  "question": "Come si chiamava realmente Natalino Otto?",
+  "choices": [
+    "Natale Ottaviani",
+    "Natalino Ottoboni",
+    "Natale Codognotto"
+  ],
+  "answer": 2,
+  "explain": "Natalino Otto era il nome d'arte di Natale Codognotto."
+},
+{
+  "category": "musica",
+  "question": "Quale paroliere genovese scrisse il testo de «Il nostro concerto» di Umberto Bindi?",
+  "choices": [
+    "Giorgio Calabrese",
+    "Riccardo Mannerini",
+    "Giancarlo Golzi"
+  ],
+  "answer": 0,
+  "explain": "Giorgio Calabrese scrisse il testo del brano musicato da Umberto Bindi."
+},
+{
+  "category": "musica",
+  "question": "Su quale transatlantico italiano lavorò Natalino Otto come batterista negli anni Trenta?",
+  "choices": [
+    "Rex",
+    "Conte di Savoia",
+    "Augustus"
+  ],
+  "answer": 1,
+  "explain": "Natalino Otto lavorò come musicista a bordo del Conte di Savoia."
+},
+{
+  "category": "musica",
+  "question": "Quale cifra fu raggiunta nel 2001 dall'asta benefica della chitarra di Fabrizio De André?",
+  "choices": [
+    "68,5 milioni di lire",
+    "118,5 milioni di lire",
+    "168,5 milioni di lire"
+  ],
+  "answer": 2,
+  "explain": "L'asta benefica raggiunse la cifra di 168,5 milioni di lire."
 }
 );

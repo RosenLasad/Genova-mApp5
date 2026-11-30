@@ -771,5 +771,115 @@ window.QUIZ_QUESTIONS.push(
   ],
   "answer": 1,
   "explain": "Il Carlo Felice fu ricostruito dopo i danni bellici e riaperto nel 1991."
+},
+{
+  "category": "musica",
+  "question": "Con quale canzone il genovese Olly ha vinto il Festival di Sanremo nel 2025?",
+  "choices": [
+    "Polvere",
+    "Balorda nostalgia",
+    "Devastante"
+  ],
+  "answer": 1,
+  "explain": "Olly ha vinto il Festival di Sanremo 2025 con Balorda nostalgia."
+},
+{
+  "category": "musica",
+  "question": "Quale borgo genovese ispirò la canzone «La gatta» di Gino Paoli?",
+  "choices": [
+    "Nervi",
+    "Pegli",
+    "Boccadasse"
+  ],
+  "answer": 2,
+  "explain": "La canzone è legata al periodo in cui Paoli abitava a Boccadasse."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante portò al successo «Il cielo in una stanza» di Gino Paoli nel 1960?",
+  "choices": [
+    "Mina",
+    "Ornella Vanoni",
+    "Milva"
+  ],
+  "answer": 0,
+  "explain": "La versione di Mina del 1960 rese celebre il brano scritto da Paoli."
+},
+{
+  "category": "musica",
+  "question": "Quale squadra di calcio tifa il cantante genovese Olly?",
+  "choices": [
+    "Genoa",
+    "Sampdoria",
+    "Virtus Entella"
+  ],
+  "answer": 1,
+  "explain": "Olly è un tifoso della Sampdoria."
+},
+{
+  "category": "musica",
+  "question": "Quale cantautore scrisse e interpretò la celebre canzone per bambini «La tartaruga»?",
+  "choices": [
+    "Gino Paoli",
+    "Francesco Baccini",
+    "Bruno Lauzi"
+  ],
+  "answer": 2,
+  "explain": "La tartaruga è uno dei celebri brani per bambini di Bruno Lauzi."
+},
+{
+  "category": "musica",
+  "question": "Quale artista genovese partecipò a Sanremo 2025 con «La tana del granchio»?",
+  "choices": [
+    "Bresh",
+    "Alfa",
+    "Tedua"
+  ],
+  "answer": 0,
+  "explain": "Bresh presentò La tana del granchio al Festival del 2025."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante interpretò «Senza fine», scritta da Gino Paoli nel 1961?",
+  "choices": [
+    "Mina",
+    "Ornella Vanoni",
+    "Iva Zanicchi"
+  ],
+  "answer": 1,
+  "explain": "Ornella Vanoni incise Senza fine nel 1961."
+},
+{
+  "category": "musica",
+  "question": "Con quale artista internazionale Alfa collaborò nel 2025 per il brano «A me mi piace»?",
+  "choices": [
+    "Mika",
+    "James Blunt",
+    "Manu Chao"
+  ],
+  "answer": 2,
+  "explain": "Il brano vede la collaborazione di Manu Chao."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo genovese realizzò la canzone «Supereroi», utilizzata come sigla delle Iene?",
+  "choices": [
+    "Meganoidi",
+    "Ex-Otago",
+    "Buio Pesto"
+  ],
+  "answer": 0,
+  "explain": "Supereroi dei Meganoidi fu utilizzata come sigla del programma Le Iene."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante ligure partecipò al Festival di Sanremo 2024 con «Sinceramente»?",
+  "choices": [
+    "Arisa",
+    "Annalisa",
+    "Emma"
+  ],
+  "answer": 1,
+  "explain": "Annalisa presentò Sinceramente a Sanremo nel 2024."
 }
 );
