@@ -342,5 +342,229 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Pece e stoppa erano materiali impiegati per rendere stagne le imbarcazioni in legno."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale mestiere svolgeva chi veniva chiamato O Maxin?",
+    "choices": [
+      "Lo spazzacamino",
+      "Il netturbino",
+      "L’accalappiacani"
+    ],
+    "answer": 2,
+    "explain": "O Maxin era un appellativo popolare dell’accalappiacani."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi veniva chiamato Fenian?",
+    "choices": [
+      "Un fannullone",
+      "Un perdigiorno chiacchierone",
+      "Un ubriacone"
+    ],
+    "answer": 0,
+    "explain": "Fenian indica chi non ha voglia di lavorare."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale nome proprio corrisponde Breuxo?",
+    "choices": [
+      "Bartolomeo",
+      "Ambrogio",
+      "Bonifacio"
+    ],
+    "answer": 1,
+    "explain": "Breuxo è la forma genovese del nome Ambrogio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Qual è il significato letterale di Pigheuggio, appellativo rivolto agli avari?",
+    "choices": [
+      "Pulce",
+      "Zecca",
+      "Pidocchio"
+    ],
+    "answer": 2,
+    "explain": "Pigheuggio significa letteralmente pidocchio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Scarsumme?",
+    "choices": [
+      "Una persona avara",
+      "Una persona magra",
+      "Una persona povera"
+    ],
+    "answer": 0,
+    "explain": "Scarsumme indica una persona avara."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale nome proprio corrisponde Grigheu?",
+    "choices": [
+      "Giorgio",
+      "Gregorio",
+      "Guglielmo"
+    ],
+    "answer": 1,
+    "explain": "Grigheu è una forma genovese del nome Gregorio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene definito Desaugiaddo?",
+    "choices": [
+      "Una persona sfortunata",
+      "Una persona disordinata",
+      "Una persona sfaccendata"
+    ],
+    "answer": 2,
+    "explain": "Desaugiaddo indica una persona sfaccendata."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale nome proprio corrisponde Gólie?",
+    "choices": [
+      "Guglielmo",
+      "Giuliano",
+      "Guido"
+    ],
+    "answer": 0,
+    "explain": "Gólie è una forma genovese del nome Guglielmo."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Ciætezzoso?",
+    "choices": [
+      "Un lamentoso",
+      "Un pettegolo",
+      "Un sospettoso"
+    ],
+    "answer": 1,
+    "explain": "Ciætezzoso indica una persona incline al pettegolezzo."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa letteralmente il soprannome popolare Sciamaddino?",
+    "choices": [
+      "Piccolo fumaiolo",
+      "Piccolo fiammifero",
+      "Piccola fiammata"
+    ],
+    "answer": 2,
+    "explain": "Sciamaddino significa letteralmente piccola fiammata."
+  }
+);
+
+// Curiosita linguistiche
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Da quale termine latino deriva il genovese «Sciamma» (fiamma)?",
+    "choices": [
+      "Fumus",
+      "Flamma",
+      "Flamen"
+    ],
+    "answer": 1,
+    "explain": "Sciamma deriva dal latino flamma attraverso l'evoluzione del gruppo consonantico iniziale."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale consonante latina è progressivamente scomparsa nell'evoluzione da «Farina» al genovese «Fæña»?",
+    "choices": [
+      "F",
+      "N",
+      "R"
+    ],
+    "answer": 2,
+    "explain": "La r intervocalica è caduta nel corso dell'evoluzione della parola."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si è trasformato il latino «Capra» nel genovese?",
+    "choices": [
+      "Crava",
+      "Cava",
+      "Carpa"
+    ],
+    "answer": 0,
+    "explain": "Crava presenta uno spostamento della r e la trasformazione della p in v."
+  },
+  {
+    "category": "dialetto",
+    "question": "In quale isola del Mediterraneo si parla tradizionalmente il bonifacino, una varietà di origine ligure?",
+    "choices": [
+      "Elba",
+      "Corsica",
+      "Malta"
+    ],
+    "answer": 1,
+    "explain": "Il bonifacino è la varietà ligure tradizionale di Bonifacio, in Corsica."
+  },
+  {
+    "category": "dialetto",
+    "question": "In quale attuale Paese si trovava l'isola da cui prende nome il dialetto tabarchino?",
+    "choices": [
+      "Algeria",
+      "Marocco",
+      "Tunisia"
+    ],
+    "answer": 2,
+    "explain": "Tabarca si trova sulla costa settentrionale della Tunisia."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale termine latino è all'origine del genovese «Ciammâ» (chiamare)?",
+    "choices": [
+      "Clamare",
+      "Cantare",
+      "Calmare"
+    ],
+    "answer": 0,
+    "explain": "Ciammâ deriva dal latino clamare, gridare o chiamare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale fenomeno linguistico è all'origine della parola «Mugugno»?",
+    "choices": [
+      "Una contrazione di più parole",
+      "Un'imitazione di un suono",
+      "Un prestito da un'altra lingua"
+    ],
+    "answer": 1,
+    "explain": "L'origine è generalmente ricondotta a una formazione espressiva di carattere onomatopeico."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale squadra di calcio argentina è conosciuta con l'appellativo «Xeneizes», derivato dal genovese?",
+    "choices": [
+      "River Plate",
+      "Racing Club",
+      "Boca Juniors"
+    ],
+    "answer": 2,
+    "explain": "Il soprannome del Boca Juniors richiama la presenza storica degli immigrati genovesi nel quartiere della Boca."
+  },
+  {
+    "category": "dialetto",
+    "question": "In quale secolo sono documentate le prime raccolte di vocaboli dell'area linguistica ligure?",
+    "choices": [
+      "XIV secolo",
+      "XVI secolo",
+      "XVIII secolo"
+    ],
+    "answer": 0,
+    "explain": "La tradizione lessicografica ligure comprende testimonianze medievali del Trecento."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale lingua avrebbe influenzato la formazione del pronome genovese di cortesia «Vusciâ», secondo gli studi linguistici?",
+    "choices": [
+      "Francese",
+      "Spagnolo",
+      "Portoghese"
+    ],
+    "answer": 1,
+    "explain": "Una delle spiegazioni proposte collega la forma di cortesia a un influsso spagnolo."
   }
 );

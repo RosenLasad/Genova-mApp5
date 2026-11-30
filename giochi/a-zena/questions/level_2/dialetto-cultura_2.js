@@ -430,5 +430,229 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Il detto invita ad accettare una perdita minore per evitarne una più grave."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Legera?",
+    "choices": [
+      "Un fannullone",
+      "Un mascalzone",
+      "Un ingenuo"
+    ],
+    "answer": 1,
+    "explain": "Legera è un appellativo popolare per un mascalzone."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Pigheuggio in senso figurato?",
+    "choices": [
+      "Un opportunista",
+      "Un approfittatore",
+      "Un avaro"
+    ],
+    "answer": 2,
+    "explain": "In senso figurato, pigheuggio indica una persona avara."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Rascia?",
+    "choices": [
+      "Un seccatore",
+      "Un bugiardo",
+      "Un brontolone"
+    ],
+    "answer": 0,
+    "explain": "Rascia è un appellativo riferito a un seccatore."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Malemmo?",
+    "choices": [
+      "Un fifone",
+      "Un bullo",
+      "Un disobbediente"
+    ],
+    "answer": 1,
+    "explain": "Malemmo indica un bullo o una persona prepotente."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Çiöto in senso figurato?",
+    "choices": [
+      "Un disordinato",
+      "Un fannullone",
+      "Uno sporcaccione"
+    ],
+    "answer": 2,
+    "explain": "In senso figurato, çiöto indica uno sporcaccione."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Tarlucco?",
+    "choices": [
+      "Uno sciocco",
+      "Un testardo",
+      "Un noioso"
+    ],
+    "answer": 0,
+    "explain": "Tarlucco è un appellativo per una persona sciocca."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come vengono scherzosamente chiamate le persone Incatranæ?",
+    "choices": [
+      "Quelle molto abbronzate",
+      "Quelle ubriache",
+      "Quelle molto sporche"
+    ],
+    "answer": 1,
+    "explain": "Incatranæ è un appellativo scherzoso riferito alle persone ubriache."
+  },
+  {
+    "category": "dialetto",
+    "question": "Di quale nome proprio è diminutivo Nâne?",
+    "choices": [
+      "Antonio",
+      "Gaetano",
+      "Giovanni"
+    ],
+    "answer": 2,
+    "explain": "Nâne è una forma familiare genovese del nome Giovanni."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Battibirba?",
+    "choices": [
+      "Un fannullone",
+      "Un attaccabrighe",
+      "Un chiacchierone"
+    ],
+    "answer": 0,
+    "explain": "Battibirba indica un fannullone."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale nome proprio corrisponde l’appellativo Chille?",
+    "choices": [
+      "Michele",
+      "Achille",
+      "Gabriele"
+    ],
+    "answer": 1,
+    "explain": "Chille è una forma familiare del nome Achille."
+  }
+);
+
+// Curiosita linguistiche
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Da quale lingua mediterranea è giunto al genovese il termine «Mandillo»?",
+    "choices": [
+      "Arabo",
+      "Greco",
+      "Catalano"
+    ],
+    "answer": 1,
+    "explain": "Il termine è ricondotto al greco mandilion, di origine latina."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale città italiana viene generalmente ricondotta l'origine del termine inglese «Jeans»?",
+    "choices": [
+      "Venezia",
+      "Livorno",
+      "Genova"
+    ],
+    "answer": 2,
+    "explain": "Il nome del tessuto jean è generalmente ricondotto al nome di Genova attraverso il francese."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si pronuncia la lettera «X» nella parola genovese «Piaxei»?",
+    "choices": [
+      "Come la J francese",
+      "Come la X italiana",
+      "Come la J spagnola"
+    ],
+    "answer": 0,
+    "explain": "La x genovese rappresenta una fricativa postalveolare sonora, come la j francese."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale suono rappresenta la lettera «Ç» nella parola «Çento»?",
+    "choices": [
+      "La C di cena",
+      "La S di sole",
+      "La Z di zaino"
+    ],
+    "answer": 1,
+    "explain": "La cediglia indica qui il suono della s sorda."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale suono rappresenta normalmente il simbolo «Æ» nella grafia genovese?",
+    "choices": [
+      "Una A chiusa",
+      "Il dittongo AI",
+      "Una E aperta lunga"
+    ],
+    "answer": 2,
+    "explain": "La grafia æ rappresenta una e aperta lunga."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si forma il plurale genovese di «Can» (cane)?",
+    "choices": [
+      "Chen",
+      "Cani",
+      "Canin"
+    ],
+    "answer": 0,
+    "explain": "Il plurale presenta un cambiamento della vocale rispetto al singolare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si forma il plurale genovese di «Naso»?",
+    "choices": [
+      "Nasi",
+      "Naxi",
+      "Nase"
+    ],
+    "answer": 1,
+    "explain": "Naxi è la forma plurale proposta nella grafia genovese."
+  },
+  {
+    "category": "dialetto",
+    "question": "In quale principato europeo si parla tradizionalmente una varietà linguistica di origine ligure?",
+    "choices": [
+      "Andorra",
+      "Liechtenstein",
+      "Monaco"
+    ],
+    "answer": 2,
+    "explain": "Il monegasco è una varietà linguistica ligure."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si dice «Voi» in genovese, riferendosi a un gruppo maschile o misto?",
+    "choices": [
+      "Viatri",
+      "Niatri",
+      "Liatri"
+    ],
+    "answer": 0,
+    "explain": "Viatri è il pronome tonico di seconda persona plurale."
+  },
+  {
+    "category": "dialetto",
+    "question": "Da quale termine latino deriva il genovese «Ciù» (più)?",
+    "choices": [
+      "Prius",
+      "Plus",
+      "Plenus"
+    ],
+    "answer": 1,
+    "explain": "Ciù deriva dal latino plus, come l'italiano più."
   }
 );

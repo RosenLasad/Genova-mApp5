@@ -463,5 +463,229 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Chi comprende facilmente non ha bisogno di lunghe spiegazioni."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Contamusse?",
+    "choices": [
+      "Un bugiardo",
+      "Un pettegolo",
+      "Un presuntuoso"
+    ],
+    "answer": 0,
+    "explain": "Contamusse indica chi racconta frottole."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Sciachelo?",
+    "choices": [
+      "Una persona dispettosa",
+      "Una persona ingenua",
+      "Una persona pigra"
+    ],
+    "answer": 1,
+    "explain": "Sciachelo è un appellativo per una persona ingenua."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Pigna?",
+    "choices": [
+      "Una persona testarda",
+      "Una persona noiosa",
+      "Una persona tirchia"
+    ],
+    "answer": 2,
+    "explain": "Pigna è un appellativo scherzoso rivolto a chi è tirchio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Pellandron?",
+    "choices": [
+      "Un fannullone",
+      "Un vagabondo",
+      "Un imbroglione"
+    ],
+    "answer": 0,
+    "explain": "Pellandron indica chi è pigro e non ha voglia di lavorare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Nescio?",
+    "choices": [
+      "Una persona maleducata",
+      "Una persona poco intelligente",
+      "Una persona distratta"
+    ],
+    "answer": 1,
+    "explain": "Nescio indica una persona sciocca o poco intelligente."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi veniva tradizionalmente chiamato Gabibbo?",
+    "choices": [
+      "Un marinaio",
+      "Un commerciante ambulante",
+      "Una persona non ligure"
+    ],
+    "answer": 2,
+    "explain": "Gabibbo è un appellativo popolare rivolto a chi proviene da fuori della Liguria."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Attaccapomelli?",
+    "choices": [
+      "Una persona logorroica",
+      "Una persona curiosa",
+      "Una persona litigiosa"
+    ],
+    "answer": 0,
+    "explain": "Attaccapomelli indica chi intrattiene gli altri con discorsi interminabili."
+  },
+  {
+    "category": "dialetto",
+    "question": "Da quale nome proprio deriva Baciccia?",
+    "choices": [
+      "Giacomo",
+      "Giovanni Battista",
+      "Bartolomeo"
+    ],
+    "answer": 1,
+    "explain": "Baciccia è una forma popolare del nome Giovanni Battista."
+  },
+  {
+    "category": "dialetto",
+    "question": "Chi viene chiamato Cucullo in senso figurato?",
+    "choices": [
+      "Un goloso",
+      "Un pasticcione",
+      "Un credulone"
+    ],
+    "answer": 2,
+    "explain": "In senso figurato, cucullo indica una persona credulona."
+  },
+  {
+    "category": "dialetto",
+    "question": "Di quale nome proprio è diminutivo Pippo nella tradizione genovese?",
+    "choices": [
+      "Giuseppe",
+      "Filippo",
+      "Pietro"
+    ],
+    "answer": 0,
+    "explain": "Nella tradizione genovese Pippo può essere un diminutivo di Giuseppe."
+  }
+);
+
+// Curiosita linguistiche
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Da quale lingua deriva la maggior parte del vocabolario genovese?",
+    "choices": [
+      "Latino",
+      "Greco",
+      "Germanico"
+    ],
+    "answer": 0,
+    "explain": "Il genovese deriva principalmente dal latino parlato."
+  },
+  {
+    "category": "dialetto",
+    "question": "Da quale lingua deriva la parola «Camallo»?",
+    "choices": [
+      "Turco",
+      "Arabo",
+      "Greco"
+    ],
+    "answer": 1,
+    "explain": "Camallo deriva dall'arabo hammal, portatore di carichi."
+  },
+  {
+    "category": "dialetto",
+    "question": "Attraverso quale ambito lavorativo la parola genovese «Mugugno» si è diffusa nella lingua italiana?",
+    "choices": [
+      "Commercio",
+      "Artigianato",
+      "Marineria"
+    ],
+    "answer": 2,
+    "explain": "Il termine si è diffuso nell'italiano attraverso il linguaggio marinaresco."
+  },
+  {
+    "category": "dialetto",
+    "question": "A quale famiglia linguistica appartiene il genovese?",
+    "choices": [
+      "Romanza",
+      "Germanica",
+      "Celtica"
+    ],
+    "answer": 0,
+    "explain": "Il genovese appartiene alle lingue romanze, derivate dal latino."
+  },
+  {
+    "category": "dialetto",
+    "question": "In quale regione italiana si parla ancora il tabarchino, una varietà di origine ligure?",
+    "choices": [
+      "Sicilia",
+      "Sardegna",
+      "Toscana"
+    ],
+    "answer": 1,
+    "explain": "Il tabarchino è parlato soprattutto a Carloforte e Calasetta, in Sardegna."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si pronuncia normalmente la lettera «Z» nella parola «Zena»?",
+    "choices": [
+      "Come la Z di zaino",
+      "Come la Z di pizza",
+      "Come la S di rosa"
+    ],
+    "answer": 2,
+    "explain": "La z rappresenta in questo caso una s sonora."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale articolo determinativo maschile singolare si utilizza in genovese?",
+    "choices": [
+      "O",
+      "U",
+      "E"
+    ],
+    "answer": 0,
+    "explain": "L'articolo maschile singolare nella grafia genovese è o."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale pronome personale genovese corrisponde all'italiano «Io»?",
+    "choices": [
+      "Me",
+      "Mi",
+      "Mê"
+    ],
+    "answer": 1,
+    "explain": "Mi è il pronome personale tonico di prima persona singolare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si dice «Noi» in genovese?",
+    "choices": [
+      "Viatri",
+      "Liatri",
+      "Niatri"
+    ],
+    "answer": 2,
+    "explain": "Niatri corrisponde a noi, nella forma maschile o mista."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale attività favorì maggiormente la diffusione del genovese nel Mediterraneo durante i secoli della Repubblica?",
+    "choices": [
+      "Il commercio marittimo",
+      "L'agricoltura",
+      "L'attività manifatturiera"
+    ],
+    "answer": 0,
+    "explain": "Le reti commerciali e marittime genovesi favorirono la diffusione della lingua."
   }
 );
