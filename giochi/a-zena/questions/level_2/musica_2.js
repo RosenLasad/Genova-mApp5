@@ -513,3 +513,116 @@ window.QUIZ_QUESTIONS.push(
   "explain": "Il brano riprende la tradizione della canzone milanese La Balilla."
 }
 );
+
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "In quale anno si formarono i New Trolls?",
+  "choices": [
+    "1964",
+    "1967",
+    "1970"
+  ],
+  "answer": 1,
+  "explain": "I New Trolls si formarono a Genova nel 1967."
+},
+{
+  "category": "musica",
+  "question": "Da quale gruppo provenivano tre dei fondatori dei Matia Bazar?",
+  "choices": [
+    "Gleemen",
+    "Delirium",
+    "Jet"
+  ],
+  "answer": 2,
+  "explain": "Piero Cassano, Aldo Stellita e Carlo Marrale provenivano dai Jet."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante lasciò i Ricchi e Poveri nel 1981?",
+  "choices": [
+    "Marina Occhiena",
+    "Angela Brambati",
+    "Franco Gatti"
+  ],
+  "answer": 0,
+  "explain": "Marina Occhiena lasciò il quartetto nel 1981, che proseguì come trio."
+},
+{
+  "category": "musica",
+  "question": "Quale compositore collaborò con i New Trolls alla realizzazione di «Concerto grosso» del 1971?",
+  "choices": [
+    "Ennio Morricone",
+    "Luis Bacalov",
+    "Giampiero Reverberi"
+  ],
+  "answer": 1,
+  "explain": "Luis Bacalov firmò le musiche alla base del progetto che univa rock e musica orchestrale."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante sostituì Antonella Ruggiero nei Matia Bazar dopo il suo abbandono nel 1989?",
+  "choices": [
+    "Roberta Faccani",
+    "Silvia Mezzanotte",
+    "Laura Valente"
+  ],
+  "answer": 2,
+  "explain": "Laura Valente divenne la nuova voce dei Matia Bazar dopo l'uscita di Ruggiero."
+},
+{
+  "category": "musica",
+  "question": "Quale quartiere genovese dà il titolo a un album degli Ex-Otago del 2016?",
+  "choices": [
+    "Marassi",
+    "Albaro",
+    "Castelletto"
+  ],
+  "answer": 0,
+  "explain": "Marassi è il titolo dell'album degli Ex-Otago pubblicato nel 2016."
+},
+{
+  "category": "musica",
+  "question": "Con quale cantante i Ricchi e Poveri presentarono «Che sarà» a Sanremo nel 1971?",
+  "choices": [
+    "Nicola Di Bari",
+    "José Feliciano",
+    "Sergio Endrigo"
+  ],
+  "answer": 1,
+  "explain": "José Feliciano interpretò Che sarà in abbinamento con i Ricchi e Poveri."
+},
+{
+  "category": "musica",
+  "question": "Quale strumento suonava Giancarlo Golzi nei Matia Bazar?",
+  "choices": [
+    "Basso",
+    "Tastiere",
+    "Batteria"
+  ],
+  "answer": 2,
+  "explain": "Giancarlo Golzi era il batterista della formazione."
+},
+{
+  "category": "musica",
+  "question": "Con quale canzone i Matia Bazar vinsero nuovamente Sanremo nel 2002?",
+  "choices": [
+    "Messaggio d'amore",
+    "Brivido caldo",
+    "Grido d'amore"
+  ],
+  "answer": 0,
+  "explain": "Messaggio d'amore vinse il Festival di Sanremo del 2002."
+},
+{
+  "category": "musica",
+  "question": "Come si intitolava il primo album dei New Trolls, pubblicato nel 1968?",
+  "choices": [
+    "Searching for a Land",
+    "Senza orario senza bandiera",
+    "Concerto grosso"
+  ],
+  "answer": 1,
+  "explain": "Senza orario senza bandiera fu il primo album dei New Trolls."
+}
+);

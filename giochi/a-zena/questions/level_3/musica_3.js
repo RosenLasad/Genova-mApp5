@@ -458,3 +458,116 @@ window.QUIZ_QUESTIONS.push(
   "explain": "A daeta indica il particolare modo di porgere la melodia e il testo nel canto."
 }
 );
+
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "Come si chiamavano i Delirium prima di adottare il loro nome definitivo?",
+  "choices": [
+    "I Corsari",
+    "I Satelliti",
+    "I Sagittari"
+  ],
+  "answer": 2,
+  "explain": "La formazione nacque con il nome I Sagittari, prima di diventare Delirium."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo genovese pubblicò nel 1972 l'album «Passio secundum Mattheum»?",
+  "choices": [
+    "Latte e Miele",
+    "Garybaldi",
+    "Nuova Idea"
+  ],
+  "answer": 0,
+  "explain": "Passio secundum Mattheum è un album di rock progressivo dei Latte e Miele."
+},
+{
+  "category": "musica",
+  "question": "Quale poeta genovese contribuì ai testi dell'album «Senza orario senza bandiera» dei New Trolls?",
+  "choices": [
+    "Edoardo Sanguineti",
+    "Riccardo Mannerini",
+    "Giorgio Caproni"
+  ],
+  "answer": 1,
+  "explain": "Riccardo Mannerini contribuì ai testi del disco, realizzato anche con Fabrizio De André."
+},
+{
+  "category": "musica",
+  "question": "Quale nome assunsero i Gleemen nel 1971?",
+  "choices": [
+    "Nuova Idea",
+    "Delirium",
+    "Garybaldi"
+  ],
+  "answer": 2,
+  "explain": "I Gleemen cambiarono nome in Garybaldi nel 1971."
+},
+{
+  "category": "musica",
+  "question": "Quale chitarrista era conosciuto con il soprannome di Bambi Fossati?",
+  "choices": [
+    "Pier Niccolò Fossati",
+    "Roberto Fossati",
+    "Giorgio Fossati"
+  ],
+  "answer": 0,
+  "explain": "Pier Niccolò Fossati, detto Bambi, fu il chitarrista dei Gleemen e dei Garybaldi."
+},
+{
+  "category": "musica",
+  "question": "Quale celebre fumettista realizzò la copertina dell'album «Nuda» dei Garybaldi?",
+  "choices": [
+    "Hugo Pratt",
+    "Guido Crepax",
+    "Sergio Toppi"
+  ],
+  "answer": 1,
+  "explain": "La copertina di Nuda, album del 1972, fu realizzata da Guido Crepax."
+},
+{
+  "category": "musica",
+  "question": "Di quale gruppo ligure faceva parte Giancarlo Golzi prima di fondare i Matia Bazar?",
+  "choices": [
+    "Latte e Miele",
+    "Nuova Idea",
+    "Museo Rosenbach"
+  ],
+  "answer": 2,
+  "explain": "Golzi era stato batterista dei Museo Rosenbach."
+},
+{
+  "category": "musica",
+  "question": "Come si intitolava il primo album dei Delirium, pubblicato nel 1971?",
+  "choices": [
+    "Dolce acqua",
+    "Lo scemo e il villaggio",
+    "Viaggio negli arcipelaghi del tempo"
+  ],
+  "answer": 0,
+  "explain": "Dolce acqua fu il primo album dei Delirium."
+},
+{
+  "category": "musica",
+  "question": "Con quale brano dei Beatles esordirono discograficamente i Gleemen nel 1968?",
+  "choices": [
+    "Hey Jude",
+    "Lady Madonna",
+    "Get Back"
+  ],
+  "answer": 1,
+  "explain": "I Gleemen incisero una versione di Lady Madonna nel loro primo singolo."
+},
+{
+  "category": "musica",
+  "question": "Per quale film Luis Bacalov compose le musiche da cui nacque il primo «Concerto grosso» dei New Trolls?",
+  "choices": [
+    "Milano calibro 9",
+    "Il grande duello",
+    "La vittima designata"
+  ],
+  "answer": 2,
+  "explain": "Le musiche di Bacalov per La vittima designata furono alla base del Concerto grosso dei New Trolls."
+}
+);

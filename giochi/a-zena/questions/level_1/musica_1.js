@@ -546,3 +546,116 @@ window.QUIZ_QUESTIONS.push(
   "explain": "Mario Cappello firmò la canzone insieme ad Attilio Margutti."
 }
 );
+
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "Chi era la cantante della formazione originale dei Matia Bazar?",
+  "choices": [
+    "Antonella Ruggiero",
+    "Silvia Mezzanotte",
+    "Laura Valente"
+  ],
+  "answer": 0,
+  "explain": "Antonella Ruggiero fu la voce della formazione originaria dei Matia Bazar."
+},
+{
+  "category": "musica",
+  "question": "Quanti erano originariamente i componenti dei Ricchi e Poveri?",
+  "choices": [
+    "Tre",
+    "Quattro",
+    "Cinque"
+  ],
+  "answer": 1,
+  "explain": "Il gruppo nacque come quartetto con Angela Brambati, Marina Occhiena, Angelo Sotgiu e Franco Gatti."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo portò al successo la canzone «Jesahel»?",
+  "choices": [
+    "New Trolls",
+    "Latte e Miele",
+    "Delirium"
+  ],
+  "answer": 2,
+  "explain": "I Delirium presentarono Jesahel al Festival di Sanremo del 1972."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo genovese portò al successo «Una miniera»?",
+  "choices": [
+    "New Trolls",
+    "Delirium",
+    "Garybaldi"
+  ],
+  "answer": 0,
+  "explain": "Una miniera è uno dei brani più noti dei New Trolls, pubblicato nel 1969."
+},
+{
+  "category": "musica",
+  "question": "Con quale canzone i Ricchi e Poveri vinsero il Festival di Sanremo nel 1985?",
+  "choices": [
+    "Mamma Maria",
+    "Se m'innamoro",
+    "Sarà perché ti amo"
+  ],
+  "answer": 1,
+  "explain": "I Ricchi e Poveri vinsero Sanremo 1985 con Se m'innamoro."
+},
+{
+  "category": "musica",
+  "question": "Quale componente dei Ricchi e Poveri era soprannominata «la brunetta»?",
+  "choices": [
+    "Marina Occhiena",
+    "Antonella Ruggiero",
+    "Angela Brambati"
+  ],
+  "answer": 2,
+  "explain": "Angela Brambati era conosciuta come la brunetta del gruppo."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo portò al successo la canzone «Vacanze romane»?",
+  "choices": [
+    "Matia Bazar",
+    "New Trolls",
+    "Ricchi e Poveri"
+  ],
+  "answer": 0,
+  "explain": "I Matia Bazar presentarono Vacanze romane a Sanremo nel 1983."
+},
+{
+  "category": "musica",
+  "question": "Quale musicista fu uno dei fondatori dei New Trolls?",
+  "choices": [
+    "Piero Cassano",
+    "Vittorio De Scalzi",
+    "Angelo Sotgiu"
+  ],
+  "answer": 1,
+  "explain": "Vittorio De Scalzi fu tra i fondatori della formazione genovese."
+},
+{
+  "category": "musica",
+  "question": "Con quale brano i Matia Bazar vinsero il Festival di Sanremo nel 1978?",
+  "choices": [
+    "Solo tu",
+    "Per un'ora d'amore",
+    "…e dirsi ciao"
+  ],
+  "answer": 2,
+  "explain": "I Matia Bazar ottennero la vittoria nel 1978 con …e dirsi ciao."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo genovese ha portato al successo il brano «Cinghiali incazzati»?",
+  "choices": [
+    "Ex-Otago",
+    "Meganoidi",
+    "GnuQuartet"
+  ],
+  "answer": 0,
+  "explain": "Cinghiali incazzati è un brano degli Ex-Otago."
+}
+);
