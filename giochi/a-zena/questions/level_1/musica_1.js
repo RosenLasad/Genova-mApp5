@@ -204,3 +204,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il Club Tenco nacque nel 1972; la prima rassegna si svolse nel 1974."
   }
 );
+
+// Canzoni e testi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "Quanti sono i papaveri rossi nella canzone «La guerra di Piero» di De André?",
+    "choices": [
+      "30",
+      "100",
+      "1000"
+    ],
+    "answer": 2,
+    "explain": "Il numero evocato nella canzone è mille."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore portò al successo «Sapore di sale»?",
+    "choices": [
+      "Bruno Lauzi",
+      "Gino Paoli",
+      "Luigi Tenco"
+    ],
+    "answer": 1,
+    "explain": "Gino Paoli pubblicò il brano nel 1963."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore interpretò «Mi sono innamorato di te»?",
+    "choices": [
+      "Umberto Bindi",
+      "Gino Paoli",
+      "Luigi Tenco"
+    ],
+    "answer": 2,
+    "explain": "Luigi Tenco incise il brano nel 1962."
+  },
+  {
+    "category": "musica",
+    "question": "In quale accento è cantata la canzone «Don Raffaè» di De André?",
+    "choices": [
+      "Napoletano",
+      "Sardo",
+      "Genovese"
+    ],
+    "answer": 0,
+    "explain": "Il brano adotta una marcata caratterizzazione napoletana."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore interpretò «Il nostro concerto»?",
+    "choices": [
+      "Bruno Lauzi",
+      "Umberto Bindi",
+      "Gino Paoli"
+    ],
+    "answer": 1,
+    "explain": "Umberto Bindi pubblicò il brano nel 1960."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore è l'autore di «La mia banda suona il rock»?",
+    "choices": [
+      "Francesco Baccini",
+      "Edoardo Bennato",
+      "Ivano Fossati"
+    ],
+    "answer": 2,
+    "explain": "Il brano dà il titolo a un album di Fossati del 1979."
+  },
+  {
+    "category": "musica",
+    "question": "Quale canzone di De André racconta l'arrivo di una donna che sconvolge la vita di un paese?",
+    "choices": [
+      "Bocca di Rosa",
+      "Via del Campo",
+      "Marinella"
+    ],
+    "answer": 0,
+    "explain": "Bocca di Rosa racconta l'arrivo di una donna che turba le convenzioni di un paese."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore interpretò «Ritornerai»?",
+    "choices": [
+      "Luigi Tenco",
+      "Bruno Lauzi",
+      "Umberto Bindi"
+    ],
+    "answer": 1,
+    "explain": "Ritornerai è uno dei brani più noti di Bruno Lauzi."
+  },
+  {
+    "category": "musica",
+    "question": "Con quale canzone Luigi Tenco partecipò al Festival di Sanremo del 1967?",
+    "choices": [
+      "Vedrai, vedrai",
+      "Lontano, lontano",
+      "Ciao amore, ciao"
+    ],
+    "answer": 2,
+    "explain": "Tenco presentò Ciao amore, ciao in abbinamento con Dalida."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore genovese portò al successo «Le donne di Modena»?",
+    "choices": [
+      "Francesco Baccini",
+      "Ivano Fossati",
+      "Bruno Lauzi"
+    ],
+    "answer": 0,
+    "explain": "Francesco Baccini incise il brano nel 1990."
+  }
+);

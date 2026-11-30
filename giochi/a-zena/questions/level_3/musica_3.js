@@ -116,3 +116,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "I Cavalieri furono una delle prime formazioni discografiche di Tenco."
   }
 );
+
+// Canzoni e testi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "Quale compositore curò l'arrangiamento di «Sapore di sale» di Gino Paoli?",
+    "choices": [
+      "Luis Bacalov",
+      "Giampiero Reverberi",
+      "Ennio Morricone"
+    ],
+    "answer": 2,
+    "explain": "L'arrangiamento del brano del 1963 fu curato da Ennio Morricone."
+  },
+  {
+    "category": "musica",
+    "question": "Quale evento realmente accaduto a Genova fa da sfondo alla canzone «Dolcenera» di De André?",
+    "choices": [
+      "L'alluvione",
+      "Uno sciopero portuale",
+      "Il naufragio di una petroliera"
+    ],
+    "answer": 0,
+    "explain": "La canzone intreccia un'alluvione genovese con la vicenda di un amore immaginato."
+  },
+  {
+    "category": "musica",
+    "question": "Con quale titolo inglese la cantante Cilla Black portò al successo «Il mio mondo» di Umberto Bindi?",
+    "choices": [
+      "All My Love",
+      "You're My World",
+      "My Only Love"
+    ],
+    "answer": 1,
+    "explain": "La versione inglese di Cilla Black raggiunse il successo nel 1964."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore canadese scrisse «Suzanne», successivamente interpretata in italiano da De André?",
+    "choices": [
+      "Neil Young",
+      "Gordon Lightfoot",
+      "Leonard Cohen"
+    ],
+    "answer": 2,
+    "explain": "Suzanne è una composizione di Leonard Cohen."
+  },
+  {
+    "category": "musica",
+    "question": "A quali testi religiosi si ispirò principalmente De André per l'album «La buona novella»?",
+    "choices": [
+      "Vangeli apocrifi",
+      "Salmi",
+      "Lettere degli apostoli"
+    ],
+    "answer": 0,
+    "explain": "L'album del 1970 rielabora episodi tratti dai Vangeli apocrifi."
+  },
+  {
+    "category": "musica",
+    "question": "In quale album di Ivano Fossati compare la canzone «Chi guarda Genova»?",
+    "choices": [
+      "Discanto",
+      "La pianta del tè",
+      "Lindbergh"
+    ],
+    "answer": 1,
+    "explain": "Il brano compare nell'album La pianta del tè del 1988."
+  },
+  {
+    "category": "musica",
+    "question": "Quale canzone di De André racconta il naufragio di una nave mercantile davanti al porto di Genova nel 1970?",
+    "choices": [
+      "Sidún",
+      "Le acciughe fanno il pallone",
+      "Parlando del naufragio della London Valour"
+    ],
+    "answer": 2,
+    "explain": "La canzone prende spunto dal naufragio della London Valour del 9 aprile 1970."
+  },
+  {
+    "category": "musica",
+    "question": "Quale scrittore e musicista francese compose «Il disertore», interpretata anche da Ivano Fossati?",
+    "choices": [
+      "Boris Vian",
+      "Jacques Prévert",
+      "Georges Brassens"
+    ],
+    "answer": 0,
+    "explain": "Il brano deriva da Le Déserteur di Boris Vian."
+  },
+  {
+    "category": "musica",
+    "question": "Quale compositore collaborò alle musiche dell'album di De André «Non al denaro non all'amore né al cielo»?",
+    "choices": [
+      "Ennio Morricone",
+      "Nicola Piovani",
+      "Riz Ortolani"
+    ],
+    "answer": 1,
+    "explain": "Nicola Piovani collaborò alla parte musicale dell'album del 1971."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante contribuì al successo di De André interpretando «La canzone di Marinella» nel 1967?",
+    "choices": [
+      "Milva",
+      "Ornella Vanoni",
+      "Mina"
+    ],
+    "answer": 2,
+    "explain": "Mina incise il brano nel 1967, contribuendo alla notorietà di De André."
+  }
+);

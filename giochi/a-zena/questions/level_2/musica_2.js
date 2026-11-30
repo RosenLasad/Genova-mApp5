@@ -171,3 +171,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Renato Zero sostenne la realizzazione di Di coraggio non si muore."
   }
 );
+
+// Canzoni e testi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "Quale musicista collaborò con De André alla realizzazione dell'album «Crêuza de mä»?",
+    "choices": [
+      "Nicola Piovani",
+      "Mauro Pagani",
+      "Massimo Bubola"
+    ],
+    "answer": 1,
+    "explain": "Mauro Pagani collaborò alla composizione e alla realizzazione musicale dell'album del 1984."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante interpretò «Pensiero stupendo», scritta da Ivano Fossati e Oscar Prudente?",
+    "choices": [
+      "Mia Martini",
+      "Loredana Bertè",
+      "Patty Pravo"
+    ],
+    "answer": 2,
+    "explain": "Patty Pravo portò al successo il brano nel 1978."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante interpretò per la prima volta «Genova per noi», scritta da Paolo Conte?",
+    "choices": [
+      "Bruno Lauzi",
+      "Gino Paoli",
+      "Francesco Baccini"
+    ],
+    "answer": 0,
+    "explain": "Bruno Lauzi pubblicò per primo il brano nel 1975."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore scrisse, insieme a Maurizio Fabrizio, «Almeno tu nell'universo»?",
+    "choices": [
+      "Ivano Fossati",
+      "Bruno Lauzi",
+      "Umberto Bindi"
+    ],
+    "answer": 1,
+    "explain": "Lauzi scrisse il testo del brano poi interpretato da Mia Martini."
+  },
+  {
+    "category": "musica",
+    "question": "In quale album di De André è contenuta la canzone «Andrea»?",
+    "choices": [
+      "Volume 8",
+      "L'indiano",
+      "Rimini"
+    ],
+    "answer": 2,
+    "explain": "Andrea compare nell'album Rimini del 1978."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante portò al successo «Non sono una signora», scritta da Ivano Fossati?",
+    "choices": [
+      "Loredana Bertè",
+      "Gianna Nannini",
+      "Anna Oxa"
+    ],
+    "answer": 0,
+    "explain": "Loredana Bertè interpretò il brano nel 1982."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante interpretò «I treni a vapore», scritta da Ivano Fossati?",
+    "choices": [
+      "Ornella Vanoni",
+      "Fiorella Mannoia",
+      "Mia Martini"
+    ],
+    "answer": 1,
+    "explain": "Fiorella Mannoia pubblicò il brano nell'omonimo album del 1992."
+  },
+  {
+    "category": "musica",
+    "question": "A quale luogo di Genova fa riferimento la canzone «Via del Campo»?",
+    "choices": [
+      "La zona della Foce",
+      "Il quartiere di Castelletto",
+      "Il centro storico"
+    ],
+    "answer": 2,
+    "explain": "Via del Campo è una strada del centro storico genovese."
+  },
+  {
+    "category": "musica",
+    "question": "Quale raccolta poetica ispirò l'album «Non al denaro non all'amore né al cielo» di De André?",
+    "choices": [
+      "Antologia di Spoon River",
+      "Foglie d'erba",
+      "I fiori del male"
+    ],
+    "answer": 0,
+    "explain": "L'album si ispira alle poesie di Edgar Lee Masters."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante presentò a Sanremo nel 1978 «Un'emozione da poco», con testo di Ivano Fossati?",
+    "choices": [
+      "Patty Pravo",
+      "Anna Oxa",
+      "Marcella Bella"
+    ],
+    "answer": 1,
+    "explain": "Anna Oxa presentò il brano al Festival del 1978."
+  }
+);
