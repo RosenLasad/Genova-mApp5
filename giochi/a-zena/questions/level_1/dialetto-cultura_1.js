@@ -237,3 +237,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "È preferibile ottenere qualcosa, anche poco, piuttosto che nulla."
   }
 );
+
+// Vocabolario genovese
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Rumenta»?",
+    "choices": [
+      "Ferraglia",
+      "Spazzatura",
+      "Polvere"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Rumenta» significa spazzatura."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Besugo» (riferito a una persona)?",
+    "choices": [
+      "Avaro",
+      "Bugiardo",
+      "Sciocco"
+    ],
+    "answer": 2,
+    "explain": "Besugo indica letteralmente un pesce; riferito a una persona significa sciocco."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Arbanella»?",
+    "choices": [
+      "Barattolo",
+      "Bottiglia",
+      "Brocca"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Arbanella» significa barattolo."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Scignôa»?",
+    "choices": [
+      "Ragazza",
+      "Signora",
+      "Sorella"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Scignôa» significa signora."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Sciamadda»?",
+    "choices": [
+      "Scintilla",
+      "Brace",
+      "Fiammata"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Sciamadda» significa fiammata."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Carega»?",
+    "choices": [
+      "Sedia",
+      "Panca",
+      "Poltrona"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Carega» significa sedia."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Baccan»?",
+    "choices": [
+      "Vicino di casa",
+      "Padrone",
+      "Parente"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Baccan» significa padrone."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Cianìn»?",
+    "choices": [
+      "Silenziosamente",
+      "Attentamente",
+      "Lentamente"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Cianìn» significa lentamente."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Abelinato»?",
+    "choices": [
+      "Stupido",
+      "Presuntuoso",
+      "Svogliato"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Abelinato» significa stupido."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Anciôa»?",
+    "choices": [
+      "Sardina",
+      "Acciuga",
+      "Sgombro"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Anciôa» significa acciuga."
+  }
+);

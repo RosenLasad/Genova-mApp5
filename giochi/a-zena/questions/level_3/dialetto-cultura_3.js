@@ -116,3 +116,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Letteralmente: avere uno le voci e l’altro le noci."
   }
 );
+
+// Vocabolario genovese
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Refrescumme»?",
+    "choices": [
+      "Odore di muffa",
+      "Odore di bruciato",
+      "Odore residuo di pesce o uova"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Refrescumme» significa odore residuo di pesce o uova."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Perlengueuia»?",
+    "choices": [
+      "Malocchio",
+      "Incubo",
+      "Presentimento"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Perlengueuia» significa malocchio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Ruvèntu»?",
+    "choices": [
+      "Imbuto",
+      "Secchio",
+      "Annaffiatoio"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Ruvèntu» significa secchio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Cassurèa»?",
+    "choices": [
+      "Grattugia",
+      "Mestolo",
+      "Schiumarola"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Cassurèa» significa schiumarola."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Abbessîse»?",
+    "choices": [
+      "Irrigidirsi per il freddo",
+      "Sudare per il caldo",
+      "Tremare per la paura"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Abbessîse» significa irrigidirsi per il freddo."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Abarlügâ»?",
+    "choices": [
+      "Annerire",
+      "Abbagliare",
+      "Scolorire"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Abarlügâ» significa abbagliare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Feriôlin»?",
+    "choices": [
+      "Grembiule",
+      "Panciotto",
+      "Mantello"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Feriôlin» significa mantello."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Abbigoelâ»?",
+    "choices": [
+      "Avvolgere su sé stesso",
+      "Piegare a metà",
+      "Annodare alle estremità"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Abbigoelâ» significa avvolgere su sé stesso."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Brenno»?",
+    "choices": [
+      "Farina",
+      "Crusca",
+      "Lievito"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Brenno» significa crusca."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Àrgio»?",
+    "choices": [
+      "Abbeveratoio per cavalli",
+      "Gabbia per conigli",
+      "Trogolo per maiali"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Àrgio» significa trogolo per maiali."
+  }
+);

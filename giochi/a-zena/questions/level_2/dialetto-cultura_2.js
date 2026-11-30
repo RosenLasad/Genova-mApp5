@@ -204,3 +204,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "È un invito a togliersi di mezzo."
   }
 );
+
+// Vocabolario genovese
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Beléu»?",
+    "choices": [
+      "Ombelico",
+      "Gomito",
+      "Mento"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Beléu» significa ombelico."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Cavagna»?",
+    "choices": [
+      "Borsa",
+      "Cesta",
+      "Cassetta"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Cavagna» significa cesta."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Ciattella» (riferito a una persona)?",
+    "choices": [
+      "Persona invadente",
+      "Persona permalosa",
+      "Persona pettegola"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Ciattella» (riferito a una persona) significa persona pettegola."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Gombito»?",
+    "choices": [
+      "Vomito",
+      "Singhiozzo",
+      "Sbadiglio"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Gombito» significa vomito."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Acatâ»?",
+    "choices": [
+      "Vendere",
+      "Comprare",
+      "Prestare"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Acatâ» significa comprare."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Scïgôa»?",
+    "choices": [
+      "Carota",
+      "Patata",
+      "Cipolla"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Scïgôa» significa cipolla."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Amortâ»?",
+    "choices": [
+      "Spegnere",
+      "Accendere",
+      "Riscaldare"
+    ],
+    "answer": 0,
+    "explain": "In genovese, «Amortâ» significa spegnere."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Cuxìn» (come oggetto domestico)?",
+    "choices": [
+      "Materasso",
+      "Cuscino",
+      "Coperta"
+    ],
+    "answer": 1,
+    "explain": "In genovese, «Cuxìn» (come oggetto domestico) significa cuscino."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Moccio» (riferito ai capelli)?",
+    "choices": [
+      "Treccia",
+      "Frangia",
+      "Chignon"
+    ],
+    "answer": 2,
+    "explain": "In genovese, «Moccio» (riferito ai capelli) significa chignon."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa significa «Gassetta»?",
+    "choices": [
+      "Asola",
+      "Tasca",
+      "Spago"
+    ],
+    "answer": 0,
+    "explain": "La gassetta è l’asola, ossia l’apertura in cui si infila il bottone."
+  }
+);
