@@ -92,5 +92,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Il trallalero è una tradizione di canto polifonico tipica di Genova."
+  },
+  {
+    "category": "musica",
+    "question": "In quale quartiere di Genova nacque Fabrizio De André?",
+    "choices": [
+      "Pegli",
+      "Nervi",
+      "Sampierdarena"
+    ],
+    "answer": 0,
+    "explain": "De André nacque a Pegli il 18 febbraio 1940."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantante fu la compagna e successivamente la moglie di Fabrizio De André?",
+    "choices": [
+      "Ornella Vanoni",
+      "Dori Ghezzi",
+      "Patty Pravo"
+    ],
+    "answer": 1,
+    "explain": "Dori Ghezzi sposò De André nel 1989."
+  },
+  {
+    "category": "musica",
+    "question": "In quale città morì Luigi Tenco nel 1967?",
+    "choices": [
+      "Milano",
+      "Genova",
+      "Sanremo"
+    ],
+    "answer": 2,
+    "explain": "Tenco morì a Sanremo durante il Festival del 1967."
+  },
+  {
+    "category": "musica",
+    "question": "In quale gruppo musicale iniziò ad affermarsi Ivano Fossati?",
+    "choices": [
+      "Delirium",
+      "New Trolls",
+      "Formula 3"
+    ],
+    "answer": 0,
+    "explain": "Fossati fu cantante e flautista dei Delirium."
+  },
+  {
+    "category": "musica",
+    "question": "In quale periodo si affermò la scuola genovese dei cantautori?",
+    "choices": [
+      "Tra gli anni '40 e '50",
+      "Tra gli anni '50 e '60",
+      "Tra gli anni '70 e '80"
+    ],
+    "answer": 1,
+    "explain": "La scuola genovese emerse tra la fine degli anni Cinquanta e l'inizio dei Sessanta."
+  },
+  {
+    "category": "musica",
+    "question": "In quale regione italiana Fabrizio De André decise di acquistare una tenuta agricola?",
+    "choices": [
+      "Toscana",
+      "Sicilia",
+      "Sardegna"
+    ],
+    "answer": 2,
+    "explain": "La tenuta L'Agnata si trova nei pressi di Tempio Pausania."
+  },
+  {
+    "category": "musica",
+    "question": "Quale cantautore genovese era soprannominato Faber?",
+    "choices": [
+      "Fabrizio De André",
+      "Bruno Lauzi",
+      "Gino Paoli"
+    ],
+    "answer": 0,
+    "explain": "Faber era il soprannome di Fabrizio De André."
+  },
+  {
+    "category": "musica",
+    "question": "Quale gruppo accompagnò Fabrizio De André nella celebre tournée del 1978-1979?",
+    "choices": [
+      "Banco del Mutuo Soccorso",
+      "Premiata Forneria Marconi",
+      "Le Orme"
+    ],
+    "answer": 1,
+    "explain": "La PFM accompagnò De André nella tournée documentata da due album dal vivo."
+  },
+  {
+    "category": "musica",
+    "question": "Con quale celebre cantante Ivano Fossati realizzò un album in collaborazione nel 2019?",
+    "choices": [
+      "Fiorella Mannoia",
+      "Ornella Vanoni",
+      "Mina"
+    ],
+    "answer": 2,
+    "explain": "Il disco Mina Fossati uscì nel 2019."
+  },
+  {
+    "category": "musica",
+    "question": "A quale cantautore è intitolato il Club fondato a Sanremo nel 1972 per promuovere la canzone d'autore?",
+    "choices": [
+      "Luigi Tenco",
+      "Umberto Bindi",
+      "Fabrizio De André"
+    ],
+    "answer": 0,
+    "explain": "Il Club Tenco nacque nel 1972; la prima rassegna si svolse nel 1974."
   }
 );
