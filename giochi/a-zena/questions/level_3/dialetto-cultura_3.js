@@ -230,3 +230,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "In genovese, «Àrgio» significa trogolo per maiali."
   }
 );
+
+// Proverbi genovesi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Secondo un antico proverbio genovese, quali alimenti si preparavano per la ricorrenza dei Morti?",
+    "choices": [
+      "Ceci e baccalà",
+      "Castagne e acciughe",
+      "Fave secche e stoccafisso"
+    ],
+    "answer": 2,
+    "explain": "Il proverbio associa la ricorrenza dei Morti alle fave secche e allo stoccafisso."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio popolare, se a Natale si sta al balcone, dove si starà a Pasqua?",
+    "choices": [
+      "Accanto al fuoco",
+      "Sotto le coperte",
+      "Al riparo dalla pioggia"
+    ],
+    "answer": 0,
+    "explain": "Il detto contrappone un Natale mite a una Pasqua fredda, da trascorrere vicino al fuoco."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio contadino, se a maggio si assaggiano le ciliegie, come si mangiano a giugno?",
+    "choices": [
+      "A cestini",
+      "A manciate",
+      "A coppie"
+    ],
+    "answer": 1,
+    "explain": "Il proverbio richiama la maturazione stagionale delle ciliegie e la loro abbondanza a giugno."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, se le nuvole vanno verso il mare quale attrezzo bisogna prendere?",
+    "choices": [
+      "La falce",
+      "Il rastrello",
+      "La zappa"
+    ],
+    "answer": 2,
+    "explain": "Il detto collega l'osservazione delle nuvole alla scelta dei lavori agricoli."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio contadino, fino a quale ricorrenza i fagioli si arrampicano sulle canne?",
+    "choices": [
+      "Sant'Anna",
+      "San Giovanni",
+      "San Lorenzo"
+    ],
+    "answer": 0,
+    "explain": "Il proverbio collega la crescita dei fagioli alla ricorrenza di Sant'Anna, il 26 luglio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, quando si vestono al caldo sia i grandi sia i bambini?",
+    "choices": [
+      "Ognissanti",
+      "San Martino",
+      "Santa Lucia"
+    ],
+    "answer": 1,
+    "explain": "San Martino, l'11 novembre, segna nel detto il periodo in cui ci si veste più pesantemente."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio marinaro, quando si dimenticano i voti fatti durante la navigazione?",
+    "choices": [
+      "Quando si raggiunge il porto",
+      "Quando si rivede la famiglia",
+      "Quando passa la burrasca"
+    ],
+    "answer": 2,
+    "explain": "Passato il pericolo, si tende a dimenticare le promesse fatte durante la paura."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un antico proverbio genovese, cosa si deve baciare dopo aver ricevuto delle botte?",
+    "choices": [
+      "La scopa",
+      "Il bastone",
+      "La mano"
+    ],
+    "answer": 0,
+    "explain": "Il detto allude alla necessità di sopportare le offese di chi ha potere su di noi."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio popolare, in cosa si trasforma tutta la farina del diavolo?",
+    "choices": [
+      "Polvere",
+      "Crusca",
+      "Cenere"
+    ],
+    "answer": 1,
+    "explain": "La farina del diavolo finisce in crusca: i beni ottenuti disonestamente sono destinati a perdersi."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio marinaro, quali materiali rifiuta una vecchia barca quando dà un cattivo segno?",
+    "choices": [
+      "Cera e tela",
+      "Resina e legno",
+      "Pece e stoppa"
+    ],
+    "answer": 2,
+    "explain": "Pece e stoppa erano materiali impiegati per rendere stagne le imbarcazioni in legno."
+  }
+);

@@ -318,3 +318,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La gassetta è l’asola, ossia l’apertura in cui si infila il bottone."
   }
 );
+
+// Proverbi genovesi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Cosa fanno i genovesi ovunque vadano, secondo un proverbio popolare?",
+    "choices": [
+      "Costruiscono un porto",
+      "Fanno un'altra Genova",
+      "Aprono una bottega"
+    ],
+    "answer": 1,
+    "explain": "Il detto richiama la capacità dei genovesi di ricreare legami e comunità lontano da casa."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa raccomanda il proverbio «Çento mezûa e un taggio solo»?",
+    "choices": [
+      "Risparmiare sui materiali",
+      "Lavorare rapidamente",
+      "Valutare attentamente prima di agire"
+    ],
+    "answer": 2,
+    "explain": "Misurare cento volte e tagliare una sola volta invita alla prudenza prima di una decisione irreversibile."
+  },
+  {
+    "category": "dialetto",
+    "question": "Quale mese viene per tutti, secondo un proverbio che allude ai momenti di tristezza?",
+    "choices": [
+      "Il mese delle cipolle",
+      "Il mese delle castagne",
+      "Il mese delle zucche"
+    ],
+    "answer": 0,
+    "explain": "Le cipolle richiamano le lacrime: tutti attraversano periodi di tristezza."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, dopo essersi bruciati con l'acqua calda di cosa si ha paura?",
+    "choices": [
+      "Del fuoco",
+      "Dell'acqua fredda",
+      "Dell'acqua bollente"
+    ],
+    "answer": 1,
+    "explain": "Una brutta esperienza può rendere prudenti anche davanti a situazioni innocue."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo il proverbio della bella di Torriglia, quale fu il suo destino nonostante i numerosi corteggiatori?",
+    "choices": [
+      "Sposò il più povero",
+      "Sposò un forestiero",
+      "Rimase nubile"
+    ],
+    "answer": 2,
+    "explain": "La bella di Torriglia tutti la vogliono e nessuno la piglia: molte attenzioni non garantiscono un matrimonio."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio, quante volte bisogna far parlare un bugiardo per riconoscerlo?",
+    "choices": [
+      "Tre",
+      "Cinque",
+      "Sette"
+    ],
+    "answer": 0,
+    "explain": "Il detto suggerisce che facendo parlare più volte un bugiardo possono emergere contraddizioni."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo la saggezza popolare genovese, quale dolore è preferibile a quello del cuore?",
+    "choices": [
+      "Il dolore di testa",
+      "Il dolore di tasca",
+      "Il dolore di stomaco"
+    ],
+    "answer": 1,
+    "explain": "Il detto contrappone la perdita economica alla sofferenza affettiva."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, cosa perde chi presta denaro a un amico?",
+    "choices": [
+      "Il denaro, ma non l'amico",
+      "L'amico, ma non il denaro",
+      "Sia il denaro sia l'amico"
+    ],
+    "answer": 2,
+    "explain": "Il proverbio mette in guardia dalle conseguenze dei prestiti tra amici."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa insegna il proverbio secondo cui chi osserva tutte le nuvole non parte mai?",
+    "choices": [
+      "Troppa prudenza impedisce di agire",
+      "Bisogna prevedere ogni difficoltà",
+      "È meglio viaggiare con il bel tempo"
+    ],
+    "answer": 0,
+    "explain": "Aspettare condizioni perfette può impedire di intraprendere qualsiasi viaggio o iniziativa."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio, cosa è meglio perdere piuttosto che un'intera mano?",
+    "choices": [
+      "Un'unghia",
+      "Un dito",
+      "Il pollice"
+    ],
+    "answer": 1,
+    "explain": "Il detto invita ad accettare una perdita minore per evitarne una più grave."
+  }
+);

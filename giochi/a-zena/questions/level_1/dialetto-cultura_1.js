@@ -351,3 +351,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "In genovese, «Anciôa» significa acciuga."
   }
 );
+
+// Proverbi genovesi
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "dialetto",
+    "question": "Cosa insegna «Chi no cianze no tetta»?",
+    "choices": [
+      "Chi non chiede difficilmente ottiene",
+      "Chi si lamenta perde gli amici",
+      "Chi ha pazienza viene ricompensato"
+    ],
+    "answer": 0,
+    "explain": "Chi non piange non prende il latte: invita a far presenti le proprie necessità."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si completa «A pöco per vòtta s'è fæto…»?",
+    "choices": [
+      "O porto",
+      "Zena",
+      "A Lanterna"
+    ],
+    "answer": 1,
+    "explain": "A poco a poco si è fatta Genova: anche le grandi opere richiedono tempo."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa non fa un vecchio amore secondo «Amö vëgio o no fâ…»?",
+    "choices": [
+      "Rumore",
+      "Paura",
+      "Ruggine"
+    ],
+    "answer": 2,
+    "explain": "Il proverbio suggerisce che un vecchio amore non arrugginisce, cioè non si dimentica facilmente."
+  },
+  {
+    "category": "dialetto",
+    "question": "Cosa insegna «Chi a tempo n'aspëte tempo»?",
+    "choices": [
+      "Non rimandare ciò che puoi fare",
+      "Attendere il momento favorevole",
+      "Non prendere decisioni affrettate"
+    ],
+    "answer": 0,
+    "explain": "Invita a non rimandare quando si ha già la possibilità di agire."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, chi può sbagliare persino nel dire messa?",
+    "choices": [
+      "Il vescovo",
+      "Il prete",
+      "Il chierichetto"
+    ],
+    "answer": 1,
+    "explain": "Anche chi svolge abitualmente un compito può commettere errori."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo «Gatta spresciôza», come nascono i gattini della gatta frettolosa?",
+    "choices": [
+      "Sordi",
+      "Deboli",
+      "Ciechi"
+    ],
+    "answer": 2,
+    "explain": "La gatta frettolosa fa i gattini ciechi: la fretta può compromettere il risultato."
+  },
+  {
+    "category": "dialetto",
+    "question": "Come si completa «Chi comensa mâ…»?",
+    "choices": [
+      "Finisce pezo",
+      "Finisce ben",
+      "No finisce ciù"
+    ],
+    "answer": 0,
+    "explain": "Chi comincia male finisce peggio: un cattivo inizio può compromettere il risultato."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, chi ruba a un ladro quanti anni di perdono ottiene?",
+    "choices": [
+      "Dieci",
+      "Cento",
+      "Mille"
+    ],
+    "answer": 1,
+    "explain": "Il proverbio attribuisce ironicamente cento anni di perdono a chi ruba a un ladro."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo «L'è megio nasce fortunæ che ricchi», cosa è preferibile alla ricchezza?",
+    "choices": [
+      "La salute",
+      "La saggezza",
+      "La fortuna"
+    ],
+    "answer": 2,
+    "explain": "Il proverbio sostiene che è meglio nascere fortunati che ricchi."
+  },
+  {
+    "category": "dialetto",
+    "question": "Secondo un proverbio genovese, a un buon intenditore cosa basta?",
+    "choices": [
+      "Poche parole",
+      "Un esempio",
+      "Un consiglio"
+    ],
+    "answer": 0,
+    "explain": "Chi comprende facilmente non ha bisogno di lunghe spiegazioni."
+  }
+);
