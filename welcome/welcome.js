@@ -32,6 +32,7 @@
     try{
       var url=new URL(window.location.href);
       if(url.hash&&url.hash!=='#')return true;
+      if(url.searchParams.get('home')==='giochi')return true;
       return ['qr','evento','doc','id','confirmation_token','recovery_token','invite_token'].some(function(k){return !!String(url.searchParams.get(k)||'').trim();})||url.searchParams.get('vicinoame')==='1';
     }catch(_e){return false;}
   }

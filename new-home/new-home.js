@@ -26,7 +26,12 @@
       note:'Metti alla prova quanto conosci Genova',
       icon:'giochi/images/game-trivial.svg',
       href:'giochi/a-zena/index.html'
-    }
+    },
+    {"key":"rotta-di-genova","title":"Rotta di Genova","note":"Viaggia attraverso la storia di Genova","icon":"giochi/images/game-rotta.svg","href":"giochi/rotta-di-genova/index.html"},
+    {"key":"spodesta","title":"Spodesta","note":"Sfida le grandi famiglie genovesi","icon":"giochi/images/game-spodesta.svg","href":"giochi/spodesta/index.html"},
+    {"key":"memoia","title":"Memoia","note":"Allena la memoria e scopri Genova","icon":"giochi/images/game-memoia.svg","href":"giochi/memoia/index.html"},
+    {"key":"elenco","title":"Elenco","note":"Abbina immagini e nomi di Genova","icon":"giochi/images/game-elenco.svg","href":"giochi/elenco/index.html"},
+    {"key":"puzzle","title":"Puzzle","note":"Ricomponi le immagini di Genova","icon":"giochi/puzzle/assets/ui/puzzle-title.png","href":"giochi/puzzle/index.html"}
   ];
 
   var EVENT_TAGS = [
@@ -3094,6 +3099,22 @@
     setTimeout(function(){ try{ closeButton.focus(); }catch(_){} }, 0);
   }
 
+  function openGames(opener){
+    var section = SECTIONS.find(function(item){
+      return item.categories.some(function(category){ return category.type === 'games'; });
+    });
+    if(!section || !overlay) return false;
+    var category = section.categories.find(function(item){ return item.type === 'games'; });
+    open(opener);
+    renderSection(section); pushNewHomeLevel();
+    renderGamesCategory(section, category); pushNewHomeLevel();
+    return true;
+  }
+
+  function openGamesDestination(){
+    if(new URLSearchParams(window.location.search).get('home') === 'giochi') openGames(document.getElementById('title-btn'));
+  }
+
   function openGuide(opener){
     if(typeof window.GMCloseMapPopup === 'function') window.GMCloseMapPopup();
     var guideSection = SECTIONS.find(function(item){ return item.key === 'guide'; });
@@ -3191,6 +3212,7 @@
     window.addEventListener('resize', schedulePositionUpdate, {passive:true});
     try{ if(window.visualViewport) window.visualViewport.addEventListener('resize', schedulePositionUpdate, {passive:true}); }catch(_){}
     window.addEventListener('popstate', handleHistoryBack);
+    openGamesDestination();
 
     // L'apertura iniziale è gestita dal pannello welcome/welcome.js.
     // La New Home resta disponibile dai suoi pulsanti e dalle API pubbliche.
@@ -3208,6 +3230,7 @@
 
   window.gmOpenNewHome = open;
   window.gmOpenNewHomeGuide = openGuide;
+  window.gmOpenNewHomeGames = openGames;
   window.gmCloseNewHome = close;
   window.gmOpenNewHomeRoute = openRouteDetails;
 })();

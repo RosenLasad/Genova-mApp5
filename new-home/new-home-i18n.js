@@ -3,6 +3,16 @@
   'use strict';
   var languages = ['it','en','es','fr','ar','ru','zh','lij'];
   var rows = [
+    ["Rotta di Genova","Genoa Route","Ruta de Génova","La route de Gênes","مسار جنوة","Путь Генуи","热那亚之路","Rotta de Zena"],
+    ["Viaggia attraverso la storia di Genova","Travel through the history of Genoa","Viaja por la historia de Génova","Voyagez à travers l’histoire de Gênes","سافر عبر تاريخ جنوة","Путешествуйте по истории Генуи","穿越热那亚的历史","Viaggia inta stöia de Zena"],
+    ["Spodesta","Spodesta","Spodesta","Spodesta","Spodesta","Spodesta","Spodesta","Spodesta"],
+    ["Sfida le grandi famiglie genovesi","Challenge the great Genoese families","Desafía a las grandes familias genovesas","Défiez les grandes familles génoises","تحدَّ العائلات الجنوية الكبرى","Бросьте вызов великим генуэзским семьям","挑战热那亚的名门望族","Sfida e grandi famigge zeneixi"],
+    ["Memoia","Memoia","Memoia","Memoia","Memoia","Memoia","Memoia","Memoia"],
+    ["Allena la memoria e scopri Genova","Train your memory and discover Genoa","Entrena la memoria y descubre Génova","Entraînez votre mémoire et découvrez Gênes","درّب ذاكرتك واكتشف جنوة","Тренируйте память и открывайте Геную","锻炼记忆力，探索热那亚","Allena a memöia e descòvri Zena"],
+    ["Elenco","Match the names","Asocia los nombres","Associez les noms","طابق الأسماء","Сопоставьте названия","名称配对","Elenco"],
+    ["Abbina immagini e nomi di Genova","Match pictures and names from Genoa","Asocia imágenes y nombres de Génova","Associez les images et les noms de Gênes","طابق صور جنوة مع أسمائها","Сопоставьте изображения и названия Генуи","配对热那亚的图片与名称","Abbina e immagini e i nommi de Zena"],
+    ["Puzzle","Puzzle","Puzle","Puzzle","أحجية الصور","Пазл","拼图","Puzzle"],
+    ["Ricomponi le immagini di Genova","Piece together pictures of Genoa","Reconstruye las imágenes de Génova","Reconstituez les images de Gênes","أعد تركيب صور جنوة","Соберите изображения Генуи","拼出热那亚的图像","Ricomponni e immagini de Zena"],
     ['Il documentario di Alessandro Bellagamba · Guarda su TV, PC o telefono','The documentary by Alessandro Bellagamba · Watch on TV, computer or phone','El documental de Alessandro Bellagamba · Véalo en TV, ordenador o teléfono','Le documentaire d’Alessandro Bellagamba · Sur TV, ordinateur ou téléphone','فيلم أليساندرو بيلاغامبا الوثائقي · شاهده على التلفاز أو الكمبيوتر أو الهاتف','Документальный фильм Алессандро Беллагамбы · На ТВ, компьютере или телефоне','Alessandro Bellagamba 的纪录片 · 在电视、电脑或手机上观看','O documentaio de Alessandro Bellagamba · Amîalo in TV, sciô PC ò sciô telefono'],
     ['Benvenuto','Welcome','Bienvenido','Bienvenue','مرحباً','Добро пожаловать','欢迎','Benvegnûo'],
     ['MAPPA','MAP','MAPA','CARTE','الخريطة','КАРТА','地图','MAPPA'],
