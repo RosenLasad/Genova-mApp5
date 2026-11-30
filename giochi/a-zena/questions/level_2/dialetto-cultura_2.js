@@ -14,7 +14,7 @@ window.QUIZ_QUESTIONS.push(
       "Naso"
     ],
     "answer": 0,
-    "explain": "“La Superba” è un soprannome molto noto di Genova."
+    "explain": "Barba è il termine genovese per indicare lo zio."
   },
   {
     "category": "dialetto-cultura",
@@ -58,7 +58,7 @@ window.QUIZ_QUESTIONS.push(
       "Pietra di Promontorio"
     ],
     "answer": 2,
-    "explain": "A Genova sono diffuse facciate decorate e dipinte."
+    "explain": "La pietra di Promontorio è una pietra locale impiegata nelle costruzioni genovesi."
   },
   {
     "category": "dialetto-cultura",
@@ -69,7 +69,7 @@ window.QUIZ_QUESTIONS.push(
       "Ferro"
     ],
     "answer": 1,
-    "explain": "Nella cultura locale i nomignoli sono frequenti per luoghi e persone."
+    "explain": "Boccia è un appellativo tradizionale per un giovane apprendista."
   },
   {
     "category": "dialetto-cultura",
@@ -80,7 +80,7 @@ window.QUIZ_QUESTIONS.push(
       "Porta Intera"
     ],
     "answer": 0,
-    "explain": "Caruggi e piazzette creano atmosfera e storie."
+    "explain": "Il nome Porta Siberia viene tradizionalmente ricondotto a Porta Cibaria, legata al transito delle provviste."
   },
   {
     "category": "dialetto-cultura",
@@ -92,5 +92,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "San Giorgio è simbolo cittadino e identitario."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Ti lòui abbrettio»?",
+    "choices": [
+      "Lavori troppo lentamente",
+      "Lavori in modo disordinato",
+      "Lavori senza riposarti"
+    ],
+    "answer": 1,
+    "explain": "Indica il lavorare in modo disordinato."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Piggiâ un schincapê»?",
+    "choices": [
+      "Scivolare sul terreno",
+      "Prendere una storta",
+      "Inciampare in una sporgenza"
+    ],
+    "answer": 2,
+    "explain": "Indica l’inciampare in un ostacolo."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Andâ in strambailon»?",
+    "choices": [
+      "Camminare barcollando",
+      "Camminare senza meta",
+      "Camminare frettolosamente"
+    ],
+    "answer": 0,
+    "explain": "Indica il procedere barcollando."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Me vegne in chêu»?",
+    "choices": [
+      "Mi viene un dubbio",
+      "Mi torna in mente",
+      "Mi viene nostalgia"
+    ],
+    "answer": 1,
+    "explain": "Si usa quando qualcosa torna alla mente."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Mette in caponêa»?",
+    "choices": [
+      "Mettere al riparo",
+      "Mettere in disparte",
+      "Mettere in prigione"
+    ],
+    "answer": 2,
+    "explain": "L’espressione indica il mettere in prigione."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Avéi 'na còrba d'anni»?",
+    "choices": [
+      "Essere avanti con gli anni",
+      "Avere molta esperienza lavorativa",
+      "Dimostrare più anni di quelli che si hanno"
+    ],
+    "answer": 0,
+    "explain": "Indica l’avere molti anni."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Fâ i gattìn»?",
+    "choices": [
+      "Fare le smorfie",
+      "Vomitare",
+      "Fare i capricci"
+    ],
+    "answer": 1,
+    "explain": "È un’espressione figurata per indicare il vomitare."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Pestâ l’ægua in to mortä»?",
+    "choices": [
+      "Affrontare un lavoro faticoso",
+      "Lavorare con molta pazienza",
+      "Compiere un lavoro inutile"
+    ],
+    "answer": 2,
+    "explain": "Pestare l’acqua nel mortaio è un’immagine di un lavoro senza risultato."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Ancoassè che t’è arrivou»?",
+    "choices": [
+      "Meno male che sei arrivato",
+      "Era ora che arrivassi",
+      "Non pensavo che saresti arrivato"
+    ],
+    "answer": 0,
+    "explain": "Esprime sollievo per l’arrivo di qualcuno."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Levite de puî»?",
+    "choices": [
+      "Allontanati per non disturbarmi",
+      "Spostati perché mi stai davanti",
+      "Sbrigati perché siamo in ritardo"
+    ],
+    "answer": 1,
+    "explain": "È un invito a togliersi di mezzo."
   }
 );

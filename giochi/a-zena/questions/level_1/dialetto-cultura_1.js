@@ -25,7 +25,7 @@ window.QUIZ_QUESTIONS.push(
       "Palanche"
     ],
     "answer": 2,
-    "explain": "Merenda è un termine comune, e la cultura del 'pezzo' è fortissima a Genova."
+    "explain": "Palanche è un termine genovese per indicare il denaro."
   },
   {
     "category": "dialetto-cultura",
@@ -47,7 +47,7 @@ window.QUIZ_QUESTIONS.push(
       "San Giorgio"
     ],
     "answer": 0,
-    "explain": "Genova è una delle capitali italiane del cantautorato."
+    "explain": "Il patrono di Genova è San Giovanni Battista."
   },
   {
     "category": "dialetto-cultura",
@@ -69,7 +69,7 @@ window.QUIZ_QUESTIONS.push(
       "Marpino"
     ],
     "answer": 1,
-    "explain": "Genova è una città verticale: salite ovunque."
+    "explain": "Foresto indica chi viene da fuori, chi non è del luogo."
   },
   {
     "category": "dialetto-cultura",
@@ -80,7 +80,7 @@ window.QUIZ_QUESTIONS.push(
       "Piazzoni"
     ],
     "answer": 0,
-    "explain": "Molti parlano di rioni/quartieri per identificare le zone cittadine."
+    "explain": "Il centro storico era tradizionalmente suddiviso in sestieri."
   },
   {
     "category": "dialetto-cultura",
@@ -91,7 +91,7 @@ window.QUIZ_QUESTIONS.push(
       "Camalli"
     ],
     "answer": 2,
-    "explain": "Porto = incontri, scambi, lingue e culture che si mescolano."
+    "explain": "I camalli sono i tradizionali lavoratori addetti alla movimentazione delle merci nel porto."
   },
   {
     "category": "dialetto-cultura",
@@ -102,7 +102,7 @@ window.QUIZ_QUESTIONS.push(
       "Il fazzoletto"
     ],
     "answer": 2,
-    "explain": "Il centro storico genovese è pieno di strati storici."
+    "explain": "Mandillo significa fazzoletto; i mandilli di pasta richiamano la forma di un fazzoletto."
   },
   {
     "category": "dialetto-cultura",
@@ -124,6 +124,116 @@ window.QUIZ_QUESTIONS.push(
       "Ciumbia"
     ],
     "answer": 1,
-    "explain": "Il centro storico è denso, vissuto e ricco di storie."
+    "explain": "Belin è una diffusa esclamazione popolare genovese."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa l’espressione genovese «Essere miscio»?",
+    "choices": [
+      "Essere stanchi",
+      "Essere senza soldi",
+      "Essere di cattivo umore"
+    ],
+    "answer": 1,
+    "explain": "Essere miscio significa essere al verde, senza denaro."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Sciûsciâ e sciorbî no se pêu»?",
+    "choices": [
+      "Non si può fare tutto da soli",
+      "Non si può ottenere nulla senza fatica",
+      "Non si possono fare due cose incompatibili contemporaneamente"
+    ],
+    "answer": 2,
+    "explain": "Letteralmente: soffiare e succhiare non si può."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa intende un genovese quando dice «Essere nella bratta»?",
+    "choices": [
+      "Trovarsi nei guai",
+      "Essere in ritardo",
+      "Essere in imbarazzo"
+    ],
+    "answer": 0,
+    "explain": "La bratta indica la sporcizia o il fango; in senso figurato, una situazione problematica."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa l’espressione «L’è tutto de badda»?",
+    "choices": [
+      "È tutto in ordine",
+      "È tutto gratuito",
+      "È tutto da rifare"
+    ],
+    "answer": 1,
+    "explain": "De badda indica qualcosa ottenuto gratuitamente."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Andare a farsi una vasca» nel linguaggio popolare genovese?",
+    "choices": [
+      "Andare a riposarsi",
+      "Andare a mangiare fuori",
+      "Andare a fare un giro"
+    ],
+    "answer": 2,
+    "explain": "Farsi una vasca significa uscire per una passeggiata o per fare un giro."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Leggere la vita» nel linguaggio popolare genovese?",
+    "choices": [
+      "Rimproverare qualcuno",
+      "Raccontare i propri problemi",
+      "Dare un consiglio a qualcuno"
+    ],
+    "answer": 0,
+    "explain": "Leggere la vita a qualcuno significa fargli una ramanzina."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa vuole dire un genovese con l’espressione «A l’è a bon patto»?",
+    "choices": [
+      "È di buona qualità",
+      "È a buon prezzo",
+      "È stato fatto un accordo"
+    ],
+    "answer": 1,
+    "explain": "Indica qualcosa che ha un prezzo conveniente."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Nell’espressione «Piggia o pægoa, maniman ciêuve», cosa significa «maniman»?",
+    "choices": [
+      "Sicuramente",
+      "Finalmente",
+      "Casomai"
+    ],
+    "answer": 2,
+    "explain": "La frase invita a prendere l’ombrello nel caso in cui dovesse piovere."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa «Mangia’ de stranguggión»?",
+    "choices": [
+      "Mangiare molto velocemente",
+      "Mangiare più del necessario",
+      "Mangiare controvoglia"
+    ],
+    "answer": 0,
+    "explain": "Indica il mangiare tanto in fretta da rischiare di strozzarsi."
+  },
+  {
+    "category": "dialetto-cultura",
+    "question": "Cosa significa l’espressione «Megiu che ninte»?",
+    "choices": [
+      "Meglio poco che troppo",
+      "Meglio di niente",
+      "Meglio tardi che mai"
+    ],
+    "answer": 1,
+    "explain": "È preferibile ottenere qualcosa, anche poco, piuttosto che nulla."
   }
 );
