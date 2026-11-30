@@ -6,7 +6,7 @@
 window.QUIZ_QUESTIONS = window.QUIZ_QUESTIONS || [];
 window.QUIZ_QUESTIONS.push(
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale nome genovese è utilizzato per indicare lo 'zio'?",
     "choices": [
       "Barba",
@@ -17,7 +17,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Barba è il termine genovese per indicare lo zio."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Il nome Boccadasse deriva dal genovese 'Bocca d'âze'. Che cosa significa?",
     "choices": [
       "Bocca d'asino",
@@ -28,7 +28,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Boccadasse viene tradizionalmente ricondotto all'espressione genovese 'Bocca d'âze', cioè bocca d'asino."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale parola genovese è usata come soprannome per indicare l'operaio o il muratore?",
     "choices": [
       "Massacàn",
@@ -39,7 +39,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il soprannome massacàn era usato fin dal Medioevo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Nella cultura genovese, come viene soprannominato un bambino piccolo?",
     "choices": [
       "Popòl",
@@ -50,7 +50,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Pulìn è un nomignolo spesso usato dai genovesi per chiamare il figlio piccolo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale particola pietra locale è spesso utilizzata nella costruzione dei palazzi e degli edifici?",
     "choices": [
       "Pietra di Mare",
@@ -61,7 +61,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La pietra di Promontorio è una pietra locale impiegata nelle costruzioni genovesi."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale soprannome viene dato a un giovane apprendista?",
     "choices": [
       "Chiodo",
@@ -72,7 +72,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Boccia è un appellativo tradizionale per un giovane apprendista."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "'Porta Siberia' è la storpiatura del nome originale, sai qual era?",
     "choices": [
       "Porta Cibaria",
@@ -83,7 +83,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il nome Porta Siberia viene tradizionalmente ricondotto a Porta Cibaria, legata al transito delle provviste."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale simbolo è spesso scolpito sopra i portoni delle case del centro storico?",
     "choices": [
       "Sant'Ambrogio",
@@ -94,7 +94,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "San Giorgio è simbolo cittadino e identitario."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Ti lòui abbrettio»?",
     "choices": [
       "Lavori troppo lentamente",
@@ -105,7 +105,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica il lavorare in modo disordinato."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Piggiâ un schincapê»?",
     "choices": [
       "Scivolare sul terreno",
@@ -116,7 +116,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica l’inciampare in un ostacolo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Andâ in strambailon»?",
     "choices": [
       "Camminare barcollando",
@@ -127,7 +127,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica il procedere barcollando."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Me vegne in chêu»?",
     "choices": [
       "Mi viene un dubbio",
@@ -138,7 +138,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Si usa quando qualcosa torna alla mente."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Mette in caponêa»?",
     "choices": [
       "Mettere al riparo",
@@ -149,7 +149,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "L’espressione indica il mettere in prigione."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Avéi 'na còrba d'anni»?",
     "choices": [
       "Essere avanti con gli anni",
@@ -160,7 +160,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica l’avere molti anni."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Fâ i gattìn»?",
     "choices": [
       "Fare le smorfie",
@@ -171,7 +171,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "È un’espressione figurata per indicare il vomitare."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Pestâ l’ægua in to mortä»?",
     "choices": [
       "Affrontare un lavoro faticoso",
@@ -182,7 +182,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Pestare l’acqua nel mortaio è un’immagine di un lavoro senza risultato."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Ancoassè che t’è arrivou»?",
     "choices": [
       "Meno male che sei arrivato",
@@ -193,7 +193,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Esprime sollievo per l’arrivo di qualcuno."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Levite de puî»?",
     "choices": [
       "Allontanati per non disturbarmi",

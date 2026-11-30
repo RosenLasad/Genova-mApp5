@@ -6,7 +6,7 @@
 window.QUIZ_QUESTIONS = window.QUIZ_QUESTIONS || [];
 window.QUIZ_QUESTIONS.push(
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "In genovese, come si chiamano spesso i vicoli tipici del centro storico?",
     "choices": [
       "Caruggi",
@@ -17,7 +17,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "I tipici vicoli del centro storico genovese sono chiamati caruggi."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale nome viene dato a Genova per indicare il denaro?",
     "choices": [
       "Saline",
@@ -28,7 +28,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Palanche è un termine genovese per indicare il denaro."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale parola genovese indica una tipica viuzza o mulattiera, spesso stretta e in salita?",
     "choices": [
       "Manta",
@@ -39,7 +39,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La crêuza è una tipica strada o mulattiera ligure, spesso stretta e in pendenza."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Qual è il santo patrono di Genova?",
     "choices": [
       "San Giovanni",
@@ -50,7 +50,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il patrono di Genova è San Giovanni Battista."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Secondo una delle interpretazioni tradizionali, il nome 'Genova' sarebbe legato a quale idea?",
     "choices": [
       "Una valle deserta",
@@ -61,7 +61,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "L'etimologia di Genova è discussa; una delle interpretazioni tradizionali la collega all'idea di ginocchio/gomito."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale caratteristico nome viene dato dai genovesi a chi viene da fuori città?",
     "choices": [
       "Caciorro",
@@ -72,7 +72,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Foresto indica chi viene da fuori, chi non è del luogo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Come vengono chiamate le aree del centro storico?",
     "choices": [
       "Sestieri",
@@ -83,7 +83,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il centro storico era tradizionalmente suddiviso in sestieri."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Come si chiamano tradizionalmente gli operai del porto di Genova?",
     "choices": [
       "Cammolli",
@@ -94,7 +94,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "I camalli sono i tradizionali lavoratori addetti alla movimentazione delle merci nel porto."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Il 'mandillo' è un nome genovese che indica un tipo di pasta, ma anche un oggetto di uso quotidiano, quale?",
     "choices": [
       "Il cane",
@@ -105,7 +105,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Mandillo significa fazzoletto; i mandilli di pasta richiamano la forma di un fazzoletto."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale lingua, tra queste, ha lasciato alcuni prestiti nel lessico ligure attraverso i contatti mediterranei?",
     "choices": [
       "Cinese",
@@ -116,7 +116,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "I secolari contatti commerciali nel Mediterraneo hanno lasciato anche prestiti di origine araba nel lessico ligure."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Quale parola è di uso frequente tra i genovesi e descrive bene il 'tono' culturale della città?",
     "choices": [
       "Pota",
@@ -127,7 +127,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Belin è una diffusa esclamazione popolare genovese."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa l’espressione genovese «Essere miscio»?",
     "choices": [
       "Essere stanchi",
@@ -138,7 +138,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Essere miscio significa essere al verde, senza denaro."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Sciûsciâ e sciorbî no se pêu»?",
     "choices": [
       "Non si può fare tutto da soli",
@@ -149,7 +149,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Letteralmente: soffiare e succhiare non si può."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa intende un genovese quando dice «Essere nella bratta»?",
     "choices": [
       "Trovarsi nei guai",
@@ -160,7 +160,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La bratta indica la sporcizia o il fango; in senso figurato, una situazione problematica."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa l’espressione «L’è tutto de badda»?",
     "choices": [
       "È tutto in ordine",
@@ -171,7 +171,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "De badda indica qualcosa ottenuto gratuitamente."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Andare a farsi una vasca» nel linguaggio popolare genovese?",
     "choices": [
       "Andare a riposarsi",
@@ -182,7 +182,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Farsi una vasca significa uscire per una passeggiata o per fare un giro."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Leggere la vita» nel linguaggio popolare genovese?",
     "choices": [
       "Rimproverare qualcuno",
@@ -193,7 +193,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Leggere la vita a qualcuno significa fargli una ramanzina."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa vuole dire un genovese con l’espressione «A l’è a bon patto»?",
     "choices": [
       "È di buona qualità",
@@ -204,7 +204,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica qualcosa che ha un prezzo conveniente."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Nell’espressione «Piggia o pægoa, maniman ciêuve», cosa significa «maniman»?",
     "choices": [
       "Sicuramente",
@@ -215,7 +215,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La frase invita a prendere l’ombrello nel caso in cui dovesse piovere."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Mangia’ de stranguggión»?",
     "choices": [
       "Mangiare molto velocemente",
@@ -226,7 +226,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Indica il mangiare tanto in fretta da rischiare di strozzarsi."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa l’espressione «Megiu che ninte»?",
     "choices": [
       "Meglio poco che troppo",

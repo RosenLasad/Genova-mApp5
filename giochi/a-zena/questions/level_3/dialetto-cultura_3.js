@@ -6,7 +6,7 @@
 window.QUIZ_QUESTIONS = window.QUIZ_QUESTIONS || [];
 window.QUIZ_QUESTIONS.push(
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Avéi o grillo pe-a câsetta»?",
     "choices": [
       "Essere irrequieti",
@@ -17,7 +17,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "L’espressione indica uno stato di allegria."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Avèi ciû balle che o sciû Giæe»?",
     "choices": [
       "Raccontare molte frottole",
@@ -28,7 +28,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Si riferisce a chi racconta molte bugie."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Come si traduce «A vegnâ a settemann-a dè tre zêuggie»?",
     "choices": [
       "Verrà la settimana dei tre martedì",
@@ -39,7 +39,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Letteralmente: verrà la settimana dei tre giovedì."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa indica l’espressione «Læte de galliña» in senso figurato?",
     "choices": [
       "Una medicina casalinga",
@@ -50,7 +50,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il latte di gallina è un’immagine figurata per una prelibatezza."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Avei a goa fasciâ de færo»?",
     "choices": [
       "Riuscire a ingerire cibi bollenti",
@@ -61,7 +61,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "La gola fasciata di ferro richiama la capacità di ingerire cibi molto caldi."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Come si traduce «Avèi ciû famme che o lö rango»?",
     "choices": [
       "Avere più fame di un cane randagio",
@@ -72,7 +72,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Letteralmente: avere più fame del lupo zoppo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Dâ e confittue à l’ase» in senso figurato?",
     "choices": [
       "Ricompensare chi ha lavorato duramente",
@@ -83,7 +83,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Dare le confetture all’asino significa offrire qualcosa a chi non sa apprezzarlo."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Come si traduce «Andâ a sentì cantâ e bügaixe»?",
     "choices": [
       "Andare a sentire cantare le lavandaie",
@@ -94,7 +94,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Le bügaixe sono le lavandaie."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «A camixa a no tocca o cû» riferito a una persona?",
     "choices": [
       "Essere impaziente di partire",
@@ -105,7 +105,7 @@ window.QUIZ_QUESTIONS.push(
     "explain": "L’immagine della camicia che non tocca il sedere indica grande compiacimento."
   },
   {
-    "category": "dialetto-cultura",
+    "category": "dialetto",
     "question": "Cosa significa «Avèi un e voxi e l’altro e noxi» letteralmente?",
     "choices": [
       "Avere uno le chiavi e l’altro le porte",
