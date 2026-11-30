@@ -571,3 +571,117 @@ window.QUIZ_QUESTIONS.push(
   "explain": "Le musiche di Bacalov per La vittima designata furono alla base del Concerto grosso dei New Trolls."
 }
 );
+
+// Luoghi della musica
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "Quale architetto progettò l'originario Teatro Carlo Felice?",
+  "choices": [
+    "Luigi Canonica",
+    "Nicolò Bruno",
+    "Carlo Barabino"
+  ],
+  "answer": 2,
+  "explain": "Carlo Barabino progettò il teatro ottocentesco."
+},
+{
+  "category": "musica",
+  "question": "Quale chiesa sorgeva nell'area in cui fu costruito il Teatro Carlo Felice?",
+  "choices": [
+    "San Domenico",
+    "San Francesco",
+    "Sant'Andrea"
+  ],
+  "answer": 0,
+  "explain": "Il teatro sorse nell'area del complesso di San Domenico."
+},
+{
+  "category": "musica",
+  "question": "Con quale opera lirica fu celebrata la riapertura del Carlo Felice nel 1991?",
+  "choices": [
+    "Aida",
+    "Il trovatore",
+    "La traviata"
+  ],
+  "answer": 1,
+  "explain": "Il trovatore è un'opera di Giuseppe Verdi associata alla riapertura del teatro nel 1991."
+},
+{
+  "category": "musica",
+  "question": "In quale albergo genovese soggiornarono i Beatles nel 1965?",
+  "choices": [
+    "Hotel Bristol",
+    "Grand Hotel Savoia",
+    "Hotel Colombia"
+  ],
+  "answer": 2,
+  "explain": "Il soggiorno genovese dei Beatles è associato all'Hotel Colombia."
+},
+{
+  "category": "musica",
+  "question": "In quale anno venne fondato il Louisiana Jazz Club di Genova?",
+  "choices": [
+    "1964",
+    "1974",
+    "1984"
+  ],
+  "answer": 0,
+  "explain": "Il Louisiana Jazz Club nacque nel 1964."
+},
+{
+  "category": "musica",
+  "question": "Come si chiamava lo storico negozio di dischi che oggi ospita il museo della canzone d'autore in Via del Campo?",
+  "choices": [
+    "Dischi Ricordi",
+    "Musica Gianni Tassio",
+    "Dischi Chiarella"
+  ],
+  "answer": 1,
+  "explain": "Il negozio di Gianni Tassio era un punto di riferimento per gli appassionati della canzone d'autore."
+},
+{
+  "category": "musica",
+  "question": "Quale villa storica ospita il Conservatorio Niccolò Paganini?",
+  "choices": [
+    "Villa Giustiniani Cambiaso",
+    "Villa Raggio",
+    "Villa Sauli Bombrini Doria"
+  ],
+  "answer": 2,
+  "explain": "Il Conservatorio ha sede nella Villa Sauli Bombrini Doria."
+},
+{
+  "category": "musica",
+  "question": "Come si chiamava il teatro ottocentesco da cui ebbe origine il Politeama Genovese?",
+  "choices": [
+    "Teatro Diurno",
+    "Teatro Apollo",
+    "Teatro Alfieri"
+  ],
+  "answer": 0,
+  "explain": "Le origini del Politeama sono legate al Teatro Diurno."
+},
+{
+  "category": "musica",
+  "question": "Quale musicista statunitense si esibì allo stadio Luigi Ferraris il 5 luglio 1982?",
+  "choices": [
+    "Lou Reed",
+    "Frank Zappa",
+    "Joe Cocker"
+  ],
+  "answer": 1,
+  "explain": "Frank Zappa si esibì a Genova durante la tournée del 1982."
+},
+{
+  "category": "musica",
+  "question": "Da quale istituzione, inaugurata nel 1830, ebbe origine il Conservatorio di Genova?",
+  "choices": [
+    "Scuola civica di violino",
+    "Accademia di musica sacra",
+    "Scuola gratuita di canto"
+  ],
+  "answer": 2,
+  "explain": "Le origini del Conservatorio risalgono alla Scuola gratuita di canto del 1830."
+}
+);

@@ -659,3 +659,117 @@ window.QUIZ_QUESTIONS.push(
   "explain": "Cinghiali incazzati è un brano degli Ex-Otago."
 }
 );
+
+// Luoghi della musica
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "In quale piazza si affaccia il Teatro Carlo Felice?",
+  "choices": [
+    "Piazza Corvetto",
+    "Piazza De Ferrari",
+    "Piazza della Vittoria"
+  ],
+  "answer": 1,
+  "explain": "Il teatro si affaccia su piazza De Ferrari, nel cuore della città."
+},
+{
+  "category": "musica",
+  "question": "A quale musicista è intitolato il Conservatorio di Genova?",
+  "choices": [
+    "Michele Novaro",
+    "Camillo Sivori",
+    "Niccolò Paganini"
+  ],
+  "answer": 2,
+  "explain": "Il Conservatorio porta il nome del celebre violinista genovese Niccolò Paganini."
+},
+{
+  "category": "musica",
+  "question": "In quale palazzo genovese è custodito il celebre violino di Paganini?",
+  "choices": [
+    "Palazzo Tursi",
+    "Palazzo Rosso",
+    "Palazzo Reale"
+  ],
+  "answer": 0,
+  "explain": "Il Cannone è conservato a Palazzo Tursi."
+},
+{
+  "category": "musica",
+  "question": "In quale quartiere si trova il Teatro Gustavo Modena?",
+  "choices": [
+    "Sestri Ponente",
+    "Sampierdarena",
+    "Bolzaneto"
+  ],
+  "answer": 1,
+  "explain": "Il Teatro Gustavo Modena si trova a Sampierdarena."
+},
+{
+  "category": "musica",
+  "question": "In quale quartiere si trova lo storico Cinema Teatro Verdi?",
+  "choices": [
+    "Pegli",
+    "Voltri",
+    "Sestri Ponente"
+  ],
+  "answer": 2,
+  "explain": "Il Cinema Teatro Verdi si trova a Sestri Ponente."
+},
+{
+  "category": "musica",
+  "question": "A quale genere musicale è dedicato il Louisiana Jazz Club?",
+  "choices": [
+    "Jazz",
+    "Blues",
+    "Rock"
+  ],
+  "answer": 0,
+  "explain": "Il Louisiana Jazz Club è legato alla tradizione jazzistica genovese."
+},
+{
+  "category": "musica",
+  "question": "In quale secolo venne inaugurato il Teatro Carlo Felice?",
+  "choices": [
+    "XVIII secolo",
+    "XIX secolo",
+    "XX secolo"
+  ],
+  "answer": 1,
+  "explain": "Il Carlo Felice fu inaugurato nel 1828, nel XIX secolo."
+},
+{
+  "category": "musica",
+  "question": "In quale zona di Genova si trova l'Arena del Mare, sede di numerosi concerti estivi?",
+  "choices": [
+    "Corso Italia",
+    "Punta Vagno",
+    "Porto Antico"
+  ],
+  "answer": 2,
+  "explain": "L'Arena del Mare è uno spazio per eventi musicali del Porto Antico."
+},
+{
+  "category": "musica",
+  "question": "A quale poeta genovese è intitolato l'auditorium del Teatro Carlo Felice?",
+  "choices": [
+    "Eugenio Montale",
+    "Giorgio Caproni",
+    "Edoardo Sanguineti"
+  ],
+  "answer": 0,
+  "explain": "L'auditorium è intitolato al poeta Eugenio Montale."
+},
+{
+  "category": "musica",
+  "question": "Quale antico teatro genovese fu gravemente danneggiato durante la Seconda guerra mondiale e riaperto nel 1991?",
+  "choices": [
+    "Politeama Genovese",
+    "Carlo Felice",
+    "Teatro Margherita"
+  ],
+  "answer": 1,
+  "explain": "Il Carlo Felice fu ricostruito dopo i danni bellici e riaperto nel 1991."
+}
+);

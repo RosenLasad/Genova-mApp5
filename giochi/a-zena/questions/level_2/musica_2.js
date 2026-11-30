@@ -626,3 +626,117 @@ window.QUIZ_QUESTIONS.push(
   "explain": "Senza orario senza bandiera fu il primo album dei New Trolls."
 }
 );
+
+// Luoghi della musica
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "In quale anno venne inaugurato il Teatro Carlo Felice?",
+  "choices": [
+    "1808",
+    "1828",
+    "1848"
+  ],
+  "answer": 1,
+  "explain": "Il teatro originario fu inaugurato nel 1828."
+},
+{
+  "category": "musica",
+  "question": "Dove si esibirono i Beatles durante la loro tappa genovese del 1965?",
+  "choices": [
+    "Stadio Luigi Ferraris",
+    "Politeama Genovese",
+    "Palasport della Fiera"
+  ],
+  "answer": 2,
+  "explain": "I Beatles si esibirono al Palasport della Fiera di Genova nel giugno 1965."
+},
+{
+  "category": "musica",
+  "question": "In quale via si trova l'emporio-museo della scuola genovese dei cantautori, al civico 29 rosso?",
+  "choices": [
+    "Via del Campo",
+    "Via di Prè",
+    "Via San Luca"
+  ],
+  "answer": 0,
+  "explain": "Via del Campo 29 rosso ospita uno spazio dedicato alla canzone d'autore genovese."
+},
+{
+  "category": "musica",
+  "question": "In quale quartiere si trova la sede del Conservatorio Niccolò Paganini?",
+  "choices": [
+    "Carignano",
+    "Albaro",
+    "Castelletto"
+  ],
+  "answer": 1,
+  "explain": "La sede del Conservatorio si trova ad Albaro."
+},
+{
+  "category": "musica",
+  "question": "In quale palazzo è incorporato lo storico Teatro del Falcone?",
+  "choices": [
+    "Palazzo Ducale",
+    "Palazzo della Meridiana",
+    "Palazzo Reale"
+  ],
+  "answer": 2,
+  "explain": "Il Teatro del Falcone fa parte del complesso di Palazzo Reale."
+},
+{
+  "category": "musica",
+  "question": "In quale via si trovava lo storico Teatro Margherita?",
+  "choices": [
+    "Via XX Settembre",
+    "Via Roma",
+    "Via Balbi"
+  ],
+  "answer": 0,
+  "explain": "Lo storico Teatro Margherita sorgeva in via XX Settembre."
+},
+{
+  "category": "musica",
+  "question": "In quale teatro genovese si esibì pubblicamente Paganini nel 1795, all'età di dodici anni?",
+  "choices": [
+    "Teatro del Falcone",
+    "Teatro di Sant'Agostino",
+    "Teatro delle Vigne"
+  ],
+  "answer": 1,
+  "explain": "Paganini si esibì al Teatro di Sant'Agostino nel 1795."
+},
+{
+  "category": "musica",
+  "question": "Quale stadio genovese ospitò Bruce Springsteen e la E Street Band nel 1999?",
+  "choices": [
+    "Stadio della Sciorba",
+    "Stadio Carlini",
+    "Stadio Luigi Ferraris"
+  ],
+  "answer": 2,
+  "explain": "Il concerto si tenne allo stadio Luigi Ferraris."
+},
+{
+  "category": "musica",
+  "question": "Quale statua accoglie gli spettatori presso l'ingresso del Teatro Carlo Felice?",
+  "choices": [
+    "Niccolò Paganini",
+    "Giuseppe Verdi",
+    "Michele Novaro"
+  ],
+  "answer": 0,
+  "explain": "Il monumento presso il teatro raffigura Niccolò Paganini."
+},
+{
+  "category": "musica",
+  "question": "Quale celebre jazzista statunitense ha dato il nome a un club musicale del centro storico genovese?",
+  "choices": [
+    "Duke Ellington",
+    "Count Basie",
+    "Louis Armstrong"
+  ],
+  "answer": 1,
+  "explain": "Il Count Basie Jazz Club prende il nome dal pianista e direttore d'orchestra statunitense."
+}
+);
