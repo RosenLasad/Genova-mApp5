@@ -344,3 +344,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Berio realizzò un nuovo finale per Turandot, presentato nel 2002."
   }
 );
+
+// Musica popolare
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "Chi collaborò con Mario Cappello alla composizione di «Ma se ghe penso»?",
+  "choices": [
+    "Costanzo Carbone",
+    "Giovanni De Scalzi",
+    "Attilio Margutti"
+  ],
+  "answer": 2,
+  "explain": "Attilio Margutti figura insieme a Mario Cappello tra gli autori della canzone."
+},
+{
+  "category": "musica",
+  "question": "Quale soprano interpretò per la prima volta «Ma se ghe penso»?",
+  "choices": [
+    "Luisa Rondolotti",
+    "Lina Pagliughi",
+    "Toti Dal Monte"
+  ],
+  "answer": 0,
+  "explain": "La prima interpretazione è attribuita al soprano Luisa Rondolotti."
+},
+{
+  "category": "musica",
+  "question": "Con quale canzone I Trilli parteciparono al Festival di Sanremo del 1984?",
+  "choices": [
+    "Per andare via",
+    "Pomeriggio a Marrakech",
+    "Canzone in mi maggiore"
+  ],
+  "answer": 1,
+  "explain": "Il brano presentato nel 1984 fu Pomeriggio a Marrakech."
+},
+{
+  "category": "musica",
+  "question": "In quale teatrino genovese esordì Giuseppe Marzari nel 1923?",
+  "choices": [
+    "La Tosse",
+    "Il Politeama",
+    "La Bomboniera"
+  ],
+  "answer": 2,
+  "explain": "La Bomboniera è ricordata come il teatrino del suo esordio."
+},
+{
+  "category": "musica",
+  "question": "Come viene chiamato in genovese il tenore che intona il canto nel trallalero?",
+  "choices": [
+    "O primmo",
+    "O segondo",
+    "O controbasso"
+  ],
+  "answer": 0,
+  "explain": "O primmo ha il compito di intonare il canto."
+},
+{
+  "category": "musica",
+  "question": "Quale banda musicale dirigeva Domenico Marzari, padre di Giuseppe?",
+  "choices": [
+    "La banda municipale",
+    "La banda dell’UITE",
+    "La banda della Marina"
+  ],
+  "answer": 1,
+  "explain": "Domenico Marzari dirigeva la banda dell’UITE, l’azienda tranviaria genovese."
+},
+{
+  "category": "musica",
+  "question": "Come si intitolava il primo album dei Trilli, pubblicato nel 1973?",
+  "choices": [
+    "O trillallero",
+    "Vico drito Pontexello",
+    "Canti de casa mae"
+  ],
+  "answer": 2,
+  "explain": "Canti de casa mae è il titolo del primo album indicato nella proposta."
+},
+{
+  "category": "musica",
+  "question": "In quale trasmissione radiofonica nazionale debuttò Piero Parodi nel 1958?",
+  "choices": [
+    "La ventiquattresima ora",
+    "Il motivo in maschera",
+    "Il gambero"
+  ],
+  "answer": 0,
+  "explain": "La ventiquattresima ora è ricordata come la trasmissione del suo debutto radiofonico."
+},
+{
+  "category": "musica",
+  "question": "Con quale titolo Piero Parodi e i Buio Pesto realizzarono nel 2006 una versione moderna di «A seissento»?",
+  "choices": [
+    "O telefonin",
+    "O computer",
+    "O motorin"
+  ],
+  "answer": 1,
+  "explain": "O computer aggiorna il tema della canzone originale alla tecnologia moderna."
+},
+{
+  "category": "musica",
+  "question": "Come viene chiamato in genovese il particolare modo di porgere la melodia e il testo nel trallalero?",
+  "choices": [
+    "A batùa",
+    "A cantilena",
+    "A daeta"
+  ],
+  "answer": 2,
+  "explain": "A daeta indica il particolare modo di porgere la melodia e il testo nel canto."
+}
+);

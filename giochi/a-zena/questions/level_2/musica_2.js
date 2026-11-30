@@ -399,3 +399,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Molinaro fu compositore e liutista, autore di intavolature per liuto."
   }
 );
+
+// Musica popolare
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "In quale decennio nacque la canzone «Ma se ghe penso»?",
+  "choices": [
+    "Anni '10",
+    "Anni '20",
+    "Anni '30"
+  ],
+  "answer": 1,
+  "explain": "La canzone risale al 1925."
+},
+{
+  "category": "musica",
+  "question": "In quale quartiere genovese nacque e crebbe Piero Parodi?",
+  "choices": [
+    "Sampierdarena",
+    "Voltri",
+    "Sestri Ponente"
+  ],
+  "answer": 2,
+  "explain": "Piero Parodi è legato al quartiere di Sestri Ponente."
+},
+{
+  "category": "musica",
+  "question": "Come si chiamava il celebre programma radiofonico in cui si esibiva Giuseppe Marzari?",
+  "choices": [
+    "Il Bazar del mugugno",
+    "L’osteria del sorriso",
+    "Il teatro del caruggio"
+  ],
+  "answer": 0,
+  "explain": "Il Bazar del mugugno è ricordato tra le trasmissioni legate alla comicità di Marzari."
+},
+{
+  "category": "musica",
+  "question": "In quale anno nacque ufficialmente il duo dei Trilli?",
+  "choices": [
+    "1963",
+    "1973",
+    "1983"
+  ],
+  "answer": 1,
+  "explain": "Il duo dei Trilli nacque nel 1973."
+},
+{
+  "category": "musica",
+  "question": "Quale parte vocale del trallalero viene tradizionalmente eseguita in falsetto?",
+  "choices": [
+    "Il tenore",
+    "Il baritono",
+    "Il contralto"
+  ],
+  "answer": 2,
+  "explain": "La parte del contralto è tradizionalmente affidata a una voce maschile in falsetto."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante genovese pubblicò l’album «Cumme t’è bella Zena» nel 1977?",
+  "choices": [
+    "Franca Lai",
+    "Roberta Alloisio",
+    "Antonella Ruggiero"
+  ],
+  "answer": 0,
+  "explain": "Il disco appartiene al repertorio di Franca Lai."
+},
+{
+  "category": "musica",
+  "question": "Come si chiamava il celebre personaggio radiofonico interpretato da Giuseppe Marzari?",
+  "choices": [
+    "O sciô Baciccia",
+    "O sciô Rataella",
+    "O sciô Pippo"
+  ],
+  "answer": 1,
+  "explain": "O sciô Rataella è il personaggio associato alla comicità radiofonica di Marzari."
+},
+{
+  "category": "musica",
+  "question": "Quale strumento musicale viene imitato da una delle voci del trallalero?",
+  "choices": [
+    "Il mandolino",
+    "La fisarmonica",
+    "La chitarra"
+  ],
+  "answer": 2,
+  "explain": "Una delle parti vocali riproduce il suono ritmico della chitarra."
+},
+{
+  "category": "musica",
+  "question": "Con quale titolo uscì il primo album dei Buio Pesto in genovese, nel 1995?",
+  "choices": [
+    "Belinlandia",
+    "Cosmolandia",
+    "Colombo"
+  ],
+  "answer": 0,
+  "explain": "Belinlandia è il titolo del disco del 1995."
+},
+{
+  "category": "musica",
+  "question": "Quale canzone popolare milanese ispirò «A seissento» di Piero Parodi?",
+  "choices": [
+    "La bella Gigogin",
+    "La Balilla",
+    "Porta Romana"
+  ],
+  "answer": 1,
+  "explain": "Il brano riprende la tradizione della canzone milanese La Balilla."
+}
+);

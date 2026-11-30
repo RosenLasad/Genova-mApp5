@@ -432,3 +432,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Fabio Luisi nacque a Genova il 17 gennaio 1959."
   }
 );
+
+// Musica popolare
+window.QUIZ_QUESTIONS.push(
+{
+  "category": "musica",
+  "question": "Quale sentimento è al centro della canzone «Ma se ghe penso»?",
+  "choices": [
+    "La nostalgia della propria città",
+    "L’amore per una donna",
+    "L’amicizia tra marinai"
+  ],
+  "answer": 0,
+  "explain": "La canzone esprime la nostalgia di un emigrante per Genova."
+},
+{
+  "category": "musica",
+  "question": "Con quali soprannomi erano conosciuti i due componenti originali dei Trilli?",
+  "choices": [
+    "Nino e Pippo",
+    "Pippo e Pucci",
+    "Pucci e Nane"
+  ],
+  "answer": 1,
+  "explain": "Giuseppe Zullo e Giuseppe Deliperi erano conosciuti come Pippo e Pucci."
+},
+{
+  "category": "musica",
+  "question": "Quale cantante genovese portò al successo «A seissento»?",
+  "choices": [
+    "Mario Cappello",
+    "Bruno Lauzi",
+    "Piero Parodi"
+  ],
+  "answer": 2,
+  "explain": "A seissento è uno dei brani più noti del repertorio di Piero Parodi."
+},
+{
+  "category": "musica",
+  "question": "Come vengono chiamati tradizionalmente i gruppi di cantori del trallalero?",
+  "choices": [
+    "Squadre",
+    "Compagnie",
+    "Brigate"
+  ],
+  "answer": 0,
+  "explain": "I gruppi di cantori del trallalero sono tradizionalmente chiamati squadre."
+},
+{
+  "category": "musica",
+  "question": "Chi è il cantante e storico leader dei Buio Pesto?",
+  "choices": [
+    "Vladi Zullo",
+    "Massimo Morini",
+    "Vittorio De Scalzi"
+  ],
+  "answer": 1,
+  "explain": "Massimo Morini è il cantante e storico leader dei Buio Pesto."
+},
+{
+  "category": "musica",
+  "question": "In quale ambito artistico si affermò soprattutto Giuseppe Marzari?",
+  "choices": [
+    "L’opera lirica",
+    "La canzone melodica",
+    "La comicità dialettale"
+  ],
+  "answer": 2,
+  "explain": "Marzari fu un celebre comico e interprete del teatro dialettale genovese."
+},
+{
+  "category": "musica",
+  "question": "Come vengono eseguiti tradizionalmente i brani del trallalero?",
+  "choices": [
+    "A cappella",
+    "Con chitarra e mandolino",
+    "Con fisarmonica e percussioni"
+  ],
+  "answer": 0,
+  "explain": "Il trallalero è una forma di canto polifonico senza accompagnamento strumentale."
+},
+{
+  "category": "musica",
+  "question": "Quale gruppo rese celebre la canzone «Trilli Trilli»?",
+  "choices": [
+    "I Buio Pesto",
+    "I Trilli",
+    "I Canterini Val Bisagno"
+  ],
+  "answer": 1,
+  "explain": "Il brano è legato al repertorio dei Trilli."
+},
+{
+  "category": "musica",
+  "question": "Quale automobile è protagonista della celebre canzone «A seissento»?",
+  "choices": [
+    "Fiat 500",
+    "Fiat 1100",
+    "Fiat 600"
+  ],
+  "answer": 2,
+  "explain": "Il titolo genovese indica la Fiat 600."
+},
+{
+  "category": "musica",
+  "question": "Quale artista è coautore della celebre canzone «Ma se ghe penso»?",
+  "choices": [
+    "Mario Cappello",
+    "Piero Parodi",
+    "Giuseppe Marzari"
+  ],
+  "answer": 0,
+  "explain": "Mario Cappello firmò la canzone insieme ad Attilio Margutti."
+}
+);
