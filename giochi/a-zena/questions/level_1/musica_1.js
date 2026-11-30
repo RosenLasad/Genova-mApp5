@@ -318,3 +318,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Francesco Baccini incise il brano nel 1990."
   }
 );
+
+// Musica classica
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "In quale anno nacque Niccolò Paganini?",
+    "choices": [
+      "1762",
+      "1782",
+      "1802"
+    ],
+    "answer": 1,
+    "explain": "Paganini nacque a Genova il 27 ottobre 1782."
+  },
+  {
+    "category": "musica",
+    "question": "Quale compositore italiano trascorse molti inverni della sua vita a Genova?",
+    "choices": [
+      "Giacomo Puccini",
+      "Gioachino Rossini",
+      "Giuseppe Verdi"
+    ],
+    "answer": 2,
+    "explain": "Verdi soggiornò a lungo a Genova durante i mesi invernali."
+  },
+  {
+    "category": "musica",
+    "question": "Quale strumento, oltre al violino, suonava e utilizzava nelle sue composizioni Paganini?",
+    "choices": [
+      "Chitarra",
+      "Pianoforte",
+      "Flauto"
+    ],
+    "answer": 0,
+    "explain": "Paganini suonava la chitarra e compose numerosi brani per questo strumento."
+  },
+  {
+    "category": "musica",
+    "question": "Quanti sono i celebri Capricci per violino solo composti da Paganini?",
+    "choices": [
+      "12",
+      "24",
+      "36"
+    ],
+    "answer": 1,
+    "explain": "I 24 Capricci costituiscono l'opera 1 di Paganini."
+  },
+  {
+    "category": "musica",
+    "question": "Chi compose la musica dell'Inno di Mameli?",
+    "choices": [
+      "Giuseppe Verdi",
+      "Goffredo Mameli",
+      "Michele Novaro"
+    ],
+    "answer": 2,
+    "explain": "Michele Novaro musicò nel 1847 i versi di Goffredo Mameli."
+  },
+  {
+    "category": "musica",
+    "question": "Come si completa il celebre detto «Paganini non…»?",
+    "choices": [
+      "Ripete",
+      "Sbaglia",
+      "Improvvisa"
+    ],
+    "answer": 0,
+    "explain": "Il detto tradizionale è «Paganini non ripete»."
+  },
+  {
+    "category": "musica",
+    "question": "In quale città morì Niccolò Paganini nel 1840?",
+    "choices": [
+      "Parigi",
+      "Nizza",
+      "Vienna"
+    ],
+    "answer": 1,
+    "explain": "Paganini morì a Nizza il 27 maggio 1840."
+  },
+  {
+    "category": "musica",
+    "question": "Quale strumento devono suonare i concorrenti del Premio Paganini?",
+    "choices": [
+      "Violoncello",
+      "Pianoforte",
+      "Violino"
+    ],
+    "answer": 2,
+    "explain": "Il Premio Paganini è un concorso internazionale di violino."
+  },
+  {
+    "category": "musica",
+    "question": "Quale opera di Giuseppe Verdi è ambientata nella Genova del Trecento?",
+    "choices": [
+      "Simon Boccanegra",
+      "Rigoletto",
+      "Il trovatore"
+    ],
+    "answer": 0,
+    "explain": "Simon Boccanegra racconta vicende legate al doge genovese del XIV secolo."
+  },
+  {
+    "category": "musica",
+    "question": "Quale grande direttore d'orchestra italiano è nato a Genova nel 1959?",
+    "choices": [
+      "Antonio Pappano",
+      "Fabio Luisi",
+      "Riccardo Chailly"
+    ],
+    "answer": 1,
+    "explain": "Fabio Luisi nacque a Genova il 17 gennaio 1959."
+  }
+);

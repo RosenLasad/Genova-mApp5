@@ -285,3 +285,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Anna Oxa presentò il brano al Festival del 1978."
   }
 );
+
+// Musica classica
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "Quale liutaio costruì il celebre violino di Paganini?",
+    "choices": [
+      "Antonio Stradivari",
+      "Giuseppe Guarneri del Gesù",
+      "Nicolò Amati"
+    ],
+    "answer": 1,
+    "explain": "Il violino detto Cannone fu costruito da Giuseppe Guarneri del Gesù."
+  },
+  {
+    "category": "musica",
+    "question": "Come si chiamava la seconda moglie di Giuseppe Verdi, con cui il compositore soggiornava a Genova?",
+    "choices": [
+      "Teresa Stolz",
+      "Margherita Barezzi",
+      "Giuseppina Strepponi"
+    ],
+    "answer": 2,
+    "explain": "Verdi sposò il soprano Giuseppina Strepponi nel 1859."
+  },
+  {
+    "category": "musica",
+    "question": "Quale celebre violinista genovese fu allievo di Paganini?",
+    "choices": [
+      "Camillo Sivori",
+      "Giovanni Battista Viotti",
+      "Antonio Bazzini"
+    ],
+    "answer": 0,
+    "explain": "Camillo Sivori studiò con Paganini e intraprese una carriera concertistica internazionale."
+  },
+  {
+    "category": "musica",
+    "question": "In quale città Michele Novaro compose la musica dell'Inno di Mameli?",
+    "choices": [
+      "Genova",
+      "Torino",
+      "Milano"
+    ],
+    "answer": 1,
+    "explain": "Novaro musicò il Canto degli Italiani a Torino nel 1847."
+  },
+  {
+    "category": "musica",
+    "question": "In quale secolo il compositore Alessandro Stradella visse e morì a Genova?",
+    "choices": [
+      "XV secolo",
+      "XVI secolo",
+      "XVII secolo"
+    ],
+    "answer": 2,
+    "explain": "Stradella morì a Genova nel 1682, nel XVII secolo."
+  },
+  {
+    "category": "musica",
+    "question": "Quale violinista italiano vinse il Premio Paganini nel 1958?",
+    "choices": [
+      "Salvatore Accardo",
+      "Uto Ughi",
+      "Giuliano Carmignola"
+    ],
+    "answer": 0,
+    "explain": "Salvatore Accardo vinse il concorso genovese nel 1958."
+  },
+  {
+    "category": "musica",
+    "question": "In quale città Paganini lavorò alla corte di Elisa Baciocchi, sorella di Napoleone?",
+    "choices": [
+      "Firenze",
+      "Lucca",
+      "Parma"
+    ],
+    "answer": 1,
+    "explain": "Paganini prestò servizio presso la corte di Elisa Baciocchi a Lucca."
+  },
+  {
+    "category": "musica",
+    "question": "Quale compositore di musica contemporanea nacque a Oneglia, oggi parte di Imperia?",
+    "choices": [
+      "Luigi Nono",
+      "Bruno Maderna",
+      "Luciano Berio"
+    ],
+    "answer": 2,
+    "explain": "Luciano Berio nacque a Oneglia nel 1925."
+  },
+  {
+    "category": "musica",
+    "question": "Quale compositore scrisse la musica dell'opera «Bianca e Fernando», nella versione rappresentata a Genova nel 1828?",
+    "choices": [
+      "Vincenzo Bellini",
+      "Gaetano Donizetti",
+      "Gioachino Rossini"
+    ],
+    "answer": 0,
+    "explain": "L'opera di Bellini inaugurò il Teatro Carlo Felice nel 1828."
+  },
+  {
+    "category": "musica",
+    "question": "Quale strumento suonava il compositore genovese Simone Molinaro, vissuto tra Cinquecento e Seicento?",
+    "choices": [
+      "Clavicembalo",
+      "Liuto",
+      "Viola da gamba"
+    ],
+    "answer": 1,
+    "explain": "Molinaro fu compositore e liutista, autore di intavolature per liuto."
+  }
+);

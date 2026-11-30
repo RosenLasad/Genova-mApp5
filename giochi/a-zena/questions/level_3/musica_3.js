@@ -230,3 +230,117 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Mina incise il brano nel 1967, contribuendo alla notorietà di De André."
   }
 );
+
+// Musica classica
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "musica",
+    "question": "Quale compositore realizzò la «Rapsodia su un tema di Paganini» per pianoforte e orchestra?",
+    "choices": [
+      "Franz Liszt",
+      "Johannes Brahms",
+      "Sergej Rachmaninov"
+    ],
+    "answer": 2,
+    "explain": "Rachmaninov compose la Rapsodia nel 1934, basandosi sul Capriccio n. 24."
+  },
+  {
+    "category": "musica",
+    "question": "In quale anno fu costruito il celebre violino Guarneri del Gesù appartenuto a Paganini?",
+    "choices": [
+      "1743",
+      "1763",
+      "1783"
+    ],
+    "answer": 0,
+    "explain": "Il Cannone è un violino di Guarneri del Gesù datato 1743."
+  },
+  {
+    "category": "musica",
+    "question": "Come si chiamava il figlio di Niccolò Paganini?",
+    "choices": [
+      "Antonio",
+      "Achille",
+      "Alessandro"
+    ],
+    "answer": 1,
+    "explain": "Achille Paganini nacque nel 1825."
+  },
+  {
+    "category": "musica",
+    "question": "Quale città fu la prima importante tappa della grande tournée europea di Paganini iniziata nel 1828?",
+    "choices": [
+      "Parigi",
+      "Berlino",
+      "Vienna"
+    ],
+    "answer": 2,
+    "explain": "Paganini ottenne un grande successo a Vienna nel 1828."
+  },
+  {
+    "category": "musica",
+    "question": "In quale città è sepolto Niccolò Paganini?",
+    "choices": [
+      "Parma",
+      "Genova",
+      "Nizza"
+    ],
+    "answer": 0,
+    "explain": "Le spoglie di Paganini riposano nel cimitero della Villetta a Parma."
+  },
+  {
+    "category": "musica",
+    "question": "Con quale compositore Luciano Berio fondò lo Studio di fonologia musicale della Rai di Milano?",
+    "choices": [
+      "Luigi Nono",
+      "Bruno Maderna",
+      "Franco Donatoni"
+    ],
+    "answer": 1,
+    "explain": "Berio e Maderna fondarono lo Studio di fonologia musicale nel 1955."
+  },
+  {
+    "category": "musica",
+    "question": "In quale chiesa genovese fu sepolto il compositore Alessandro Stradella nel 1682?",
+    "choices": [
+      "San Donato",
+      "San Matteo",
+      "Santa Maria delle Vigne"
+    ],
+    "answer": 2,
+    "explain": "Stradella fu sepolto nella chiesa di Santa Maria delle Vigne."
+  },
+  {
+    "category": "musica",
+    "question": "Quale opera interpretò il soprano savonese Renata Scotto al suo debutto nella città natale?",
+    "choices": [
+      "La traviata",
+      "La bohème",
+      "Lucia di Lammermoor"
+    ],
+    "answer": 0,
+    "explain": "Scotto debuttò a Savona nel ruolo di Violetta nella Traviata."
+  },
+  {
+    "category": "musica",
+    "question": "Con quale titolo è conosciuta la serenata composta da Alessandro Stradella per le nozze di Carlo Spinola e Paola Brignole nel 1681?",
+    "choices": [
+      "Il giardino",
+      "Il barcheggio",
+      "Il trionfo"
+    ],
+    "answer": 1,
+    "explain": "Il barcheggio è una serenata nuziale composta da Stradella nel 1681."
+  },
+  {
+    "category": "musica",
+    "question": "Di quale opera incompiuta di Giacomo Puccini realizzò un nuovo finale Luciano Berio, presentato nel 2002?",
+    "choices": [
+      "La rondine",
+      "Edgar",
+      "Turandot"
+    ],
+    "answer": 2,
+    "explain": "Berio realizzò un nuovo finale per Turandot, presentato nel 2002."
+  }
+);
