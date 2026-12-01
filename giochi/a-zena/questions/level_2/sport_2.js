@@ -268,5 +268,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Dopo lo 0–0 dell’andata, la Sampdoria batté l’Ancona 6–1 a Genova e alzò la coppa."
+  },
+  {
+    "category": "sport",
+    "question": "Chi segnò tutti e tre i gol del Genoa nel derby del 3 maggio 2009?",
+    "choices": [
+      "Marco Rossi",
+      "Giuseppe Sculli",
+      "Diego Milito"
+    ],
+    "answer": 2,
+    "explain": "Milito firmò la tripletta del 3–1 rossoblù. Hugo Campagnaro segnò per la Sampdoria."
+  },
+  {
+    "category": "sport",
+    "question": "Quale portiere parò il rigore di Domenico Criscito nel recupero del derby del 30 aprile 2022?",
+    "choices": [
+      "Emil Audero",
+      "Wladimiro Falcone",
+      "Nicola Ravaglia"
+    ],
+    "answer": 0,
+    "explain": "Audero respinse il rigore al 96º minuto e la Sampdoria vinse 1–0 grazie al gol di Sabiri."
+  },
+  {
+    "category": "sport",
+    "question": "Chi allenava lo Spezia quando conquistò la sua prima promozione in Serie A, nel 2020?",
+    "choices": [
+      "Fabio Gallo",
+      "Vincenzo Italiano",
+      "Pasquale Marino"
+    ],
+    "answer": 1,
+    "explain": "Lo Spezia di Italiano superò il Frosinone nella doppia finale dei playoff grazie al miglior piazzamento in campionato."
+  },
+  {
+    "category": "sport",
+    "question": "Sotto le insegne di quale corpo giocò la squadra spezzina che vinse il Campionato Alta Italia del 1944?",
+    "choices": [
+      "Guardia di Finanza",
+      "Carabinieri",
+      "Vigili del Fuoco"
+    ],
+    "answer": 2,
+    "explain": "Il gruppo sportivo del 42º Corpo dei Vigili del Fuoco della Spezia vinse il torneo. La FIGC riconobbe l’impresa con un titolo sportivo onorifico nel 2002."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno la Virtus Entella ottenne la sua prima promozione in Serie B?",
+    "choices": [
+      "2014",
+      "2010",
+      "2019"
+    ],
+    "answer": 0,
+    "explain": "L’Entella salì per la prima volta in Serie B nel 2014, l’anno del suo centenario."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure vinse il titolo di campione d’Italia dilettanti nella stagione 2022–23?",
+    "choices": [
+      "Vado",
+      "Sestri Levante",
+      "Sanremese"
+    ],
+    "answer": 1,
+    "explain": "Il Sestri Levante conquistò il titolo nazionale di Serie D nella stessa stagione in cui ottenne la promozione in Serie C."
+  },
+  {
+    "category": "sport",
+    "question": "In quale ruolo giocava Valerio Bacigalupo, a cui è intitolato lo stadio di Savona?",
+    "choices": [
+      "Difensore",
+      "Centrocampista",
+      "Portiere"
+    ],
+    "answer": 2,
+    "explain": "Bacigalupo difese la porta del Savona, del Grande Torino e della Nazionale italiana."
+  },
+  {
+    "category": "sport",
+    "question": "Quale simbolo comparve sulla maglia verde della Sestrese nel 1921?",
+    "choices": [
+      "Una stella bianca",
+      "Una croce rossa",
+      "Un’ancora dorata"
+    ],
+    "answer": 0,
+    "explain": "La Sestrese adottò una maglia verde con una stella bianca sul petto, da cui il soprannome «verdestellati»."
+  },
+  {
+    "category": "sport",
+    "question": "In quale categoria giocò la Sanremese nella stagione 1937–38?",
+    "choices": [
+      "Serie A",
+      "Serie B",
+      "Serie C"
+    ],
+    "answer": 1,
+    "explain": "La Sanremese disputò la Serie B prima della Seconda guerra mondiale. Nella stessa categoria affrontò l’Alessandria anche nella stagione successiva."
+  },
+  {
+    "category": "sport",
+    "question": "A chi è intitolato lo storico stadio dell’Imperia Calcio?",
+    "choices": [
+      "Felice Levratto",
+      "Giuseppe Sivori",
+      "Nino Ciccione"
+    ],
+    "answer": 2,
+    "explain": "Lo stadio di Imperia fu intitolato nel 1959 a Nino Ciccione, sportivo della città."
   }
 );

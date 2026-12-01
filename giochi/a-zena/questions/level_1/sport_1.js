@@ -389,5 +389,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Il brasiliano Antonio Carlos Cerezo, detto Toninho, giocò nella Sampdoria dal 1986 al 1992."
+  },
+  {
+    "category": "sport",
+    "question": "Chi vinse il primo derby della Lanterna, disputato nel 1946?",
+    "choices": [
+      "Genoa",
+      "Sampdoria",
+      "Finì in pareggio"
+    ],
+    "answer": 1,
+    "explain": "Il 3 novembre 1946 la Sampdoria vinse 3–0 con gol di Baldini, Frugali e Fiorini."
+  },
+  {
+    "category": "sport",
+    "question": "Di quale città è la Virtus Entella?",
+    "choices": [
+      "Rapallo",
+      "Sestri Levante",
+      "Chiavari"
+    ],
+    "answer": 2,
+    "explain": "L’Entella nacque a Chiavari nel 1914 e prese il nome dal fiume omonimo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra gioca le sue partite casalinghe allo stadio «Alberto Picco»?",
+    "choices": [
+      "Spezia",
+      "Savona",
+      "Imperia"
+    ],
+    "answer": 0,
+    "explain": "Lo stadio della Spezia porta il nome di Alberto Picco, capitano e primo marcatore della squadra."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure vinse la prima Coppa Italia, nel 1922?",
+    "choices": [
+      "Albenga",
+      "Vado",
+      "Savona"
+    ],
+    "answer": 1,
+    "explain": "Il Vado batté l’Udinese 1–0 in finale ed entrò per primo nell’albo d’oro del torneo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure è soprannominata «i Corsari»?",
+    "choices": [
+      "Lavagnese",
+      "Sanremese",
+      "Sestri Levante"
+    ],
+    "answer": 2,
+    "explain": "«I Corsari» è il soprannome dei rossoblù dell’Unione Sportiva Sestri Levante."
+  },
+  {
+    "category": "sport",
+    "question": "Quali sono i colori tradizionali della Sanremese?",
+    "choices": [
+      "Bianco e azzurro",
+      "Bianco e verde",
+      "Nero e azzurro"
+    ],
+    "answer": 0,
+    "explain": "Il bianco e l’azzurro sono i colori storici della società calcistica di Sanremo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale coppia di colori è storicamente associata all’Imperia Calcio?",
+    "choices": [
+      "Rosso e blu",
+      "Bianco e nero",
+      "Nero e azzurro"
+    ],
+    "answer": 2,
+    "explain": "L’Imperia indossa storicamente il nero e l’azzurro, da cui il soprannome «nerazzurri»."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure è soprannominata «gli Striscioni»?",
+    "choices": [
+      "Spezia",
+      "Savona",
+      "Vado"
+    ],
+    "answer": 1,
+    "explain": "Il Savona è conosciuto come «gli Striscioni» per la sua tradizionale maglia a strisce bianche e blu."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra storica del calcio genovese nacque a Sestri Ponente?",
+    "choices": [
+      "Sestrese",
+      "Rivarolese",
+      "Pontedecimo"
+    ],
+    "answer": 0,
+    "explain": "La Fratellanza Sportiva Sestrese nacque a Sestri Ponente nel 1919."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra gioca allo stadio «Edoardo Riboli» di Lavagna?",
+    "choices": [
+      "Rapallo Ruentes",
+      "Rivasamba",
+      "Lavagnese"
+    ],
+    "answer": 2,
+    "explain": "Il Riboli è il campo di casa della Lavagnese e prende il nome dal benefattore che finanziò la costruzione dell’impianto."
   }
 );

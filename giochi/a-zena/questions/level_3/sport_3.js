@@ -224,5 +224,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "La Sampdoria debuttò contro i lussemburghesi dell’Aris Bonnevoie. Il Ferencváros arrivò al turno successivo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale Capo provvisorio dello Stato assistette al primo derby della Lanterna, nel 1946?",
+    "choices": [
+      "Enrico De Nicola",
+      "Luigi Einaudi",
+      "Giovanni Gronchi"
+    ],
+    "answer": 0,
+    "explain": "De Nicola era al Ferraris il 3 novembre 1946. All’epoca era Capo provvisorio dello Stato e assunse il titolo di Presidente della Repubblica nel 1948."
+  },
+  {
+    "category": "sport",
+    "question": "Chi segnò il gol con cui il Vado vinse la prima Coppa Italia, nel 1922?",
+    "choices": [
+      "Aristodemo Santamaria",
+      "Adolfo Baloncieri",
+      "Felice Levratto"
+    ],
+    "answer": 2,
+    "explain": "Levratto segnò nei supplementari l’unico gol della finale contro l’Udinese."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra affrontò la Sampierdarenese nella finale del campionato organizzato dalla FIGC nel 1921–22?",
+    "choices": [
+      "Pro Vercelli",
+      "Novese",
+      "Alessandria"
+    ],
+    "answer": 1,
+    "explain": "Dopo due pareggi per 0–0, la Novese vinse lo spareggio decisivo. Quella stagione la FIGC e la CCI organizzarono due campionati distinti."
+  },
+  {
+    "category": "sport",
+    "question": "Quale società si unì a Sampierdarenese e Rivarolese per formare l’Associazione Calcio Liguria nel 1937?",
+    "choices": [
+      "Corniglianese",
+      "Andrea Doria",
+      "Sestrese"
+    ],
+    "answer": 0,
+    "explain": "L’AC Liguria nacque dall’unione di Sampierdarenese, Rivarolese e Corniglianese."
+  },
+  {
+    "category": "sport",
+    "question": "Come era conosciuto il campo dell’Andrea Doria a Marassi, inaugurato nel 1909?",
+    "choices": [
+      "Ponte Carrega",
+      "Villa Scassi",
+      "Cajenna"
+    ],
+    "answer": 2,
+    "explain": "La Cajenna sorgeva a Marassi, accanto all’area in cui sorse il campo del Genoa."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra i Vigili del Fuoco della Spezia vinsero 2–1 nel girone finale del Campionato Alta Italia del 1944?",
+    "choices": [
+      "Venezia",
+      "Torino",
+      "Bologna"
+    ],
+    "answer": 1,
+    "explain": "I Vigili del Fuoco batterono il Torino 2–1 all’Arena di Milano. Nel girone finale gli spezzini pareggiarono anche 1–1 con il Venezia."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra la Virtus Entella conquistò sul campo la sua prima promozione in Serie B, il 4 maggio 2014?",
+    "choices": [
+      "Cremonese",
+      "Pro Vercelli",
+      "Südtirol"
+    ],
+    "answer": 0,
+    "explain": "L’Entella vinse in rimonta allo stadio Zini di Cremona con le reti di Troiano e Staiti."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra della provincia di Savona disputò la Serie C 2018–19 giocando le gare interne a Chiavari?",
+    "choices": [
+      "Vado",
+      "Finale",
+      "Albissola"
+    ],
+    "answer": 2,
+    "explain": "L’Albissola era iscritta al girone A e utilizzò lo stadio di Chiavari per le partite casalinghe."
+  },
+  {
+    "category": "sport",
+    "question": "Quali squadre si affrontarono nella partita inaugurale del campo oggi chiamato «Edoardo Riboli», a Lavagna, nel 1939?",
+    "choices": [
+      "Lavagnese ed Entella",
+      "Due formazioni del Genova 1893",
+      "Lavagnese e Sestri Levante"
+    ],
+    "answer": 1,
+    "explain": "La cerimonia fu seguita da una partita tra Genova 1893 A e Genova 1893 B, terminata 10–1."
+  },
+  {
+    "category": "sport",
+    "question": "Da quale società proveniva il titolo sportivo con cui la Sampdoria entrò in Serie A femminile nel 2021?",
+    "choices": [
+      "Florentia San Gimignano",
+      "Empoli Ladies",
+      "Chievo Verona"
+    ],
+    "answer": 0,
+    "explain": "Nel giugno 2021 la FIGC attribuì alla Sampdoria il titolo sportivo di Serie A femminile della Florentia San Gimignano."
   }
 );
