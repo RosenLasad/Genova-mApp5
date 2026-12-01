@@ -169,5 +169,225 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Le regate sono comuni nelle città con tradizione nautica."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sede fu fondato il Genoa?",
+    "choices": [
+      "Consolato britannico di Genova",
+      "Palazzo Ducale",
+      "Municipio di Sampierdarena"
+    ],
+    "answer": 0,
+    "explain": "Il club nacque presso il Consolato britannico di Genova con il nome di Genoa Cricket and Athletic Club."
+  },
+  {
+    "category": "sport",
+    "question": "Quanti campionati italiani ha vinto il Genoa entro il 2026?",
+    "choices": [
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": 1,
+    "explain": "Il palmarès della Lega Serie A attribuisce al Genoa nove titoli italiani, dal primo del 1898 al nono della stagione 1923-1924."
+  },
+  {
+    "category": "sport",
+    "question": "Quali animali sono rappresentati nel grifone dello stemma del Genoa?",
+    "choices": [
+      "Falco e cavallo",
+      "Corvo e lupo",
+      "Aquila e leone"
+    ],
+    "answer": 2,
+    "explain": "Il grifone dello stemma rossoblù unisce la testa e le ali di un’aquila al corpo di un leone."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gradinata dello stadio Ferraris si raduna tradizionalmente il cuore della tifoseria genoana?",
+    "choices": [
+      "Nord",
+      "Sud",
+      "Est"
+    ],
+    "answer": 0,
+    "explain": "La Gradinata Nord del Luigi Ferraris è il settore storicamente legato al tifo organizzato rossoblù."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra inglese vinse il Genoa in trasferta nella Coppa UEFA del 1991-1992?",
+    "choices": [
+      "Manchester United",
+      "Liverpool",
+      "Arsenal"
+    ],
+    "answer": 1,
+    "explain": "Il 18 marzo 1992 il Genoa batté il Liverpool per 2-1 ad Anfield nel ritorno dei quarti di finale. Carlos Aguilera segnò entrambe le reti rossoblù."
+  },
+  {
+    "category": "sport",
+    "question": "Di quale nazionalità è Diego Milito, celebre attaccante del Genoa?",
+    "choices": [
+      "Uruguayana",
+      "Brasiliana",
+      "Argentina"
+    ],
+    "answer": 2,
+    "explain": "Diego Milito è argentino. Nato a Bernal, si formò nel Racing de Avellaneda prima di arrivare al Genoa nel 2004."
+  },
+  {
+    "category": "sport",
+    "question": "Quale allenatore guidò il Genoa nella storica cavalcata europea del 1991-1992?",
+    "choices": [
+      "Osvaldo Bagnoli",
+      "Franco Scoglio",
+      "Luigi Simoni"
+    ],
+    "answer": 0,
+    "explain": "Osvaldo Bagnoli guidò il Genoa fino alla semifinale della Coppa UEFA 1991-1992."
+  },
+  {
+    "category": "sport",
+    "question": "Quale trofeo nazionale conquistò il Genoa nel 1937?",
+    "choices": [
+      "Campionato italiano",
+      "Coppa Italia",
+      "Campionato di Serie B"
+    ],
+    "answer": 1,
+    "explain": "Il Genoa, che all’epoca si chiamava Genova 1893, vinse la Coppa Italia della stagione 1936-1937."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport, oltre al calcio, compare nella denominazione ufficiale del Genoa?",
+    "choices": [
+      "Rugby",
+      "Tennis",
+      "Cricket"
+    ],
+    "answer": 2,
+    "explain": "La denominazione Genoa Cricket and Football Club conserva il riferimento al cricket praticato alle origini della società."
+  },
+  {
+    "category": "sport",
+    "question": "Quale storico capitano rossoblù è ricordato con il ritiro della maglia numero 6?",
+    "choices": [
+      "Gianluca Signorini",
+      "Claudio Onofri",
+      "Gennaro Ruotolo"
+    ],
+    "answer": 0,
+    "explain": "Il Genoa ritirò la maglia numero 6 dopo la morte di Gianluca Signorini, difensore e capitano rossoblù, nel 2002."
+  },
+  {
+    "category": "sport",
+    "question": "Quale presidente guidò la Sampdoria negli anni dello scudetto e della finale di Wembley?",
+    "choices": [
+      "Riccardo Garrone",
+      "Paolo Mantovani",
+      "Alberto Ravano"
+    ],
+    "answer": 1,
+    "explain": "Con Paolo Mantovani alla presidenza, la Samp vinse lo scudetto nel 1991 e arrivò alla finale di Coppa dei Campioni nel 1992."
+  },
+  {
+    "category": "sport",
+    "question": "Quale coppia d’attacco della Sampdoria era soprannominata «I Gemelli del Gol»?",
+    "choices": [
+      "Vialli e Mancini",
+      "Chiesa e Montella",
+      "Cassano e Pazzini"
+    ],
+    "answer": 0,
+    "explain": "Gianluca Vialli e Roberto Mancini formarono la coppia d’attacco simbolo della Sampdoria dello scudetto."
+  },
+  {
+    "category": "sport",
+    "question": "Chi allenava la Sampdoria quando vinse lo scudetto?",
+    "choices": [
+      "Eugenio Bersellini",
+      "Sven-Göran Eriksson",
+      "Vujadin Boškov"
+    ],
+    "answer": 2,
+    "explain": "Boškov guidò la Sampdoria al titolo italiano nella stagione 1990–91."
+  },
+  {
+    "category": "sport",
+    "question": "Quale trofeo europeo vinse la Sampdoria nel 1990?",
+    "choices": [
+      "Coppa UEFA",
+      "Coppa delle Coppe",
+      "Coppa dei Campioni"
+    ],
+    "answer": 1,
+    "explain": "La Sampdoria vinse la Coppa delle Coppe grazie a due reti segnate nei supplementari della finale."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra affrontò la Sampdoria nella finale di Coppa dei Campioni del 1992?",
+    "choices": [
+      "Barcellona",
+      "Real Madrid",
+      "Benfica"
+    ],
+    "answer": 0,
+    "explain": "A Wembley il Barcellona vinse 1–0 ai supplementari con un gol su punizione di Ronald Koeman."
+  },
+  {
+    "category": "sport",
+    "question": "Chi era il portiere titolare della Sampdoria nella finale di Wembley del 1992?",
+    "choices": [
+      "Ivano Bordon",
+      "Giulio Nuciari",
+      "Gianluca Pagliuca"
+    ],
+    "answer": 2,
+    "explain": "Pagliuca difese la porta blucerchiata nella finale di Coppa dei Campioni."
+  },
+  {
+    "category": "sport",
+    "question": "Quale attaccante giocava in coppia con Antonio Cassano nella Sampdoria del 2009–10?",
+    "choices": [
+      "Fabio Bazzani",
+      "Giampaolo Pazzini",
+      "Francesco Flachi"
+    ],
+    "answer": 1,
+    "explain": "Cassano e Pazzini furono la coppia d’attacco della Sampdoria che chiuse quel campionato al quarto posto."
+  },
+  {
+    "category": "sport",
+    "question": "Quale attaccante della Sampdoria fu capocannoniere della Serie A 2018–19 con 26 gol?",
+    "choices": [
+      "Fabio Quagliarella",
+      "Antonio Di Natale",
+      "Ciro Immobile"
+    ],
+    "answer": 0,
+    "explain": "Quagliarella vinse la classifica marcatori del campionato con 26 reti in maglia blucerchiata."
+  },
+  {
+    "category": "sport",
+    "question": "Quale difensore della Sampdoria era soprannominato «lo Zar»?",
+    "choices": [
+      "Moreno Mannini",
+      "Marco Lanna",
+      "Pietro Vierchowod"
+    ],
+    "answer": 2,
+    "explain": "«Lo Zar» era il soprannome di Pietro Vierchowod, difensore della Sampdoria dello scudetto."
+  },
+  {
+    "category": "sport",
+    "question": "Di quale nazionalità è il centrocampista Toninho Cerezo?",
+    "choices": [
+      "Brasiliana",
+      "Argentina",
+      "Uruguayana"
+    ],
+    "answer": 0,
+    "explain": "Il brasiliano Antonio Carlos Cerezo, detto Toninho, giocò nella Sampdoria dal 1986 al 1992."
   }
 );
