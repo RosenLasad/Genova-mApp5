@@ -609,5 +609,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Bianconi, nata a Rapallo, faceva parte del Setterosa che salì sul secondo gradino del podio a Rio."
+  },
+  {
+    "category": "sport",
+    "question": "Di che colore è il galeone di Genova nella Regata delle Antiche Repubbliche Marinare?",
+    "choices": [
+      "Verde",
+      "Bianco",
+      "Rosso"
+    ],
+    "answer": 1,
+    "explain": "Genova gareggia con il galeone bianco. Quello di Venezia è verde e quello di Pisa è rosso."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città ligure si disputa il Palio del Golfo davanti alla passeggiata a mare?",
+    "choices": [
+      "Imperia",
+      "Savona",
+      "La Spezia"
+    ],
+    "answer": 2,
+    "explain": "Il Palio del Golfo è la sfida remiera tra le borgate marinare del golfo della Spezia."
+  },
+  {
+    "category": "sport",
+    "question": "Come si chiamano le imbarcazioni tradizionali a remi del Palio Marinaro del Tigullio?",
+    "choices": [
+      "Gozzi",
+      "Gondole",
+      "Dragoni"
+    ],
+    "answer": 0,
+    "explain": "La tradizione del Palio del Tigullio è legata ai gozzi in legno, su cui gli equipaggi vogano a sedile fisso."
+  },
+  {
+    "category": "sport",
+    "question": "Quale regata genovese nacque nel 1987 in concomitanza con il Salone Nautico?",
+    "choices": [
+      "Giraglia",
+      "Millevele",
+      "Trofeo Bombola d’Oro"
+    ],
+    "answer": 1,
+    "explain": "La prima Millevele si svolse durante il Salone Nautico di Genova e riunì circa 200 barche."
+  },
+  {
+    "category": "sport",
+    "question": "Quale giro del mondo a vela si concluse a Genova nel 2023?",
+    "choices": [
+      "Vendée Globe",
+      "Golden Globe Race",
+      "The Ocean Race"
+    ],
+    "answer": 2,
+    "explain": "Genova ospitò il Grand Finale dell’edizione 2022–23 di The Ocean Race, un giro del mondo a tappe e in equipaggio."
+  },
+  {
+    "category": "sport",
+    "question": "In quale unità si esprime di solito la velocità di una barca in regata?",
+    "choices": [
+      "Nodi",
+      "Miglia nautiche",
+      "Gradi"
+    ],
+    "answer": 0,
+    "explain": "Un nodo equivale a un miglio nautico all’ora. Le miglia nautiche indicano la distanza e i gradi possono indicare la rotta."
+  },
+  {
+    "category": "sport",
+    "question": "Quale piccola barca a vela usa lo Yacht Club Italiano per avvicinare i bambini alla vela?",
+    "choices": [
+      "49er",
+      "Optimist",
+      "J/70"
+    ],
+    "answer": 1,
+    "explain": "L’Optimist è una piccola deriva a un solo posto, usata nei corsi per imparare le manovre di base."
+  },
+  {
+    "category": "sport",
+    "question": "Che cosa spinge le imbarcazioni nelle gare di motonautica?",
+    "choices": [
+      "I remi",
+      "Le vele",
+      "Il motore"
+    ],
+    "answer": 2,
+    "explain": "Nella motonautica la propulsione è affidata al motore. Le gare d’altura rientrano nella specialità offshore."
+  },
+  {
+    "category": "sport",
+    "question": "In quale quartiere genovese si trova il canale di calma con il campo di regata per il canottaggio?",
+    "choices": [
+      "Prà",
+      "Nervi",
+      "Boccadasse"
+    ],
+    "answer": 0,
+    "explain": "Il campo di gara e il centro remiero si trovano nella Fascia di Rispetto di Prà."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport si pratica sulle onde di Varazze usando una tavola senza vela o pagaia?",
+    "choices": [
+      "Windsurf",
+      "Surf",
+      "Stand up paddle"
+    ],
+    "answer": 1,
+    "explain": "Nel surf si usa la spinta dell’onda per far scorrere la tavola. Varazze è una delle località liguri dove si pratica questa disciplina."
   }
 );

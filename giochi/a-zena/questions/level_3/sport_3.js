@@ -444,5 +444,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "A Rio il suo primo oro arrivò nei 400 stile libero, nella gara registrata nell’archivio ufficiale come classe S6."
+  },
+  {
+    "category": "sport",
+    "question": "Quale fondatore dello Yacht Club Italiano era noto con lo pseudonimo «Jack la Bolina»?",
+    "choices": [
+      "Beppe Croce",
+      "Vittorio Augusto Vecchi",
+      "Luigi di Savoia-Aosta"
+    ],
+    "answer": 1,
+    "explain": "Vittorio Augusto Vecchi, detto «Jack la Bolina», fu tra i fondatori e divenne il primo presidente del club."
+  },
+  {
+    "category": "sport",
+    "question": "In quale golfo si disputò la regata inaugurale dello Yacht Club Italiano l’8 agosto 1880?",
+    "choices": [
+      "Golfo del Tigullio",
+      "Golfo Paradiso",
+      "Golfo della Spezia"
+    ],
+    "answer": 2,
+    "explain": "La regata inaugurale riunì 177 imbarcazioni nel Golfo della Spezia."
+  },
+  {
+    "category": "sport",
+    "question": "Come si chiamava la barca italiana che vinse l’oro olimpico nella classe 8 metri nel 1936?",
+    "choices": [
+      "Italia",
+      "Artica",
+      "Elettra"
+    ],
+    "answer": 0,
+    "explain": "L’Italia vinse la gara degli 8 metri nelle acque di Kiel, dove si disputarono le prove veliche dei Giochi di Berlino."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città ligure arrivò la prima edizione della Giraglia, partita da Cannes nel 1953?",
+    "choices": [
+      "Genova",
+      "Sanremo",
+      "Imperia"
+    ],
+    "answer": 1,
+    "explain": "Il percorso inaugurale partiva da Cannes, passava per l’isolotto della Giraglia e terminava a Sanremo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale città ospitò la prima edizione ufficiale della Regata delle Antiche Repubbliche Marinare, nel 1956?",
+    "choices": [
+      "Amalfi",
+      "Venezia",
+      "Pisa"
+    ],
+    "answer": 2,
+    "explain": "Dopo una prova a Genova nel 1955, la prima edizione ufficiale si disputò sull’Arno a Pisa il 1º luglio 1956."
+  },
+  {
+    "category": "sport",
+    "question": "Con chi la genovese Silvia Tripi vinse l’argento nel doppio misto ai Mondiali di Beach Sprint di Genova 2024?",
+    "choices": [
+      "Federico Ceccarino",
+      "Davide Mumolo",
+      "Edoardo Rocchi"
+    ],
+    "answer": 0,
+    "explain": "Tripi e Ceccarino arrivarono secondi nel doppio misto di coppia, dietro all’equipaggio lituano."
+  },
+  {
+    "category": "sport",
+    "question": "Quale velista italiana vinse The Ocean Race 2022–23 con l’11th Hour Racing Team?",
+    "choices": [
+      "Giulia Conti",
+      "Francesca Clapcich",
+      "Alessandra Sensini"
+    ],
+    "answer": 1,
+    "explain": "Clapcich si aggiudicò il giro del mondo con l’equipaggio statunitense, diventando la prima italiana a vincere la regata."
+  },
+  {
+    "category": "sport",
+    "question": "Quale località ligure dava il nome alla gara di motonautica d’altura che nel 1975 prevedeva un percorso fino a Montecarlo e ritorno?",
+    "choices": [
+      "Rapallo",
+      "Sestri Levante",
+      "Santa Margherita Ligure"
+    ],
+    "answer": 2,
+    "explain": "La Santa Margherita Ligure–Montecarlo e ritorno del 1975 era valida per i campionati europeo e italiano offshore."
+  },
+  {
+    "category": "sport",
+    "question": "Come si chiamava la prima imbarcazione progettata appositamente per la competizione remiera del Golfo della Spezia?",
+    "choices": [
+      "Gatto Nero",
+      "Stella Polare",
+      "San Giorgio"
+    ],
+    "answer": 0,
+    "explain": "Il Gatto Nero fu ideato dalla famiglia Faggioni e progettato per la gara, che aveva le sue radici nelle sfide tra barche da lavoro."
+  },
+  {
+    "category": "sport",
+    "question": "Nella rievocazione storica del Palio del Tigullio, che cosa faceva il componente dell’equipaggio detto «scimmia» nella versione con il palo a riva?",
+    "choices": [
+      "Guidava il gozzo con il timone",
+      "Si arrampicava sul palo per conquistare il segnale di arrivo",
+      "Dava il ritmo ai vogatori con un tamburo"
+    ],
+    "answer": 1,
+    "explain": "Dopo l’approdo del gozzo, la «scimmia» si arrampicava sulla struttura montata sulla spiaggia per completare la prova."
   }
 );

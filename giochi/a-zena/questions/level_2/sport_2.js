@@ -488,5 +488,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "La Rari Nantes Savona tornò nel 2010 nella piscina di Corso Colombo, ristrutturata e intitolata all’ex sindaco Carlo Zanelli."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno fu fondato a Genova lo Yacht Club Italiano?",
+    "choices": [
+      "1893",
+      "1902",
+      "1879"
+    ],
+    "answer": 2,
+    "explain": "Il club nacque a Genova nel 1879 per iniziativa di un gruppo di appassionati di vela."
+  },
+  {
+    "category": "sport",
+    "question": "Al largo di quale isola si trova l’isolotto che dà nome alla regata della Giraglia?",
+    "choices": [
+      "Corsica",
+      "Sardegna",
+      "Isola d’Elba"
+    ],
+    "answer": 0,
+    "explain": "La Giraglia è un isolotto al largo della punta settentrionale di Capo Corso. Il suo doppiaggio è un passaggio caratteristico della regata."
+  },
+  {
+    "category": "sport",
+    "question": "Da quale città partì l’edizione di The Ocean Race 2022–23 che si concluse a Genova?",
+    "choices": [
+      "Lisbona",
+      "Alicante",
+      "Marsiglia"
+    ],
+    "answer": 1,
+    "explain": "Il giro del mondo prese il via da Alicante, in Spagna, il 15 gennaio 2023."
+  },
+  {
+    "category": "sport",
+    "question": "In quale classe velica i fratelli Piero e Gianfranco Sibello arrivarono quarti a Pechino 2008?",
+    "choices": [
+      "470",
+      "Star",
+      "49er"
+    ],
+    "answer": 2,
+    "explain": "I fratelli Sibello chiusero al quarto posto nel 49er, una deriva con due persone di equipaggio."
+  },
+  {
+    "category": "sport",
+    "question": "In quale mese si disputa tradizionalmente il Palio del Golfo della Spezia?",
+    "choices": [
+      "Agosto",
+      "Giugno",
+      "Settembre"
+    ],
+    "answer": 0,
+    "explain": "La gara remiera tra le borgate spezzine si tiene tradizionalmente la prima domenica di agosto."
+  },
+  {
+    "category": "sport",
+    "question": "Come si indica la misura del gozzo in legno tradizionale del Palio del Tigullio?",
+    "choices": [
+      "18 palmi",
+      "22 palmi",
+      "26 palmi"
+    ],
+    "answer": 1,
+    "explain": "Il gozzo tigullino in legno è detto «22 palmi». Questa denominazione è ancora usata nelle gare della tradizione locale."
+  },
+  {
+    "category": "sport",
+    "question": "Quali due azioni si alternano in una prova di Beach Sprint, come quelle dei Mondiali di Genova 2024?",
+    "choices": [
+      "Nuoto e voga",
+      "Corsa e nuoto",
+      "Corsa sulla spiaggia e voga"
+    ],
+    "answer": 2,
+    "explain": "Si corre sulla spiaggia, si sale in barca per il tratto a remi e si torna a correre verso il traguardo a terra."
+  },
+  {
+    "category": "sport",
+    "question": "Che cosa significa in greco antico «Elpis», il nome della storica società remiera genovese?",
+    "choices": [
+      "Speranza",
+      "Vento",
+      "Vittoria"
+    ],
+    "answer": 0,
+    "explain": "«Elpis» significa «speranza». La Società Canottieri Genovesi Elpis fu fondata nel 1902."
+  },
+  {
+    "category": "sport",
+    "question": "Con quale nome nacque nel 1955 il Palio marinaro di Genova?",
+    "choices": [
+      "Palio di San Giorgio",
+      "Palio di San Pietro",
+      "Palio della Lanterna"
+    ],
+    "answer": 1,
+    "explain": "Il Comune lo istituì come Palio di San Pietro, riprendendo la tradizione delle gare a remi sull’arenile di Prà."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno nacque il raduno delle Vele d’Epoca di Imperia?",
+    "choices": [
+      "1976",
+      "1996",
+      "1986"
+    ],
+    "answer": 2,
+    "explain": "Il raduno nacque nel 1986 e divenne un appuntamento mediterraneo per le regate di yacht classici e d’epoca."
   }
 );
