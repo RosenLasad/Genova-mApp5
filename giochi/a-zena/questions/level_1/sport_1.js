@@ -499,5 +499,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Il Riboli è il campo di casa della Lavagnese e prende il nome dal benefattore che finanziò la costruzione dell’impianto."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure vinse tre Champions League maschili di pallanuoto consecutive dal 2021 al 2023?",
+    "choices": [
+      "Rari Nantes Savona",
+      "Pro Recco",
+      "Rari Nantes Camogli"
+    ],
+    "answer": 1,
+    "explain": "La Pro Recco completò la serie nel 2023 battendo il Novi Beograd 14–11 in finale."
+  },
+  {
+    "category": "sport",
+    "question": "Come viene chiamata la nazionale italiana maschile di pallanuoto?",
+    "choices": [
+      "Settebello",
+      "Settecolli",
+      "Azzurri del Mare"
+    ],
+    "answer": 0,
+    "explain": "«Settebello» è il nome con cui è conosciuta la nazionale maschile italiana di pallanuoto."
+  },
+  {
+    "category": "sport",
+    "question": "Come viene chiamata la nazionale italiana femminile di pallanuoto?",
+    "choices": [
+      "Azzurre del Mare",
+      "Rosa Azzurra",
+      "Setterosa"
+    ],
+    "answer": 2,
+    "explain": "Il Setterosa conquistò il suo primo oro olimpico ad Atene 2004, battendo in finale la Grecia."
+  },
+  {
+    "category": "sport",
+    "question": "Quanto è lunga una vasca corta nelle gare di nuoto?",
+    "choices": [
+      "20 metri",
+      "25 metri",
+      "50 metri"
+    ],
+    "answer": 1,
+    "explain": "Nel nuoto agonistico si parla di vasca corta per i 25 metri e di vasca lunga per i 50."
+  },
+  {
+    "category": "sport",
+    "question": "Dove si disputa il tradizionale Miglio Marino di Sturla?",
+    "choices": [
+      "In mare",
+      "In un lago",
+      "In piscina"
+    ],
+    "answer": 0,
+    "explain": "È una gara di nuoto in acque libere. Il percorso storico va verso il monumento di Quarto e poi torna a Sturla."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara la genovese Martina Carraro conquistò il bronzo ai Mondiali di Gwangju del 2019?",
+    "choices": [
+      "100 metri dorso",
+      "100 metri farfalla",
+      "100 metri rana"
+    ],
+    "answer": 2,
+    "explain": "Nei 100 rana Carraro ottenne la sua prima medaglia mondiale e stabilì il record italiano della specialità."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara Francesco Bocciardo vinse l’oro alle Paralimpiadi di Parigi 2024?",
+    "choices": [
+      "100 metri rana",
+      "200 metri stile libero",
+      "100 metri dorso"
+    ],
+    "answer": 1,
+    "explain": "Il nuotatore genovese vinse la finale dei 200 stile libero nella classe S5."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città ligure è nato il nuotatore Alberto Razzetti?",
+    "choices": [
+      "Lavagna",
+      "Savona",
+      "La Spezia"
+    ],
+    "answer": 0,
+    "explain": "Razzetti è nato a Lavagna e ha iniziato a gareggiare con il Club Nautico Sestri Levante."
+  },
+  {
+    "category": "sport",
+    "question": "Quali sono i colori storici della Rari Nantes Camogli?",
+    "choices": [
+      "Rosso e bianco",
+      "Bianco e azzurro",
+      "Bianco e nero"
+    ],
+    "answer": 2,
+    "explain": "La società di Camogli è conosciuta per i colori bianconeri, già legati al suo primo scudetto."
+  },
+  {
+    "category": "sport",
+    "question": "Quale pallanuotista nata a Rapallo vinse l’argento olimpico a Rio 2016?",
+    "choices": [
+      "Roberta Bianconi",
+      "Tania Di Mario",
+      "Arianna Garibotti"
+    ],
+    "answer": 0,
+    "explain": "Bianconi, nata a Rapallo, faceva parte del Setterosa che salì sul secondo gradino del podio a Rio."
   }
 );

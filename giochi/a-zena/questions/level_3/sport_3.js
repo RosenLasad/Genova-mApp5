@@ -334,5 +334,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Nel giugno 2021 la FIGC attribuì alla Sampdoria il titolo sportivo di Serie A femminile della Florentia San Gimignano."
+  },
+  {
+    "category": "sport",
+    "question": "In quale stagione la Pro Recco vinse la sua prima Coppa dei Campioni?",
+    "choices": [
+      "1964–65",
+      "1983–84",
+      "2002–03"
+    ],
+    "answer": 0,
+    "explain": "Il primo successo europeo della Pro Recco risale al 1964–65. Anche le altre due stagioni si conclusero con una vittoria del club nella competizione."
+  },
+  {
+    "category": "sport",
+    "question": "In quale piscina genovese la Rari Nantes Savona giocò la sua prima partita in Serie A, nel 1982?",
+    "choices": [
+      "Sciorba",
+      "Crocera",
+      "Lago Figoi"
+    ],
+    "answer": 1,
+    "explain": "L’impianto savonese di Corso Colombo non era ancora pronto. Alla Crocera, a Sampierdarena, la Rari batté la Canottieri Napoli 12–9."
+  },
+  {
+    "category": "sport",
+    "question": "Quale società genovese vinse il campionato italiano maschile di pallanuoto nel 1923?",
+    "choices": [
+      "Genoa",
+      "Andrea Doria",
+      "Sportiva Sturla"
+    ],
+    "answer": 2,
+    "explain": "La Sportiva Sturla figura nell’albo d’oro come campione d’Italia del 1923."
+  },
+  {
+    "category": "sport",
+    "question": "Quale società genovese vinse tutte e quattro le edizioni del campionato maschile dal 1925 al 1928?",
+    "choices": [
+      "Andrea Doria",
+      "Genoa",
+      "Sportiva Sturla"
+    ],
+    "answer": 0,
+    "explain": "L’Andrea Doria vinse quattro titoli consecutivi in quegli anni e tornò a vincere il campionato nel 1930 e nel 1931."
+  },
+  {
+    "category": "sport",
+    "question": "Chi trasformò il rigore decisivo per il Rapallo nella finale di Coppa Italia femminile del 2014?",
+    "choices": [
+      "Elisa Queirolo",
+      "Roberta Bianconi",
+      "Aleksandra Cotti"
+    ],
+    "answer": 1,
+    "explain": "Dopo l’8–8 dei tempi regolamentari, Bianconi segnò il tiro dai cinque metri che fissò l’11–10 contro l’Orizzonte Catania."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra vinse il Bogliasco nella partita che gli consegnò la Coppa Italia femminile del 2016?",
+    "choices": [
+      "Città di Cosenza",
+      "Plebiscito Padova",
+      "Mediostar Prato"
+    ],
+    "answer": 2,
+    "explain": "Il Bogliasco superò il Prato 5–4 a Ostia e conquistò il suo primo trofeo nazionale femminile."
+  },
+  {
+    "category": "sport",
+    "question": "In quale distanza Edoardo Stochino, nato a Chiavari, vinse il bronzo nel nuoto in acque libere agli Europei di Berlino 2014?",
+    "choices": [
+      "25 chilometri",
+      "10 chilometri",
+      "5 chilometri"
+    ],
+    "answer": 0,
+    "explain": "Stochino arrivò terzo nella 25 km degli Europei del 2014."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara Alberto Razzetti vinse l’oro ai Mondiali in vasca corta di Abu Dhabi del 2021?",
+    "choices": [
+      "400 metri misti",
+      "200 metri farfalla",
+      "200 metri stile libero"
+    ],
+    "answer": 1,
+    "explain": "Razzetti conquistò il titolo mondiale dei 200 farfalla con il tempo di 1’49”06."
+  },
+  {
+    "category": "sport",
+    "question": "Chi organizzò la prima sfida da cui nacque il Miglio Marino di Sturla, nel 1913?",
+    "choices": [
+      "Giuva Baldini",
+      "Salvatore Cabella",
+      "Enrico Rossi"
+    ],
+    "answer": 2,
+    "explain": "Il fondista Enrico Rossi organizzò la sfida tra Salvatore Cabella e Malito Costa. Cabella avrebbe poi partecipato alle Olimpiadi di Anversa come portiere di pallanuoto."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale distanza Francesco Bocciardo vinse il suo primo oro paralimpico, a Rio 2016?",
+    "choices": [
+      "400 metri stile libero",
+      "200 metri stile libero",
+      "100 metri stile libero"
+    ],
+    "answer": 0,
+    "explain": "A Rio il suo primo oro arrivò nei 400 stile libero, nella gara registrata nell’archivio ufficiale come classe S6."
   }
 );

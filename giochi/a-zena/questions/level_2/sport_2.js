@@ -378,5 +378,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Lo stadio di Imperia fu intitolato nel 1959 a Nino Ciccione, sportivo della città."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno la Rari Nantes Savona vinse il suo primo scudetto maschile?",
+    "choices": [
+      "1985",
+      "1991",
+      "2005"
+    ],
+    "answer": 1,
+    "explain": "Il primo titolo arrivò nel 1991. I savonesi si confermarono campioni anche nel 1992."
+  },
+  {
+    "category": "sport",
+    "question": "Quale squadra ligure vinse lo scudetto maschile di pallanuoto nella stagione 1980–81?",
+    "choices": [
+      "Pro Recco",
+      "Rari Nantes Camogli",
+      "Rari Nantes Bogliasco"
+    ],
+    "answer": 2,
+    "explain": "Il Bogliasco conquistò il titolo nazionale maschile nel 1981."
+  },
+  {
+    "category": "sport",
+    "question": "Chi vinse lo scudetto femminile di pallanuoto nella stagione 2012–13?",
+    "choices": [
+      "Rapallo",
+      "Rari Nantes Imperia",
+      "Orizzonte Catania"
+    ],
+    "answer": 0,
+    "explain": "Il Rapallo batté l’Orizzonte Catania 11–7 nella finale della Final Four."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra la Rari Nantes Imperia vinse la serie finale dello scudetto femminile 2013–14?",
+    "choices": [
+      "Orizzonte Catania",
+      "Plebiscito Padova",
+      "Fiorentina Waterpolo"
+    ],
+    "answer": 1,
+    "explain": "L’Imperia superò il Plebiscito Padova in tre partite, vincendo quella decisiva per 5–4."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno la Rari Nantes Camogli conquistò il suo primo scudetto maschile?",
+    "choices": [
+      "1925",
+      "1946",
+      "1935"
+    ],
+    "answer": 2,
+    "explain": "Il Camogli vinse per la prima volta il campionato italiano nel 1935. Quello del 1946 fu il secondo titolo."
+  },
+  {
+    "category": "sport",
+    "question": "In quale edizione dei Giochi olimpici Eraldo Pizzo, detto «il Caimano», vinse l’oro con l’Italia?",
+    "choices": [
+      "Roma 1960",
+      "Tokyo 1964",
+      "Monaco 1972"
+    ],
+    "answer": 0,
+    "explain": "Pizzo partecipò a tutte e tre le edizioni. Vinse l’oro con il Settebello alla sua prima Olimpiade, a Roma."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara Alberto Razzetti conquistò l’oro agli Europei di Roma del 2022?",
+    "choices": [
+      "200 metri farfalla",
+      "400 metri misti",
+      "200 metri misti"
+    ],
+    "answer": 1,
+    "explain": "A Roma Razzetti vinse i 400 misti. Nella stessa edizione ottenne l’argento nei 200 misti e il bronzo nei 200 farfalla."
+  },
+  {
+    "category": "sport",
+    "question": "Chi era Nico Sapio, a cui è dedicato lo storico trofeo di nuoto di Genova?",
+    "choices": [
+      "Un allenatore della nazionale",
+      "Un campione di nuoto di fondo",
+      "Un giornalista e telecronista della Rai"
+    ],
+    "answer": 2,
+    "explain": "Il trofeo ricorda il giornalista morto nel 1966 nell’incidente aereo di Brema, mentre viaggiava con la squadra italiana di nuoto."
+  },
+  {
+    "category": "sport",
+    "question": "In quali distanze la genovese Giorgia Consiglio vinse due argenti ai Mondiali di nuoto in acque libere del 2010?",
+    "choices": [
+      "5 e 10 chilometri",
+      "5 e 25 chilometri",
+      "10 e 25 chilometri"
+    ],
+    "answer": 0,
+    "explain": "Ai Mondiali di Roberval, in Canada, Consiglio arrivò seconda sia nella 5 km sia nella 10 km."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città si trova la piscina «Carlo Zanelli», storica sede della Rari Nantes che vi tornò nel 2010?",
+    "choices": [
+      "Imperia",
+      "Savona",
+      "Genova"
+    ],
+    "answer": 1,
+    "explain": "La Rari Nantes Savona tornò nel 2010 nella piscina di Corso Colombo, ristrutturata e intitolata all’ex sindaco Carlo Zanelli."
   }
 );
