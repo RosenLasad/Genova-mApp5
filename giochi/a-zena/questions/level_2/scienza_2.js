@@ -426,5 +426,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Il Bigo riprende la forma dei tradizionali apparati di sollevamento utilizzati in porto e sulle navi."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne istituito l’Istituto Italiano di Tecnologia (IIT)?",
+    "choices": [
+      "1993",
+      "1998",
+      "2003"
+    ],
+    "answer": 2,
+    "explain": "L’IIT fu istituito nel 2003."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale nome fu assegnato alla prima locomotiva prodotta dall’Ansaldo?",
+    "choices": [
+      "Sampierdarena",
+      "Genova",
+      "Liguria"
+    ],
+    "answer": 0,
+    "explain": "La prima locomotiva dell’Ansaldo fu chiamata Sampierdarena."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale ingegnere e industriale fu intitolato lo stabilimento siderurgico di Cornigliano?",
+    "choices": [
+      "Alberto Beneduce",
+      "Oscar Sinigaglia",
+      "Giovanni Ansaldo"
+    ],
+    "answer": 1,
+    "explain": "Lo stabilimento fu intitolato a Oscar Sinigaglia, protagonista della siderurgia italiana."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale importante servizio pubblico italiano venne automatizzato grazie alle tecnologie dell’Elsag a partire dagli anni Settanta?",
+    "choices": [
+      "La distribuzione dell’acqua",
+      "La distribuzione del gas",
+      "Lo smistamento postale"
+    ],
+    "answer": 2,
+    "explain": "Elsag sviluppò sistemi automatici per lo smistamento della corrispondenza."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale organismo vivente si ispira il robot Plantoid, sviluppato dall’IIT?",
+    "choices": [
+      "Una pianta",
+      "Un insetto",
+      "Un mollusco"
+    ],
+    "answer": 0,
+    "explain": "Plantoid riproduce alcune caratteristiche delle piante, in particolare la crescita delle radici."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale settore si specializzò la fabbrica San Giorgio a partire dal 1908?",
+    "choices": [
+      "Meccanica agricola",
+      "Ottica di precisione",
+      "Elettrodomestici"
+    ],
+    "answer": 1,
+    "explain": "La San Giorgio si orientò verso la produzione di strumenti ottici di precisione."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale zona dell’entroterra genovese l’IIT avviò le proprie attività di ricerca nel 2006?",
+    "choices": [
+      "San Quirico",
+      "Bavari",
+      "Morego"
+    ],
+    "answer": 2,
+    "explain": "La sede centrale dell’IIT si trova a Morego."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale tecnologia diagnostica, oltre all’ecografia, caratterizza la produzione di Esaote?",
+    "choices": [
+      "Risonanza magnetica",
+      "Tomografia computerizzata",
+      "Radiografia digitale"
+    ],
+    "answer": 0,
+    "explain": "Esaote sviluppa anche apparecchiature per la risonanza magnetica."
+  },
+  {
+    "category": "scienza",
+    "question": "Quante zampe possiede il robot HyQ sviluppato dall’IIT?",
+    "choices": [
+      "Due",
+      "Quattro",
+      "Sei"
+    ],
+    "answer": 1,
+    "explain": "HyQ è un robot quadrupede."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale società nacque nel 1961 dalla fusione tra Ilva e Cornigliano S.p.A.?",
+    "choices": [
+      "Finsider",
+      "Dalmine",
+      "Italsider"
+    ],
+    "answer": 2,
+    "explain": "La fusione del 1961 diede origine all’Italsider."
   }
 );

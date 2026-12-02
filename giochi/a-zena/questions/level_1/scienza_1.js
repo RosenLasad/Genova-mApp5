@@ -404,5 +404,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "L'ingegnere Cesare Gamba progettò il Ponte Monumentale nell'ambito della trasformazione di Via XX Settembre."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne fondata la storica industria Ansaldo?",
+    "choices": [
+      "1833",
+      "1853",
+      "1873"
+    ],
+    "answer": 1,
+    "explain": "La società Ansaldo fu fondata nel 1853."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale prodotto caratterizzò le prime attività industriali dell’Ansaldo?",
+    "choices": [
+      "Macchine tessili",
+      "Motori automobilistici",
+      "Locomotive a vapore"
+    ],
+    "answer": 2,
+    "explain": "Le locomotive a vapore furono tra le prime produzioni della società."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale quartiere genovese sorse il primo stabilimento dell’Ansaldo?",
+    "choices": [
+      "Sampierdarena",
+      "Sestri Ponente",
+      "Rivarolo"
+    ],
+    "answer": 0,
+    "explain": "Le origini industriali dell’Ansaldo sono legate a Sampierdarena."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale materiale veniva prodotto principalmente nello stabilimento Italsider di Cornigliano?",
+    "choices": [
+      "Alluminio",
+      "Acciaio",
+      "Rame"
+    ],
+    "answer": 1,
+    "explain": "Lo stabilimento di Cornigliano era un grande centro siderurgico dedicato alla produzione di acciaio."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale settore tecnologico si affermò l’azienda genovese Elsag?",
+    "choices": [
+      "Telecomunicazioni navali",
+      "Produzione di motori",
+      "Automazione ed elettronica"
+    ],
+    "answer": 2,
+    "explain": "Elsag sviluppò sistemi elettronici e di automazione industriale e dei servizi."
+  },
+  {
+    "category": "scienza",
+    "question": "Come si chiama il celebre robot umanoide sviluppato nell’ambito delle ricerche dell’IIT?",
+    "choices": [
+      "iCub",
+      "NAO",
+      "ASIMO"
+    ],
+    "answer": 0,
+    "explain": "iCub è una piattaforma robotica umanoide sviluppata per la ricerca sulla cognizione e sulla robotica."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale settore industriale opera principalmente l’azienda genovese Esaote?",
+    "choices": [
+      "Telecomunicazioni",
+      "Diagnostica per immagini",
+      "Produzione energetica"
+    ],
+    "answer": 1,
+    "explain": "Esaote è specializzata in apparecchiature per la diagnostica per immagini."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale prodotto caratterizzò inizialmente l’attività della fabbrica San Giorgio, fondata nel 1905?",
+    "choices": [
+      "Locomotive",
+      "Macchine fotografiche",
+      "Automobili"
+    ],
+    "answer": 2,
+    "explain": "La San Giorgio iniziò la propria attività nel settore automobilistico."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale zona di Genova si trova il parco scientifico e tecnologico Great Campus?",
+    "choices": [
+      "Erzelli",
+      "Campi",
+      "Bolzaneto"
+    ],
+    "answer": 0,
+    "explain": "Il Great Campus sorge sulla collina degli Erzelli."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali apparecchiature rappresentano una delle principali produzioni di Ansaldo Energia?",
+    "choices": [
+      "Motori ferroviari",
+      "Turbine",
+      "Compressori frigoriferi"
+    ],
+    "answer": 1,
+    "explain": "Ansaldo Energia produce turbine per la generazione di energia."
   }
 );

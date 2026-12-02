@@ -393,5 +393,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Le tre campate maggiori raggiungono una luce di 100 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale società preesistente rilevarono i fondatori dell’Ansaldo nel 1853?",
+    "choices": [
+      "Taylor e Prandi",
+      "Odero e Orlando",
+      "Brown e Boveri"
+    ],
+    "answer": 0,
+    "explain": "L’Ansaldo nacque rilevando gli impianti della Taylor e Prandi."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne costruita la prima turbina a vapore dell’Ansaldo?",
+    "choices": [
+      "1902",
+      "1912",
+      "1922"
+    ],
+    "answer": 1,
+    "explain": "La prima turbina a vapore dell’Ansaldo risale al 1912."
+  },
+  {
+    "category": "scienza",
+    "question": "Quanti gradi di libertà possiede il robot iCub nella configurazione standard descritta nelle specifiche tecniche del 2019?",
+    "choices": [
+      "33",
+      "43",
+      "53"
+    ],
+    "answer": 2,
+    "explain": "I gradi di libertà della configurazione indicata sono 53."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale combustibile solido derivato dal carbone veniva prodotto nella cokeria dello stabilimento siderurgico di Cornigliano?",
+    "choices": [
+      "Coke",
+      "Lignite",
+      "Antracite"
+    ],
+    "answer": 0,
+    "explain": "Il coke si ottiene dal carbone mediante riscaldamento in assenza di aria ed è impiegato negli altiforni."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno nacque l’Elsag dalla divisione elettronica della San Giorgio?",
+    "choices": [
+      "1959",
+      "1969",
+      "1979"
+    ],
+    "answer": 1,
+    "explain": "Elsag nacque nel 1969 dalla divisione elettronica della San Giorgio."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale sistema di azionamento caratterizza le articolazioni del robot HyQ originale?",
+    "choices": [
+      "Pneumatico",
+      "Elettromagnetico",
+      "Idraulico"
+    ],
+    "answer": 2,
+    "explain": "HyQ impiega attuatori idraulici per il movimento delle zampe."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale ricercatrice dell’IIT ha guidato lo sviluppo del robot Plantoid?",
+    "choices": [
+      "Barbara Mazzolai",
+      "Cecilia Laschi",
+      "Maria Chiara Carrozza"
+    ],
+    "answer": 0,
+    "explain": "Barbara Mazzolai ha guidato il progetto Plantoid, ispirato alle piante."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale tecnologia utilizza Plantoid per simulare la crescita delle proprie radici artificiali?",
+    "choices": [
+      "Estrusione telescopica pneumatica",
+      "Stampa 3D",
+      "Espansione di membrane elastiche"
+    ],
+    "answer": 1,
+    "explain": "Le radici artificiali crescono mediante deposizione di materiale con una tecnica di stampa 3D."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne costituita Ansaldo Energia come società focalizzata sul settore energetico?",
+    "choices": [
+      "1971",
+      "1981",
+      "1991"
+    ],
+    "answer": 2,
+    "explain": "Ansaldo Energia fu costituita nel 1991."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno le Poste Italiane affidarono all’Elsag la meccanizzazione dell’intera rete postale nazionale?",
+    "choices": [
+      "1973",
+      "1983",
+      "1993"
+    ],
+    "answer": 0,
+    "explain": "Nel 1973 Elsag ricevette l’incarico di meccanizzare la rete postale nazionale."
   }
 );
