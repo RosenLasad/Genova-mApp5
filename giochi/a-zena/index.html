@@ -80,7 +80,7 @@
     }
     .danger { border-color:#6b3d3d !important; }
   </style>
-<link rel="stylesheet" href="style.css?v=20261006-fullscreen1">
+<link rel="stylesheet" href="style.css?v=20261203-compact-setup1">
 </head>
 <body>
   <header class="top">
@@ -126,24 +126,45 @@
     <section id="screenMain" class="card mainCard">
       <div class="setupStack">
         <section class="setupBlock" aria-labelledby="playersTitle">
-          <div class="blockTitle">
-            <span class="stepBadge">1</span>
-            <div>
-              <h3 id="playersTitle">Come vuoi giocare?</h3>
-            </div>
-          </div>
+          <div class="playersTimerLayout">
+            <div class="playerModePanel">
+              <div class="blockTitle">
+                <span class="stepBadge">1</span>
+                <div>
+                  <h3 id="playersTitle">Come vuoi giocare?</h3>
+                </div>
+              </div>
 
-          <div class="selectCards playerModeGrid">
-            <label class="selectCard playerCard" title="Da solo">
-              <input class="srOnly" type="radio" name="modePlayers" value="single" checked>
-              <span class="optionIcon" aria-hidden="true">&#128100;</span>
-              <span class="optionText">Da solo</span>
-            </label>
-            <label class="selectCard playerCard" title="2-4 giocatori">
-              <input class="srOnly" type="radio" name="modePlayers" value="multi">
-              <span class="optionIcon" aria-hidden="true">&#128101;</span>
-              <span class="optionText">2-4 giocatori</span>
-            </label>
+              <div class="selectCards playerModeGrid">
+                <label class="selectCard playerCard" title="Da solo">
+                  <input class="srOnly" type="radio" name="modePlayers" value="single" checked>
+                  <span class="optionIcon" aria-hidden="true">&#128100;</span>
+                  <span class="optionText">Da solo</span>
+                </label>
+                <label class="selectCard playerCard" title="2-4 giocatori">
+                  <input class="srOnly" type="radio" name="modePlayers" value="multi">
+                  <span class="optionIcon" aria-hidden="true">&#128101;</span>
+                  <span class="optionText">2-4 giocatori</span>
+                </label>
+              </div>
+            </div>
+            <div class="compactTimer" role="group" aria-labelledby="timerTitle">
+              <div class="blockTitle timerTitleRow">
+                <div class="timerCopy"><h3 id="timerTitle">Timer</h3></div>
+                <label class="switchControl" title="Attiva o disattiva timer">
+                  <input id="timerEnabled" type="checkbox" aria-label="Attiva timer" checked>
+                  <span class="switchTrack" aria-hidden="true"><span class="switchKnob"></span></span>
+                  <span class="switchText srOnly">Attivo</span>
+                </label>
+              </div>
+              <div class="timerOptions">
+                <label for="timerSeconds">Tempo per domanda</label>
+                <select id="timerSeconds">
+                  <option value="30">30 secondi</option>
+                  <option value="60">1 minuto</option>
+                </select>
+              </div>
+            </div>
           </div>
 
           <div id="multiOptions" class="multiOptions hidden">
@@ -216,28 +237,6 @@
             <button type="button" class="categoryChip" data-category="scienza"><span aria-hidden="true">&#128300;</span><span>Scienza</span></button>
             <button type="button" class="categoryChip" data-category="dialetto"><span aria-hidden="true">&#128483;</span><span>Dialetto e cultura</span></button>
             <button type="button" class="categoryChip" data-category="sport"><span aria-hidden="true">&#9917;</span><span>Sport</span></button>
-          </div>
-        </section>
-
-        <section class="setupBlock compactBlock" aria-labelledby="timerTitle">
-          <div class="blockTitle timerTitleRow">
-            <span class="stepBadge">4</span>
-            <div class="timerCopy">
-              <h3 id="timerTitle">Timer</h3>
-            </div>
-            <label class="switchControl" title="Attiva o disattiva timer">
-              <input id="timerEnabled" type="checkbox" checked>
-              <span class="switchTrack" aria-hidden="true"><span class="switchKnob"></span></span>
-              <span class="switchText">Attivo</span>
-            </label>
-          </div>
-          <div class="timerOptions">
-            <label for="timerSeconds">Tempo per domanda</label>
-            <select id="timerSeconds">
-              <option value="30">30 secondi</option>
-              <option value="60">1 minuto</option>
-            </select>
-            <span class="muted">Il timer si ferma automaticamente quando metti la partita in pausa.</span>
           </div>
         </section>
 

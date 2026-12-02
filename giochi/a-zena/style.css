@@ -3168,3 +3168,79 @@ body.azena-home .top .gameLogo{
     max-width:52vw;
   }
 }
+
+
+/* A Zena - Impostazioni partita compatte (2026-12-03). */
+#screenMain .playersTimerLayout{
+  display:grid;
+  grid-template-columns:minmax(0, 65fr) minmax(0, 35fr);
+  gap:12px;
+  align-items:start;
+}
+#screenMain .playerModePanel,
+#screenMain .compactTimer{min-width:0;}
+#screenMain .playerModePanel .blockTitle{align-items:center;margin-bottom:8px;}
+#screenMain .playerModeGrid{
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 1.3fr);
+  gap:7px;
+  width:100%;
+  max-width:320px;
+}
+#screenMain .playerCard{
+  box-sizing:border-box;
+  width:100%;
+  min-height:46px;
+  padding:6px 7px;
+  gap:6px;
+  justify-content:center;
+  text-align:center;
+}
+#screenMain .playerCard .optionIcon{font-size:21px;}
+#screenMain .playerCard .optionText{font-size:12px;white-space:normal;line-height:1.15;}
+#screenMain .compactTimer{
+  border-left:1px solid rgba(235,223,202,.13);
+  padding-left:12px;
+}
+#screenMain .compactTimer .timerTitleRow{
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+  min-height:27px;
+  margin:0 0 5px;
+}
+#screenMain .compactTimer .timerTitleRow h3{margin:0;}
+#screenMain .compactTimer .switchText{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+#screenMain .compactTimer .switchControl{position:relative;min-height:27px;}
+#screenMain .compactTimer .switchControl input:focus-visible + .switchTrack{outline:2px solid currentColor;outline-offset:3px;}
+#screenMain .compactTimer .timerOptions{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:4px;
+  padding:0;
+  background:transparent;
+}
+#screenMain .compactTimer .timerOptions label{font-size:12px;line-height:1.2;text-align:center;}
+#screenMain #timerSeconds{width:100%;min-width:0;min-height:34px;padding:5px 7px;font-size:12px;box-sizing:border-box;}
+#screenMain #timerSeconds:disabled{opacity:.5;cursor:not-allowed;}
+#screenMain .difficultyCard .optionIcon{font-size:30px;margin-bottom:4px;line-height:1;}
+#screenMain .difficultyCard .difficultyName{font-size:14px;}
+@media (min-width:361px) and (max-width:480px){
+  #screenMain .playersTimerLayout{grid-template-columns:minmax(0,60fr) minmax(0,40fr);gap:8px;}
+  #screenMain .compactTimer{padding-left:8px;}
+  #screenMain .playerModeGrid{gap:5px;}
+  #screenMain .playerCard{padding:5px 3px;gap:4px;}
+  #screenMain .playerCard .optionIcon{font-size:20px;}
+  #screenMain .playerCard .optionText{font-size:11px;}
+  #screenMain .compactTimer .timerOptions label{font-size:11px;}
+}
+@media (min-width:361px) and (max-width:420px){
+  #screenMain .playerCard{flex-direction:column;gap:3px;min-height:52px;}
+}
+@media (max-width:360px){
+  #screenMain .playersTimerLayout{grid-template-columns:minmax(0,1fr);gap:10px;}
+  #screenMain .playerModeGrid{max-width:none;}
+  #screenMain .compactTimer{border-left:0;border-top:1px solid rgba(235,223,202,.13);padding:8px 0 0;}
+  #screenMain .compactTimer .timerOptions{grid-template-columns:minmax(0,1fr) minmax(0,120px);align-items:center;}
+  #screenMain .compactTimer .timerOptions label{text-align:left;}
+}
