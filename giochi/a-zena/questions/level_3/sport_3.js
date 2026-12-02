@@ -554,5 +554,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Dopo l’approdo del gozzo, la «scimmia» si arrampicava sulla struttura montata sulla spiaggia per completare la prova."
+  },
+  {
+    "category": "sport",
+    "question": "Chi ha vinto la prima Milano-Sanremo, disputata nel 1907?",
+    "choices": [
+      "Luigi Ganna",
+      "Costante Girardengo",
+      "Lucien Petit-Breton"
+    ],
+    "answer": 2,
+    "explain": "Il francese ha inaugurato l’albo d’oro. Ganna ha vinto nel 1909 e Girardengo ha ottenuto il primo dei suoi sei successi nel 1918."
+  },
+  {
+    "category": "sport",
+    "question": "Quale soglia di distanza ha superato per primo Giuseppe Olmo, di Celle Ligure, nel record mondiale dell’ora del 1935?",
+    "choices": [
+      "45 chilometri",
+      "47 chilometri",
+      "49 chilometri"
+    ],
+    "answer": 0,
+    "explain": "Olmo ha firmato il primato il 31 ottobre 1935 al velodromo Vigorelli di Milano. La distanza ufficiale fu di 45,090 chilometri."
+  },
+  {
+    "category": "sport",
+    "question": "Con quale tempo Marcell Jacobs ha stabilito il suo primo primato italiano dei 100 metri, a Savona nel 2021?",
+    "choices": [
+      "9,99 secondi",
+      "9,95 secondi",
+      "9,94 secondi"
+    ],
+    "answer": 1,
+    "explain": "Jacobs ha corso quel tempo in batteria al Memorial Giulio Ottolia, migliorando il 9,99 di Filippo Tortu."
+  },
+  {
+    "category": "sport",
+    "question": "Quale ex capitano cresciuto nel CUS Genova ha guidato l’Italia alla prima Coppa del Mondo di rugby nel 1987, insieme a Gianni Franceschini?",
+    "choices": [
+      "Georges Coste",
+      "Marco Bollesan",
+      "Pierre Berbizier"
+    ],
+    "answer": 1,
+    "explain": "Cresciuto a Genova, ha giocato come terza linea nel CUS e ha capitanato la nazionale in 34 incontri."
+  },
+  {
+    "category": "sport",
+    "question": "Quale titolo individuale ha vinto la genovese Asia D’Amato agli Europei di ginnastica artistica di Monaco di Baviera nel 2022?",
+    "choices": [
+      "Concorso generale",
+      "Trave",
+      "Corpo libero"
+    ],
+    "answer": 0,
+    "explain": "Con 54,732 punti complessivi, D’Amato ha preceduto la britannica Alice Kinsella. Un’italiana non vinceva questo titolo europeo dal 2007."
+  },
+  {
+    "category": "sport",
+    "question": "Contro chi Duilio Loi, cresciuto pugilisticamente a Genova, ha conquistato il suo primo titolo mondiale nel 1960?",
+    "choices": [
+      "Eddie Perkins",
+      "Joe Brown",
+      "Carlos Ortiz"
+    ],
+    "answer": 2,
+    "explain": "Loi ha conquistato il mondiale dei superleggeri nella rivincita disputata a San Siro il 1º settembre 1960."
+  },
+  {
+    "category": "sport",
+    "question": "Chi ha conquistato il titolo individuale di fioretto maschile agli Europei di scherma di Genova 2025?",
+    "choices": [
+      "Tommaso Marini",
+      "Guillaume Bianchi",
+      "Filippo Macchi"
+    ],
+    "answer": 1,
+    "explain": "Bianchi ha vinto l’oro e Marini ha ottenuto il bronzo, portando due italiani sul podio della stessa gara."
+  },
+  {
+    "category": "sport",
+    "question": "Chi ha vinto i 100 metri paralimpici della classe T63 al Meeting di Savona del 2022?",
+    "choices": [
+      "Martina Caironi",
+      "Ambra Sabatini",
+      "Monica Contrafatto"
+    ],
+    "answer": 0,
+    "explain": "Ha corso in 14,49 secondi, precedendo Sabatini di due centesimi. Contrafatto ha chiuso al terzo posto."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale squadra il Sarzana ha vinto la finale di Coppa Italia di hockey su pista 2021–22?",
+    "choices": [
+      "Follonica",
+      "Amatori Wasken Lodi",
+      "Forte dei Marmi"
+    ],
+    "answer": 2,
+    "explain": "Il Sarzana ha vinto 3–2, conquistando il trofeo proprio sulla pista della squadra toscana."
+  },
+  {
+    "category": "sport",
+    "question": "Quale selezione affrontò l’Italia di rugby a Genova il 24 marzo 1935?",
+    "choices": [
+      "Catalogna",
+      "Paesi Baschi",
+      "Provenza"
+    ],
+    "answer": 0,
+    "explain": "L’Italia vinse 5–3 al Ferraris, in uno dei primi incontri della nazionale documentati a Genova dalla Federazione."
   }
 );

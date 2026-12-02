@@ -719,5 +719,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Nel surf si usa la spinta dell’onda per far scorrere la tavola. Varazze è una delle località liguri dove si pratica questa disciplina."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale attrezzo la genovese Alice D’Amato ha vinto l’oro individuale alle Olimpiadi di Parigi 2024?",
+    "choices": [
+      "Parallele asimmetriche",
+      "Trave",
+      "Corpo libero"
+    ],
+    "answer": 1,
+    "explain": "Nella stessa finale un’altra italiana, Manila Esposito, ha conquistato il bronzo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale torneo Masters 1000 ha vinto Fabio Fognini nel 2019?",
+    "choices": [
+      "Roma",
+      "Madrid",
+      "Monte-Carlo"
+    ],
+    "answer": 2,
+    "explain": "Il tennista di Arma di Taggia ha battuto Rafael Nadal in semifinale e Dušan Lajović in finale."
+  },
+  {
+    "category": "sport",
+    "question": "Quale corsa ciclistica è soprannominata «la Classicissima di Primavera»?",
+    "choices": [
+      "Milano-Sanremo",
+      "Giro di Lombardia",
+      "Strade Bianche"
+    ],
+    "answer": 0,
+    "explain": "La classica si corre in primavera e il suo finale si snoda sulle strade della Riviera di Ponente."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara di atletica si è specializzata Luminosa Bogliolo, nata ad Albenga?",
+    "choices": [
+      "100 metri ostacoli",
+      "Salto in lungo",
+      "400 metri ostacoli"
+    ],
+    "answer": 0,
+    "explain": "In questa specialità ha corso in 12,75 secondi ai Giochi di Tokyo, stabilendo allora il primato italiano."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sport la genovese Viviana Bottaro ha vinto il bronzo olimpico a Tokyo?",
+    "choices": [
+      "Judo",
+      "Taekwondo",
+      "Karate"
+    ],
+    "answer": 2,
+    "explain": "Bottaro è salita sul podio nella prima edizione dei Giochi olimpici che ha incluso questa disciplina."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sport il sanremese Simone Parodi ha vinto il bronzo a Londra 2012?",
+    "choices": [
+      "Pallamano",
+      "Pallavolo",
+      "Pallacanestro"
+    ],
+    "answer": 1,
+    "explain": "Parodi ha giocato da schiacciatore nella nazionale italiana che ha battuto la Bulgaria 3–1 nella finale per il bronzo."
+  },
+  {
+    "category": "sport",
+    "question": "Quale arma usa lo schermidore genovese Filippo Armaleo?",
+    "choices": [
+      "Spada",
+      "Fioretto",
+      "Sciabola"
+    ],
+    "answer": 0,
+    "explain": "Nella spada il bersaglio valido comprende tutto il corpo, dalla maschera ai piedi."
+  },
+  {
+    "category": "sport",
+    "question": "Quale nazionale di rugby, soprannominata «Springboks», ha affrontato l’Italia a Genova nel novembre 2022?",
+    "choices": [
+      "Australia",
+      "Nuova Zelanda",
+      "Sudafrica"
+    ],
+    "answer": 2,
+    "explain": "Gli Springboks, allora campioni del mondo in carica, hanno giocato contro gli Azzurri al Luigi Ferraris."
+  },
+  {
+    "category": "sport",
+    "question": "In quale disciplina gareggia l’Hockey Sarzana?",
+    "choices": [
+      "Hockey su ghiaccio",
+      "Hockey su pista con pattini a rotelle",
+      "Hockey su prato"
+    ],
+    "answer": 1,
+    "explain": "La squadra spezzina figura nella guida federale della Serie A1 di hockey su pista."
+  },
+  {
+    "category": "sport",
+    "question": "Quale disciplina ciclistica ha portato a Finale Ligure gare internazionali sui sentieri?",
+    "choices": [
+      "Enduro in mountain bike",
+      "Inseguimento su pista",
+      "Ciclismo su strada a cronometro"
+    ],
+    "answer": 0,
+    "explain": "Il Finalenduro si è disputato per la prima volta nel 2008. Il territorio ha poi ospitato tappe delle Enduro World Series."
   }
 );

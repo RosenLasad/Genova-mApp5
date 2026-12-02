@@ -598,5 +598,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Il raduno nacque nel 1986 e divenne un appuntamento mediterraneo per le regate di yacht classici e d’epoca."
+  },
+  {
+    "category": "sport",
+    "question": "In quale società genovese si è formata Alice D’Amato prima di passare alla Brixia?",
+    "choices": [
+      "Società Ginnastica Raffaele Rubattino",
+      "Società Ginnastica Andrea Doria",
+      "Società Ginnastica Sampierdarenese"
+    ],
+    "answer": 1,
+    "explain": "D’Amato ha iniziato la ginnastica artistica a sette anni e si è formata nell’Andrea Doria prima di trasferirsi a Brescia."
+  },
+  {
+    "category": "sport",
+    "question": "Con chi Fabio Fognini ha vinto il doppio maschile agli Australian Open del 2015?",
+    "choices": [
+      "Simone Bolelli",
+      "Andreas Seppi",
+      "Paolo Lorenzi"
+    ],
+    "answer": 0,
+    "explain": "I due italiani hanno battuto in finale la coppia formata da Pierre-Hugues Herbert e Nicolas Mahut."
+  },
+  {
+    "category": "sport",
+    "question": "Quale tennista cresciuto a Sanremo ha vinto il primo singolare della finale di Coppa Davis del 2023?",
+    "choices": [
+      "Lorenzo Sonego",
+      "Lorenzo Musetti",
+      "Matteo Arnaldi"
+    ],
+    "answer": 2,
+    "explain": "Ha battuto Alexei Popyrin in tre set, conquistando il primo punto del 2–0 con cui l’Italia ha superato l’Australia."
+  },
+  {
+    "category": "sport",
+    "question": "Quale salita è stata inserita nel percorso della Milano-Sanremo nel 1960?",
+    "choices": [
+      "Cipressa",
+      "Poggio di Sanremo",
+      "Passo del Turchino"
+    ],
+    "answer": 1,
+    "explain": "In quell’edizione il francese René Privat ha attaccato sulla nuova salita e ha vinto in solitaria."
+  },
+  {
+    "category": "sport",
+    "question": "In quale ruolo giocava la genovese Valentina Arrighetti nella nazionale di pallavolo?",
+    "choices": [
+      "Centrale",
+      "Libero",
+      "Palleggiatrice"
+    ],
+    "answer": 0,
+    "explain": "Con l’Italia ha vinto l’Europeo del 2009 e la Coppa del Mondo del 2011."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara Davide Re, cresciuto a Imperia, è stato il primo italiano a scendere sotto i 45 secondi?",
+    "choices": [
+      "200 metri",
+      "400 metri ostacoli",
+      "400 metri piani"
+    ],
+    "answer": 2,
+    "explain": "Il 30 giugno 2019 ha corso in 44,77 secondi a La Chaux-de-Fonds, in Svizzera."
+  },
+  {
+    "category": "sport",
+    "question": "Contro quale nazionale l’Italrugby ha vinto 20–17 a Genova nel novembre 2024?",
+    "choices": [
+      "Romania",
+      "Georgia",
+      "Portogallo"
+    ],
+    "answer": 1,
+    "explain": "Gli Azzurri erano sotto 6–17 all’intervallo e hanno completato la rimonta con la meta di Alessandro Fusco, trasformata da Paolo Garbisi."
+  },
+  {
+    "category": "sport",
+    "question": "In quale categoria Bruno Arcari, formatosi come pugile a Genova, è diventato campione del mondo nel 1970?",
+    "choices": [
+      "Pesi piuma",
+      "Pesi medi",
+      "Pesi superleggeri"
+    ],
+    "answer": 2,
+    "explain": "Arcari ha conquistato la cintura a Roma battendo il filippino Pedro Adigue."
+  },
+  {
+    "category": "sport",
+    "question": "In quale arma l’Italia maschile ha vinto l’oro a squadre agli Europei di scherma di Genova 2025?",
+    "choices": [
+      "Fioretto",
+      "Spada",
+      "Sciabola"
+    ],
+    "answer": 0,
+    "explain": "Il titolo dei fiorettisti è arrivato nell’ultima giornata degli Europei, nella quale l’Italia ha conquistato anche il bronzo a squadre nella spada femminile."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale distanza la genovese Ludovica Cavalli ha raggiunto la finale ai Mondiali di atletica di Budapest 2023?",
+    "choices": [
+      "800 metri",
+      "1.500 metri",
+      "5.000 metri"
+    ],
+    "answer": 1,
+    "explain": "Cavalli ha chiuso undicesima in 4:01,84. Da trent’anni un’italiana mancava dalla finale mondiale di questa specialità."
   }
 );
