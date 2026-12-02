@@ -818,5 +818,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Il centro sportivo, accanto allo stadio Picco, comprende una pista di atletica e campi per diverse discipline."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara lo spezzino Stefano Mei guidò una tripletta italiana agli Europei di atletica di Stoccarda 1986?",
+    "choices": [
+      "5.000 metri",
+      "10.000 metri",
+      "Maratona"
+    ],
+    "answer": 1,
+    "explain": "Mei vinse davanti ad Alberto Cova e Salvatore Antibo. Nella stessa edizione conquistò anche l’argento nei 5.000."
+  },
+  {
+    "category": "sport",
+    "question": "A quante vittorie nella massima coppa europea maschile di pallanuoto arrivò la Pro Recco con il successo del 2023?",
+    "choices": [
+      "Nove",
+      "Dieci",
+      "Undici"
+    ],
+    "answer": 2,
+    "explain": "A Belgrado la Pro Recco batté il Novi Beograd 14–11 e conquistò il suo undicesimo titolo nella competizione."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città il sanremese Gianluca Mager raggiunse nel 2020 la sua prima finale ATP, partendo dalle qualificazioni?",
+    "choices": [
+      "Rio de Janeiro",
+      "Buenos Aires",
+      "Santiago del Cile"
+    ],
+    "answer": 0,
+    "explain": "Mager batté Dominic Thiem, allora numero quattro del mondo, e fu il primo giocatore proveniente dalle qualificazioni a raggiungere la finale del torneo."
+  },
+  {
+    "category": "sport",
+    "question": "In quale prova all’aperto il genovese Emanuele Abate portò il primato italiano a 13,28 secondi nel 2012?",
+    "choices": [
+      "100 metri piani",
+      "110 metri ostacoli",
+      "400 metri ostacoli"
+    ],
+    "answer": 1,
+    "explain": "Abate corse in 13,28 a Torino, migliorando il 13,32 con cui aveva già battuto il primato nazionale poche settimane prima."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara Paola Cavallino, che ha gareggiato per la società genovese Multedo 1930, vinse l’argento agli Europei di nuoto del 2004?",
+    "choices": [
+      "100 metri dorso",
+      "400 metri misti",
+      "200 metri farfalla"
+    ],
+    "answer": 2,
+    "explain": "Cavallino conquistò l’argento a Madrid e nello stesso anno arrivò in finale olimpica sulla stessa distanza ad Atene."
+  },
+  {
+    "category": "sport",
+    "question": "In quale prova il genovese Davide Mumolo vinse l’argento ai Mondiali di canottaggio costiero di Genova 2024?",
+    "choices": [
+      "Singolo maschile di durata",
+      "Doppio misto di durata",
+      "Quattro di coppia maschile di durata"
+    ],
+    "answer": 0,
+    "explain": "Il vogatore dell’Elpis Genova e delle Fiamme Oro conquistò il secondo posto nella prova individuale del Mondiale Coastal Endurance."
+  },
+  {
+    "category": "sport",
+    "question": "In quale classe velica Diego Negri, nato a Sestri Levante e legato a Diano Marina, ha conquistato il suo terzo titolo mondiale nel 2026?",
+    "choices": [
+      "Finn",
+      "Star",
+      "49er"
+    ],
+    "answer": 1,
+    "explain": "Dopo i titoli del 2021 e del 2022, Negri ha vinto a Miami con il prodiere Sergio Lambertenghi."
+  },
+  {
+    "category": "sport",
+    "question": "Quale specialità motociclistica ha riunito a Genova, al Porto Antico, campioni come Toni Bou e Matteo Grattarola nell’agosto 2024?",
+    "choices": [
+      "Motocross",
+      "Speedway",
+      "Trial"
+    ],
+    "answer": 2,
+    "explain": "L’evento, chiamato Trial Games, ha portato i piloti a misurarsi su percorsi a ostacoli al Porto Antico."
+  },
+  {
+    "category": "sport",
+    "question": "Chi allenava la squadra dei Vigili del Fuoco della Spezia che vinse il Campionato Alta Italia del 1944?",
+    "choices": [
+      "Ottavio Barbieri",
+      "William Garbutt",
+      "Vittorio Pozzo"
+    ],
+    "answer": 0,
+    "explain": "Prima di guidare la squadra spezzina, Barbieri era stato campione d’Italia da calciatore con il Genoa."
+  },
+  {
+    "category": "sport",
+    "question": "In quale ruolo giocava nel Settebello il ligure Matteo Aicardi, argento olimpico a Londra 2012?",
+    "choices": [
+      "Portiere",
+      "Centroboa",
+      "Marcatore del centroboa"
+    ],
+    "answer": 1,
+    "explain": "Aicardi ha giocato per diverse società liguri, tra cui Imperia, Camogli, Savona e Pro Recco. Con l’Italia ha vinto anche il bronzo olimpico a Rio 2016."
   }
 );

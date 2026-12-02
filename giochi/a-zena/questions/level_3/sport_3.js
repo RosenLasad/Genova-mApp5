@@ -774,5 +774,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Le mura erano accanto ai campi del Tennis Club Genova, dove Uberto De Morpurgo vinse il singolare decisivo."
+  },
+  {
+    "category": "sport",
+    "question": "In quale categoria Filippo Bottino, nato a Borzoli, conquistò ad Anversa 1920 il primo oro olimpico italiano nel sollevamento pesi?",
+    "choices": [
+      "Pesi medi",
+      "Pesi mediomassimi",
+      "Pesi massimi"
+    ],
+    "answer": 2,
+    "explain": "L’oro di Bottino fu il primo dell’Italia olimpica nel sollevamento pesi."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno la Rari Nantes Savona conquistò il suo primo trofeo europeo, la Coppa LEN?",
+    "choices": [
+      "2005",
+      "1991",
+      "2012"
+    ],
+    "answer": 0,
+    "explain": "Nello stesso anno la Rari vinse anche il suo terzo scudetto maschile."
+  },
+  {
+    "category": "sport",
+    "question": "Chi segnò per la Sampdoria nell’andata della Supercoppa UEFA del 1990 contro il Milan?",
+    "choices": [
+      "Gianluca Vialli",
+      "Oleksij Mychajlyčenko",
+      "Roberto Mancini"
+    ],
+    "answer": 1,
+    "explain": "Il centrocampista aprì le marcature a Genova nell’1–1 della prima Supercoppa UEFA tra due club dello stesso Paese."
+  },
+  {
+    "category": "sport",
+    "question": "Chi vinse la prima edizione del Trofeo Laigueglia di ciclismo, nel 1964?",
+    "choices": [
+      "Antonio Bailetti",
+      "Vincenzo Meco",
+      "Guido Neri"
+    ],
+    "answer": 2,
+    "explain": "Nell’albo d’oro della prima edizione, Neri precede Bailetti e Meco, rispettivamente secondo e terzo."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno si disputò la prima Coppa automobilistica Milano–Sanremo, che precedette la prima edizione della corsa ciclistica omonima?",
+    "choices": [
+      "1906",
+      "1907",
+      "1911"
+    ],
+    "answer": 0,
+    "explain": "Il 4 aprile quattordici automobilisti si ritrovarono in via Marina, a Milano, per dare il via alla prima edizione."
+  },
+  {
+    "category": "sport",
+    "question": "Con quale imbarcazione il Rowing Club Genovese conquistò l’oro ai Mondiali di canottaggio costiero di Barletta nel 2023?",
+    "choices": [
+      "Doppio maschile",
+      "Quattro di coppia maschile con timoniere",
+      "Otto maschile"
+    ],
+    "answer": 1,
+    "explain": "Edoardo Marchetti e Giacomo Costa facevano parte dell’equipaggio vincitore, timonato da Alessandro Calder."
+  },
+  {
+    "category": "sport",
+    "question": "Per quale società ligure era tesserata la judoka Emanuela Pierantozzi quando vinse l’argento olimpico a Barcellona 1992?",
+    "choices": [
+      "CUS Genova",
+      "Judo Club Simonazzi Bordighera",
+      "Izumo Vultur Voltri"
+    ],
+    "answer": 2,
+    "explain": "L’argento di Barcellona fu la sua prima medaglia olimpica. Otto anni dopo conquistò il bronzo a Sydney."
+  },
+  {
+    "category": "sport",
+    "question": "In quale classe di tavola a vela Alessandra Sensini, che ha gareggiato per lo Yacht Club Italiano di Genova, vinse l’oro a Sydney 2000?",
+    "choices": [
+      "Mistral",
+      "RS:X",
+      "iQFOiL"
+    ],
+    "answer": 0,
+    "explain": "Sensini vinse a Sydney nella stessa classe in cui aveva ottenuto il bronzo ad Atlanta 1996."
+  },
+  {
+    "category": "sport",
+    "question": "In quale specialità Giacomo Carlini stabilì un primato italiano nell’incontro Italia–Francia disputato nel 1930 al campo della Nafta, a Genova?",
+    "choices": [
+      "Salto in lungo",
+      "Decathlon",
+      "Lancio del giavellotto"
+    ],
+    "answer": 1,
+    "explain": "L’atleta di Borzoli vinse la prova con 7.237,55 punti e, nello stesso incontro, eguagliò il primato italiano dei 110 metri ostacoli."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale distanza il genovese Gian Filippo Mirabile stabilì un record mondiale di canottaggio indoor alla Festa dello Sport di Genova nel 2026?",
+    "choices": [
+      "2.000 metri",
+      "Maratona",
+      "Mezza maratona"
+    ],
+    "answer": 2,
+    "explain": "Mirabile percorse 21.097 metri al remoergometro, stabilendo il primato nella classe paralimpica PR2 maschile, fascia 55–59 anni."
   }
 );

@@ -939,5 +939,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Il percorso recupera il vecchio tracciato costiero e attraversa anche alcune delle sue gallerie."
+  },
+  {
+    "category": "sport",
+    "question": "Quale titolo sportivo europeo ha ricevuto Genova per il 2024?",
+    "choices": [
+      "Capitale europea dello Sport",
+      "Capitale europea del Calcio",
+      "Capitale europea della Vela"
+    ],
+    "answer": 0,
+    "explain": "Il riconoscimento di ACES Europe ha accompagnato un calendario di manifestazioni, tra cui i Mondiali di canottaggio costiero."
+  },
+  {
+    "category": "sport",
+    "question": "In quale gara ligure Michèle Mouton divenne nel 1981 la prima donna a vincere una prova del Mondiale rally?",
+    "choices": [
+      "Rally della Lanterna",
+      "Rally di Sanremo",
+      "Rally del Golfo dei Poeti"
+    ],
+    "answer": 1,
+    "explain": "La vittoria della pilota francese entrò nella storia del Mondiale rally come il primo successo di una donna in una gara del campionato."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sport il genovese Lorenzo Sommariva ha conquistato l’argento olimpico a Milano Cortina 2026?",
+    "choices": [
+      "Sci di fondo",
+      "Pattinaggio di velocità",
+      "Snowboard"
+    ],
+    "answer": 2,
+    "explain": "Sommariva e Michela Moioli sono saliti sul secondo gradino del podio nella gara di snowboard cross a squadre miste."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sport il genovese Marco Bonamico, soprannominato «il Marine», vinse l’argento olimpico a Mosca 1980?",
+    "choices": [
+      "Pallamano",
+      "Pallacanestro",
+      "Pallavolo"
+    ],
+    "answer": 1,
+    "explain": "Dopo l’argento olimpico, Bonamico vinse con la nazionale anche l’oro europeo a Nantes nel 1983."
+  },
+  {
+    "category": "sport",
+    "question": "In quale sport si disputa la storica «Targa d’Oro Città di Alassio»?",
+    "choices": [
+      "Bocce",
+      "Tennis",
+      "Golf"
+    ],
+    "answer": 0,
+    "explain": "La prima edizione della manifestazione alassina si disputò nel 1954."
+  },
+  {
+    "category": "sport",
+    "question": "Quale ciclista, soprannominato «il Cannibale», vinse sette volte la Milano-Sanremo?",
+    "choices": [
+      "Fausto Coppi",
+      "Gino Bartali",
+      "Eddy Merckx"
+    ],
+    "answer": 2,
+    "explain": "Il belga vinse per la prima volta nel 1966, a vent’anni, e conquistò il settimo successo nel 1976."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città il Genoa vinse il primo campionato italiano di calcio, nel 1898?",
+    "choices": [
+      "Torino",
+      "Genova",
+      "Milano"
+    ],
+    "answer": 0,
+    "explain": "Il torneo si giocò l’8 maggio al Velodromo Umberto I e vi parteciparono quattro squadre."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport pratica la Velocior 1883, storica società della Spezia?",
+    "choices": [
+      "Atletica leggera",
+      "Canottaggio",
+      "Scherma"
+    ],
+    "answer": 1,
+    "explain": "La società, fondata nel 1883, ha festeggiato i 140 anni di attività nel 2023."
+  },
+  {
+    "category": "sport",
+    "question": "Quale club genovese compare al primo posto nell’albo d’oro del campionato italiano maschile di pallanuoto, nel 1912?",
+    "choices": [
+      "Sportiva Sturla",
+      "Andrea Doria",
+      "Genoa"
+    ],
+    "answer": 2,
+    "explain": "Il club rossoblù compare nell’albo federale anche come vincitore delle edizioni del 1913, 1914 e 1919."
+  },
+  {
+    "category": "sport",
+    "question": "Quanti ori paralimpici aveva conquistato il nuotatore genovese Francesco Bocciardo al termine di Parigi 2024?",
+    "choices": [
+      "Quattro",
+      "Due",
+      "Sei"
+    ],
+    "answer": 0,
+    "explain": "Ha vinto un oro a Rio 2016, due a Tokyo e uno a Parigi 2024."
   }
 );
