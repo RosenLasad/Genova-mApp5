@@ -323,5 +323,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Ettore Scola diresse il film del 1974, in cui Gassman interpreta Gianni."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film di Pietro Germi conquistò il massimo riconoscimento del Festival di Cannes nel 1966, ex aequo con un altro film?",
+    "choices": [
+      "L'immorale",
+      "Signore & signori",
+      "Sedotta e abbandonata"
+    ],
+    "answer": 1,
+    "explain": "Signore & signori condivise il Grand Prix del festival del 1966 con Un uomo, una donna di Claude Lelouch."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale fu il primo lungometraggio diretto da Giuliano Montaldo?",
+    "choices": [
+      "Una bella grinta",
+      "Ad ogni costo",
+      "Tiro al piccione"
+    ],
+    "answer": 2,
+    "explain": "Tiro al piccione, del 1961, segnò l'esordio di Montaldo nella regia di lungometraggi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale animatore Emanuele Luzzati realizzò i suoi più celebri cortometraggi?",
+    "choices": [
+      "Giulio Gianini",
+      "Bruno Bozzetto",
+      "Osvaldo Cavandoli"
+    ],
+    "answer": 0,
+    "explain": "Giulio Gianini collaborò a lungo con Luzzati nella realizzazione di film d'animazione."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film della Pixar è stato diretto dal genovese Enrico Casarosa?",
+    "choices": [
+      "Coco",
+      "Luca",
+      "Soul"
+    ],
+    "answer": 1,
+    "explain": "Luca, uscito nel 2021, è ambientato in un immaginario borgo della Riviera ligure."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Pietro Germi ricevette l'Oscar per la sceneggiatura di Divorzio all'italiana?",
+    "choices": [
+      "1959",
+      "1961",
+      "1963"
+    ],
+    "answer": 2,
+    "explain": "Il premio per la sceneggiatura originale fu assegnato alla cerimonia degli Oscar del 1963."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore interpretò il ruolo di Giordano Bruno nell'omonimo film di Giuliano Montaldo?",
+    "choices": [
+      "Gian Maria Volonté",
+      "Marcello Mastroianni",
+      "Vittorio Gassman"
+    ],
+    "answer": 0,
+    "explain": "Gian Maria Volonté interpretò il filosofo nel film del 1973."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale compositore di musica classica ispirò una celebre trilogia di cortometraggi animati di Luzzati e Gianini?",
+    "choices": [
+      "Giuseppe Verdi",
+      "Gioachino Rossini",
+      "Giacomo Puccini"
+    ],
+    "answer": 1,
+    "explain": "Le opere di Rossini ispirarono L'italiana in Algeri, La gazza ladra e Pulcinella."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista originario della Spezia diresse il film comico Vacanze di Natale '90?",
+    "choices": [
+      "Neri Parenti",
+      "Carlo Vanzina",
+      "Enrico Oldoini"
+    ],
+    "answer": 2,
+    "explain": "Enrico Oldoini, nato alla Spezia, diresse il film uscito nel 1990."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale compositore genovese realizzò la colonna sonora del film Otello diretto da Orson Welles?",
+    "choices": [
+      "Angelo Francesco Lavagnino",
+      "Carlo Rustichelli",
+      "Piero Piccioni"
+    ],
+    "answer": 0,
+    "explain": "Angelo Francesco Lavagnino compose le musiche di Otello insieme ad Alberto Barberis."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista portò a termine il progetto cinematografico di Amici miei dopo la morte di Pietro Germi?",
+    "choices": [
+      "Luigi Comencini",
+      "Mario Monicelli",
+      "Ettore Scola"
+    ],
+    "answer": 1,
+    "explain": "Mario Monicelli diresse Amici miei, uscito nel 1975, sviluppando il progetto di Germi."
   }
 );

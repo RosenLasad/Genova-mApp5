@@ -246,5 +246,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Grazie, zia è il film d'esordio alla regia di Salvatore Samperi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale fu il primo lungometraggio diretto da Pietro Germi, uscito nel 1946?",
+    "choices": [
+      "Gioventù perduta",
+      "In nome della legge",
+      "Il testimone"
+    ],
+    "answer": 2,
+    "explain": "Il testimone segnò il debutto di Pietro Germi nella regia cinematografica."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Da un romanzo di quale scrittore Giuliano Montaldo trasse il film Gli occhiali d'oro?",
+    "choices": [
+      "Giorgio Bassani",
+      "Alberto Moravia",
+      "Cesare Pavese"
+    ],
+    "answer": 0,
+    "explain": "Il film del 1987 è tratto dall'omonimo romanzo di Giorgio Bassani."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale cortometraggio d'animazione Enrico Casarosa ottenne una candidatura all'Oscar nel 2012?",
+    "choices": [
+      "Bao",
+      "La luna",
+      "Piper"
+    ],
+    "answer": 1,
+    "explain": "La luna, diretto da Casarosa per Pixar, fu candidato all'Oscar per il miglior cortometraggio animato."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quali sceneggiatori Pietro Germi condivise l'Oscar per Divorzio all'italiana?",
+    "choices": [
+      "Age e Scarpelli",
+      "Suso Cecchi D'Amico e Tonino Guerra",
+      "Ennio De Concini e Alfredo Giannetti"
+    ],
+    "answer": 2,
+    "explain": "L'Oscar per la sceneggiatura originale fu assegnato a Germi, De Concini e Giannetti."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale tecnica di animazione caratterizza molti cortometraggi realizzati da Luzzati e Gianini?",
+    "choices": [
+      "Découpage con figure ritagliate",
+      "Animazione di plastilina",
+      "Rotoscopio"
+    ],
+    "answer": 0,
+    "explain": "I due autori animavano figure ritagliate, valorizzando le forme e i colori delle scenografie di Luzzati."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Da un romanzo di quale scrittore Pietro Germi trasse il film Un maledetto imbroglio?",
+    "choices": [
+      "Leonardo Sciascia",
+      "Carlo Emilio Gadda",
+      "Vitaliano Brancati"
+    ],
+    "answer": 1,
+    "explain": "Il film del 1959 è tratto da Quer pasticciaccio brutto de via Merulana di Carlo Emilio Gadda."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale celebre film di Gillo Pontecorvo lavorò Giuliano Montaldo come regista della seconda unità?",
+    "choices": [
+      "Kapò",
+      "Queimada",
+      "La battaglia di Algeri"
+    ],
+    "answer": 2,
+    "explain": "Montaldo collaborò alla realizzazione della Battaglia di Algeri come regista della seconda unità."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale tecnica di registrazione sonora sperimentò Angelo Francesco Lavagnino durante la realizzazione del documentario Continente perduto?",
+    "choices": [
+      "Stereofonia su quattro piste magnetiche",
+      "Registrazione ottica a doppia pista",
+      "Registrazione stereofonica su disco"
+    ],
+    "answer": 0,
+    "explain": "Per Continente perduto Lavagnino sperimentò la registrazione stereofonica su quattro piste magnetiche."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale cortometraggio del 1973 Emanuele Luzzati e Giulio Gianini ottennero la loro seconda candidatura all'Oscar?",
+    "choices": [
+      "L'italiana in Algeri",
+      "Pulcinella",
+      "Il flauto magico"
+    ],
+    "answer": 1,
+    "explain": "Pulcinella fu il secondo cortometraggio della coppia candidato all'Oscar, dopo La gazza ladra."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Da un romanzo di quale scrittore Giuliano Montaldo trasse il film Tempo di uccidere, interpretato da Nicolas Cage?",
+    "choices": [
+      "Elio Vittorini",
+      "Italo Calvino",
+      "Ennio Flaiano"
+    ],
+    "answer": 2,
+    "explain": "Il film del 1989 è tratto dall'omonimo romanzo di Ennio Flaiano, vincitore del Premio Strega nel 1947."
   }
 );

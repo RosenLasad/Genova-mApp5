@@ -279,5 +279,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Alessandro Gassmann è figlio di Vittorio Gassman e Juliette Mayniel."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film valse al regista genovese Pietro Germi un Premio Oscar per la sceneggiatura?",
+    "choices": [
+      "Divorzio all'italiana",
+      "Il ferroviere",
+      "Sedotta e abbandonata"
+    ],
+    "answer": 0,
+    "explain": "Germi condivise l'Oscar per la sceneggiatura originale di Divorzio all'italiana nel 1963."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista genovese diresse il film Sacco e Vanzetti?",
+    "choices": [
+      "Pietro Germi",
+      "Giuliano Montaldo",
+      "Carlo Lizzani"
+    ],
+    "answer": 1,
+    "explain": "Giuliano Montaldo diresse il film del 1971 dedicato ai due anarchici italiani."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale settore cinematografico Emanuele Luzzati ottenne due candidature all'Oscar?",
+    "choices": [
+      "Documentario",
+      "Effetti speciali",
+      "Cinema d'animazione"
+    ],
+    "answer": 2,
+    "explain": "Luzzati e Giulio Gianini furono candidati per due cortometraggi animati."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Chi diresse Adriano Celentano nel film Serafino del 1968?",
+    "choices": [
+      "Pietro Germi",
+      "Dino Risi",
+      "Mario Monicelli"
+    ],
+    "answer": 0,
+    "explain": "Pietro Germi diresse Celentano nel ruolo del pastore Serafino."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale celebre esploratore fu protagonista di una miniserie internazionale diretta da Giuliano Montaldo?",
+    "choices": [
+      "Cristoforo Colombo",
+      "Marco Polo",
+      "Amerigo Vespucci"
+    ],
+    "answer": 1,
+    "explain": "Montaldo diresse la miniserie internazionale Marco Polo, trasmessa nel 1982."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film diretto da Pietro Germi racconta la vita familiare e professionale di un macchinista?",
+    "choices": [
+      "Il cammino della speranza",
+      "L'uomo di paglia",
+      "Il ferroviere"
+    ],
+    "answer": 2,
+    "explain": "Nel film Il ferroviere del 1956 Germi interpreta anche il protagonista Andrea Marcocci."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale compositore collaborò con Giuliano Montaldo realizzando la colonna sonora di Sacco e Vanzetti?",
+    "choices": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Riz Ortolani"
+    ],
+    "answer": 0,
+    "explain": "Ennio Morricone compose le musiche del film, tra cui il celebre brano Here's to You con Joan Baez."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film di Pietro Germi vede come protagonista Stefania Sandrelli nei panni di una giovane siciliana?",
+    "choices": [
+      "Signore & signori",
+      "Sedotta e abbandonata",
+      "Alfredo, Alfredo"
+    ],
+    "answer": 1,
+    "explain": "Sandrelli interpreta Agnese Ascalone in Sedotta e abbandonata, del 1964."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale filosofo italiano fu protagonista di un film diretto da Giuliano Montaldo nel 1973?",
+    "choices": [
+      "Tommaso Campanella",
+      "Niccolò Machiavelli",
+      "Giordano Bruno"
+    ],
+    "answer": 2,
+    "explain": "Il film Giordano Bruno racconta gli ultimi anni del filosofo e il processo inquisitoriale."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film d'animazione di Emanuele Luzzati, ispirato a un'opera di Rossini, ottenne una candidatura all'Oscar?",
+    "choices": [
+      "La gazza ladra",
+      "Il barbiere di Siviglia",
+      "La Cenerentola"
+    ],
+    "answer": 0,
+    "explain": "La gazza ladra, realizzata con Giulio Gianini, fu candidata all'Oscar per il cortometraggio animato."
   }
 );
