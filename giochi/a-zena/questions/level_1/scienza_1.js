@@ -184,5 +184,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Delpino studiò le piante e le loro relazioni con gli insetti impollinatori."
+  },
+  {
+    "category": "scienza",
+    "question": "Come si chiamava la figlia dell'imprenditore Gaslini, alla quale fu intitolato l'istituto pediatrico?",
+    "choices": [
+      "Giannina",
+      "Giovannina",
+      "Gelsomina"
+    ],
+    "answer": 0,
+    "explain": "L'istituto porta il nome di Giannina Gaslini, figlia di Gerolamo e morta in giovane età."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale nobildonna genovese finanziò la costruzione dell'Ospedale Galliera?",
+    "choices": [
+      "Caterina Fieschi Adorno",
+      "Maria Brignole Sale",
+      "Clelia Durazzo"
+    ],
+    "answer": 1,
+    "explain": "Maria Brignole Sale, duchessa di Galliera, finanziò la costruzione del complesso."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale decennio del Novecento entrò in attività l'Istituto Gaslini?",
+    "choices": [
+      "Anni '10",
+      "Anni '20",
+      "Anni '30"
+    ],
+    "answer": 2,
+    "explain": "L'istituto pediatrico entrò in attività nel 1938."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale quartiere genovese sorge lo storico complesso ospedaliero del Galliera?",
+    "choices": [
+      "Carignano",
+      "Castelletto",
+      "Albaro"
+    ],
+    "answer": 0,
+    "explain": "Il complesso storico sorge sulla collina di Carignano."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale malattia fu al centro delle ricerche del medico genovese Edoardo Maragliano?",
+    "choices": [
+      "Malaria",
+      "Tubercolosi",
+      "Colera"
+    ],
+    "answer": 1,
+    "explain": "Maragliano condusse studi sulla tubercolosi e sulla risposta immunitaria al suo agente patogeno."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale antico ospedale genovese venne sostituito dal complesso ospedaliero di San Martino?",
+    "choices": [
+      "San Lazzaro",
+      "San Raffaele",
+      "Pammatone"
+    ],
+    "answer": 2,
+    "explain": "Il nuovo complesso di San Martino raccolse l'eredità assistenziale di Pammatone."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale settore industriale fece fortuna Gerolamo Gaslini prima di fondare l'ospedale pediatrico?",
+    "choices": [
+      "Industria olearia",
+      "Industria siderurgica",
+      "Industria tessile"
+    ],
+    "answer": 0,
+    "explain": "Gaslini costruì la propria fortuna imprenditoriale nel settore degli oli."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale secolo venne inaugurato l'Ospedale Galliera?",
+    "choices": [
+      "XVIII secolo",
+      "XIX secolo",
+      "XX secolo"
+    ],
+    "answer": 1,
+    "explain": "Il Galliera fu inaugurato il 14 marzo 1888."
+  },
+  {
+    "category": "scienza",
+    "question": "Di quale materiale biologico si occupa lo storico registro nazionale dei donatori istituito presso il Galliera?",
+    "choices": [
+      "Sangue cordonale esclusivamente",
+      "Tessuto corneale",
+      "Midollo osseo"
+    ],
+    "answer": 2,
+    "explain": "Il registro IBMDR facilita la ricerca di donatori compatibili di cellule staminali emopoietiche."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale istituzione collaborò fin dalla fondazione del Gaslini alla formazione dei medici e alla ricerca pediatrica?",
+    "choices": [
+      "Università di Genova",
+      "Università di Torino",
+      "Università di Pavia"
+    ],
+    "answer": 0,
+    "explain": "Il rapporto con l'Università di Genova unisce assistenza, didattica e ricerca pediatrica."
   }
 );

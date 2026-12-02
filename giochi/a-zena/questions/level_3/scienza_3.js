@@ -173,5 +173,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "La fillotassi studia la disposizione delle foglie lungo il fusto delle piante."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale branca della medicina contribuì a sviluppare il medico ligure Luigi Devoto?",
+    "choices": [
+      "Medicina sportiva",
+      "Medicina tropicale",
+      "Medicina del lavoro"
+    ],
+    "answer": 2,
+    "explain": "Devoto fu un pioniere dello studio delle malattie legate alle condizioni lavorative."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne istituito presso il Galliera il Registro Italiano Donatori di Midollo Osseo?",
+    "choices": [
+      "1989",
+      "1999",
+      "2009"
+    ],
+    "answer": 0,
+    "explain": "Il registro fu istituito con una deliberazione del Galliera del 28 agosto 1989."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale ingegnere progettò lo storico complesso ospedaliero del Galliera?",
+    "choices": [
+      "Cesare Gamba",
+      "Cesare Parodi",
+      "Alfredo d'Andrade"
+    ],
+    "answer": 1,
+    "explain": "Cesare Parodi progettò il complesso adottando una disposizione a padiglioni."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale università italiana si laureò in medicina Edoardo Maragliano nel 1870?",
+    "choices": [
+      "Pavia",
+      "Bologna",
+      "Napoli"
+    ],
+    "answer": 2,
+    "explain": "Maragliano completò gli studi medici a Napoli, laureandosi nel 1870."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale comune dell'entroterra ligure nacque il medico Luigi Devoto?",
+    "choices": [
+      "Borzonasca",
+      "Santo Stefano d'Aveto",
+      "Mezzanego"
+    ],
+    "answer": 0,
+    "explain": "Luigi Devoto nacque a Borzonasca nel 1864."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno Gerolamo Gaslini costituì la fondazione alla quale destinò il proprio patrimonio?",
+    "choices": [
+      "1939",
+      "1949",
+      "1959"
+    ],
+    "answer": 1,
+    "explain": "La Fondazione Gerolamo Gaslini venne costituita nel 1949."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale materiale biologico utilizzò Edoardo Maragliano per preparare il suo vaccino sperimentale contro la tubercolosi?",
+    "choices": [
+      "Bacilli vivi attenuati",
+      "Siero di pazienti guariti",
+      "Bacilli uccisi"
+    ],
+    "answer": 2,
+    "explain": "Maragliano studiò preparati ottenuti da bacilli tubercolari uccisi, diversi dal successivo vaccino BCG."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale città Luigi Devoto inaugurò nel 1910 la sua celebre Clinica del Lavoro?",
+    "choices": [
+      "Milano",
+      "Torino",
+      "Genova"
+    ],
+    "answer": 0,
+    "explain": "La Clinica del Lavoro fu inaugurata a Milano nel 1910."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale ospedale genovese fu eseguito nel 1989 il primo trapianto italiano di midollo osseo tra soggetti non consanguinei?",
+    "choices": [
+      "Galliera",
+      "San Martino",
+      "Gaslini"
+    ],
+    "answer": 1,
+    "explain": "Il trapianto avvenne il 9 marzo 1989 al San Martino, con il contributo del laboratorio del Galliera."
+  },
+  {
+    "category": "scienza",
+    "question": "Per quale disciplina il complesso San Martino-IST ottenne nel 2011 il riconoscimento ministeriale del carattere scientifico?",
+    "choices": [
+      "Neurologia",
+      "Cardiologia",
+      "Oncologia"
+    ],
+    "answer": 2,
+    "explain": "Il riconoscimento come IRCCS nel 2011 riguardò l'oncologia."
   }
 );

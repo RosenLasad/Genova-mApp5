@@ -206,5 +206,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Baliani discusse con Galileo il ruolo del peso dell'aria nel funzionamento dei sifoni."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno entrò in attività l'Istituto Giannina Gaslini?",
+    "choices": [
+      "1928",
+      "1938",
+      "1948"
+    ],
+    "answer": 1,
+    "explain": "L'istituto fu inaugurato nel 1938."
+  },
+  {
+    "category": "scienza",
+    "question": "Chi fondò nel Quattrocento l'antico ospedale di Pammatone?",
+    "choices": [
+      "Ettore Vernazza",
+      "Antonio Brignole Sale",
+      "Bartolomeo Bosco"
+    ],
+    "answer": 2,
+    "explain": "Bartolomeo Bosco promosse la nascita dell'ospedale nel XV secolo."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne inaugurato l'Ospedale Galliera?",
+    "choices": [
+      "1888",
+      "1898",
+      "1908"
+    ],
+    "answer": 0,
+    "explain": "L'inaugurazione avvenne il 14 marzo 1888."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale santa genovese dedicò parte della propria vita all'assistenza dei malati di Pammatone?",
+    "choices": [
+      "Virginia Centurione Bracelli",
+      "Caterina Fieschi Adorno",
+      "Maria Giuseppa Rossello"
+    ],
+    "answer": 1,
+    "explain": "Caterina Fieschi Adorno, nota come santa Caterina da Genova, prestò servizio a Pammatone."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne inaugurato il nuovo ospedale di San Martino?",
+    "choices": [
+      "1903",
+      "1913",
+      "1923"
+    ],
+    "answer": 2,
+    "explain": "Il nuovo complesso ospedaliero venne inaugurato nel 1923."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale malattia causò la morte della giovane Giannina Gaslini?",
+    "choices": [
+      "Peritonite",
+      "Polmonite",
+      "Meningite"
+    ],
+    "answer": 0,
+    "explain": "La morte di Giannina per peritonite ispirò il progetto dell'ospedale pediatrico."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale epidemia affrontò Edoardo Maragliano a Genova nel 1884, organizzando un ospedale?",
+    "choices": [
+      "Tifo",
+      "Colera",
+      "Vaiolo"
+    ],
+    "answer": 1,
+    "explain": "Nel 1884 Maragliano contribuì all'assistenza dei malati durante l'epidemia di colera."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale denominazione aveva originariamente l'Ospedale Evangelico Internazionale?",
+    "choices": [
+      "Ospedale Britannico",
+      "Ospedale dei Forestieri",
+      "Ospedale Protestante"
+    ],
+    "answer": 2,
+    "explain": "L'istituzione nacque nell'Ottocento con il nome di Ospedale Protestante."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale figura storica genovese contribuì alla fondazione dell'Ospedale degli Incurabili?",
+    "choices": [
+      "Ettore Vernazza",
+      "Bartolomeo Bosco",
+      "Gerolamo Gaslini"
+    ],
+    "answer": 0,
+    "explain": "Ettore Vernazza promosse l'assistenza agli ammalati considerati incurabili."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale edificio medievale è inglobato nel complesso ospedaliero di San Martino?",
+    "choices": [
+      "Villa di Guglielmo Embriaco",
+      "Villa di Simon Boccanegra",
+      "Villa di Andrea Doria"
+    ],
+    "answer": 1,
+    "explain": "Villa Boccanegra è una testimonianza storica conservata nell'area ospedaliera."
   }
 );
