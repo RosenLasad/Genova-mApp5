@@ -653,5 +653,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Le telefonate in diretta permettevano al pubblico di interagire con gli annunci e le proposte presentate in studio."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Di quale gruppo comico genovese fece parte Maurizio Crozza agli inizi della sua carriera?",
+    "choices": [
+      "Cavalli Marci",
+      "Broncoviz",
+      "Gatti di Vicolo Miracoli"
+    ],
+    "answer": 1,
+    "explain": "Maurizio Crozza fece parte del gruppo comico Broncoviz."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno uscì il primo film della saga di Fantozzi?",
+    "choices": [
+      "1971",
+      "1973",
+      "1975"
+    ],
+    "answer": 2,
+    "explain": "Fantozzi, primo film della saga, uscì nel 1975."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale gruppo di cabaret genovese mossero i primi passi Luca Bizzarri e Paolo Kessisoglu?",
+    "choices": [
+      "Cavalli Marci",
+      "Broncoviz",
+      "I Trettré"
+    ],
+    "answer": 0,
+    "explain": "Luca e Paolo fecero parte del gruppo genovese Cavalli Marci."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attrice interpreta la signorina Silvani nella saga di Fantozzi?",
+    "choices": [
+      "Milena Vukotic",
+      "Anna Mazzamauro",
+      "Liù Bosisio"
+    ],
+    "answer": 1,
+    "explain": "Anna Mazzamauro interpreta la collega di cui Fantozzi è innamorato."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale programma televisivo Beppe Grillo esordì nel 1977?",
+    "choices": [
+      "Luna Park",
+      "Fantastico",
+      "Secondo voi"
+    ],
+    "answer": 2,
+    "explain": "Grillo esordì in televisione nel 1977 nel programma Secondo voi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale comico genovese interpreta Jean Claude negli sketch di Sensualità a corte?",
+    "choices": [
+      "Marcello Cesena",
+      "Ugo Dighero",
+      "Andrea Ceccon"
+    ],
+    "answer": 0,
+    "explain": "Marcello Cesena interpreta Jean Claude nella parodia Sensualità a corte."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno venne trasmessa la parodia televisiva dei Promessi sposi realizzata dal Trio?",
+    "choices": [
+      "1985",
+      "1990",
+      "1995"
+    ],
+    "answer": 1,
+    "explain": "La parodia televisiva del Trio fu trasmessa nel 1990."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista diresse il primo film dedicato al ragionier Fantozzi?",
+    "choices": [
+      "Neri Parenti",
+      "Steno",
+      "Luciano Salce"
+    ],
+    "answer": 2,
+    "explain": "Luciano Salce diresse Fantozzi, uscito nel 1975."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale gruppo di commentatori comici collaborò Maurizio Crozza nella trasmissione Mai dire Gol?",
+    "choices": [
+      "Gialappa's Band",
+      "Elio e le Storie Tese",
+      "Trio Medusa"
+    ],
+    "answer": 0,
+    "explain": "Crozza collaborò con la Gialappa's Band a Mai dire Gol."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film del 1999 rappresentò l'esordio cinematografico della coppia Luca e Paolo?",
+    "choices": [
+      "Tandem",
+      "E allora mambo!",
+      "A/R Andata + Ritorno"
+    ],
+    "answer": 1,
+    "explain": "E allora mambo!, diretto da Lucio Pellegrini, uscì nel 1999."
   }
 );

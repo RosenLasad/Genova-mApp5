@@ -576,5 +576,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Mauro Coruzzi, noto come Platinette, ha lavorato anche nella radiofonia genovese, a Radio Babboleo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale programma televisivo del 1968 Paolo Villaggio presentò i personaggi di Fracchia e del professor Kranz?",
+    "choices": [
+      "Canzonissima",
+      "Gran varietà",
+      "Quelli della domenica"
+    ],
+    "answer": 2,
+    "explain": "Quelli della domenica contribuì a rendere popolari i personaggi di Villaggio."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Per quale film Beppe Grillo ottenne nel 1982 il David di Donatello come miglior attore esordiente?",
+    "choices": [
+      "Cercasi Gesù",
+      "Scemo di guerra",
+      "Topo Galileo"
+    ],
+    "answer": 0,
+    "explain": "Grillo ricevette il riconoscimento per Cercasi Gesù, diretto da Luigi Comencini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale trasmissione radiofonica nacque ufficialmente il Trio Solenghi-Marchesini-Lopez nel 1982?",
+    "choices": [
+      "Gran varietà",
+      "Helzapoppin",
+      "Alto gradimento"
+    ],
+    "answer": 1,
+    "explain": "Helzapoppin segnò la nascita del Trio nel 1982."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale scrittore collaborò con i Broncoviz, scrivendo per loro lo spettacolo Amlieto?",
+    "choices": [
+      "Alessandro Baricco",
+      "Michele Serra",
+      "Stefano Benni"
+    ],
+    "answer": 2,
+    "explain": "Stefano Benni collaborò con i Broncoviz per Amlieto."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno venne pubblicato il primo libro di Paolo Villaggio dedicato a Fantozzi?",
+    "choices": [
+      "1971",
+      "1974",
+      "1977"
+    ],
+    "answer": 0,
+    "explain": "Il primo libro Fantozzi venne pubblicato nel 1971."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale trasmissione satirica della Rai debuttarono televisivamente i Broncoviz nel 1992?",
+    "choices": [
+      "Tunnel",
+      "Avanzi",
+      "Pippo Chennedy Show"
+    ],
+    "answer": 1,
+    "explain": "I Broncoviz parteciparono alla trasmissione satirica Avanzi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale rivista pubblicò i racconti di Paolo Villaggio sulle disavventure di Fantozzi prima della loro raccolta in un libro?",
+    "choices": [
+      "Panorama",
+      "L'Espresso",
+      "L'Europeo"
+    ],
+    "answer": 2,
+    "explain": "I racconti di Fantozzi apparvero su L'Europeo prima della raccolta in volume."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale spettacolo teatrale del Trio ottenne un grande successo di pubblico nel 1987?",
+    "choices": [
+      "Allacciare le cinture di sicurezza",
+      "In principio era il Trio",
+      "La strana coppia"
+    ],
+    "answer": 0,
+    "explain": "Allacciare le cinture di sicurezza fu uno degli spettacoli teatrali di successo del Trio."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale singolo musicale Luca e Paolo ottennero un successo discografico nel 1999, sfruttando il personaggio di Mimmo Amerelli?",
+    "choices": [
+      "Tutti in pista",
+      "Alla consolle",
+      "La musica non c'è"
+    ],
+    "answer": 1,
+    "explain": "Il singolo Alla consolle è legato al personaggio comico di Mimmo Amerelli."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore interpretò il megadirettore galattico nel primo film di Fantozzi?",
+    "choices": [
+      "Giuseppe Anatrelli",
+      "Umberto D'Orsi",
+      "Paolo Paoloni"
+    ],
+    "answer": 2,
+    "explain": "Paolo Paoloni interpretò il megadirettore galattico nella saga di Fantozzi."
   }
 );

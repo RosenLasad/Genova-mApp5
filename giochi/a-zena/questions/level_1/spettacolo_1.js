@@ -609,5 +609,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Portobello esordì sulla seconda rete televisiva della Rai, allora chiamata Rete 2."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Come si chiama il collega del ragionier Fantozzi interpretato da Gigi Reder?",
+    "choices": [
+      "Filini",
+      "Calboni",
+      "Fonelli"
+    ],
+    "answer": 0,
+    "explain": "Gigi Reder interpretò il ragionier Filini nella saga cinematografica."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale comico genovese conduce lo spettacolo televisivo Fratelli di Crozza?",
+    "choices": [
+      "Beppe Grillo",
+      "Maurizio Crozza",
+      "Tullio Solenghi"
+    ],
+    "answer": 1,
+    "explain": "Maurizio Crozza è il protagonista dello spettacolo satirico Fratelli di Crozza."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale sitcom ambientata in un ufficio recitano Luca Bizzarri e Paolo Kessisoglu?",
+    "choices": [
+      "Don Luca",
+      "Love Bugs",
+      "Camera Café"
+    ],
+    "answer": 2,
+    "explain": "Camera Café racconta le vicende degli impiegati davanti alla macchina del caffè."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Come si chiama la moglie del ragionier Fantozzi?",
+    "choices": [
+      "Pina",
+      "Gina",
+      "Lina"
+    ],
+    "answer": 0,
+    "explain": "Pina è la moglie di Ugo Fantozzi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale celebre conduttore televisivo contribuì al lancio della carriera di Beppe Grillo?",
+    "choices": [
+      "Mike Bongiorno",
+      "Pippo Baudo",
+      "Corrado"
+    ],
+    "answer": 1,
+    "explain": "Pippo Baudo contribuì al debutto televisivo di Grillo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale romanzo italiano venne trasformato dal Trio Solenghi-Marchesini-Lopez in una celebre parodia televisiva?",
+    "choices": [
+      "I Malavoglia",
+      "Il Gattopardo",
+      "I promessi sposi"
+    ],
+    "answer": 2,
+    "explain": "Il Trio realizzò una parodia televisiva del romanzo di Alessandro Manzoni."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale trasmissione televisiva hanno condotto per diversi anni Luca e Paolo, indossando abiti neri?",
+    "choices": [
+      "Le Iene",
+      "Striscia la notizia",
+      "Mai dire Gol"
+    ],
+    "answer": 0,
+    "explain": "Luca e Paolo furono conduttori delle Iene, caratterizzate dal celebre abbigliamento nero."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore genovese creò il personaggio comico del professor Kranz?",
+    "choices": [
+      "Beppe Grillo",
+      "Paolo Villaggio",
+      "Maurizio Crozza"
+    ],
+    "answer": 1,
+    "explain": "Il professor Kranz è uno dei personaggi comici ideati da Paolo Villaggio."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale sport pratica Fantozzi nella celebre scena della partita tra scapoli e ammogliati?",
+    "choices": [
+      "Pallavolo",
+      "Tennis",
+      "Calcio"
+    ],
+    "answer": 2,
+    "explain": "La partita di calcio tra colleghi è una delle sequenze comiche della saga."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale comico genovese fu protagonista della trasmissione Te la do io l'America?",
+    "choices": [
+      "Beppe Grillo",
+      "Paolo Villaggio",
+      "Tullio Solenghi"
+    ],
+    "answer": 0,
+    "explain": "Beppe Grillo fu il protagonista del programma televisivo Te la do io l'America."
   }
 );
