@@ -646,5 +646,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "La stazza lorda è un indice adimensionale calcolato a partire dal volume degli spazi chiusi della nave."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale edificio ebbe la sua prima sede il Museo di Storia Naturale di Genova?",
+    "choices": [
+      "Villa Croce",
+      "Villa Gruber",
+      "Villetta Di Negro"
+    ],
+    "answer": 2,
+    "explain": "La prima sede del museo fu la Villetta Di Negro, prima del trasferimento nell'edificio attuale."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne istituito l'Orto Botanico dell'Università di Genova?",
+    "choices": [
+      "1803",
+      "1853",
+      "1903"
+    ],
+    "answer": 0,
+    "explain": "L'Orto Botanico universitario fu istituito nel 1803."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale categoria di rocce appartiene l'ardesia, tradizionalmente estratta in Liguria?",
+    "choices": [
+      "Sedimentarie",
+      "Metamorfiche",
+      "Magmatiche"
+    ],
+    "answer": 1,
+    "explain": "L'ardesia è una roccia metamorfica che si divide facilmente in lastre sottili."
+  },
+  {
+    "category": "scienza",
+    "question": "Di quali animali si nutre prevalentemente il biancone, rapace presente nell'entroterra ligure?",
+    "choices": [
+      "Piccoli roditori",
+      "Pesci",
+      "Rettili"
+    ],
+    "answer": 2,
+    "explain": "Il biancone si nutre soprattutto di serpenti e altri rettili."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno iniziarono le rilevazioni dello storico Osservatorio Meteorologico dell'Università di Genova?",
+    "choices": [
+      "1833",
+      "1883",
+      "1933"
+    ],
+    "answer": 0,
+    "explain": "La serie storica delle osservazioni meteorologiche universitarie genovesi risale al 1833."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali organismi marini fossili testimoniano l'esistenza di antichi mari caldi nell'area di Sassello?",
+    "choices": [
+      "Trilobiti",
+      "Coralli",
+      "Ammoniti"
+    ],
+    "answer": 1,
+    "explain": "I coralli fossili di Sassello testimoniano la presenza di antichi ambienti marini caldi."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale fenomeno geologico ha contribuito alla formazione delle Grotte di Toirano?",
+    "choices": [
+      "Erosione glaciale",
+      "Attività vulcanica",
+      "Carsismo"
+    ],
+    "answer": 2,
+    "explain": "Il carsismo è dovuto alla dissoluzione delle rocce solubili da parte dell'acqua."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale specie vegetale endemica della Liguria occidentale è conosciuta scientificamente come Campanula sabatia?",
+    "choices": [
+      "Campanula del Savonese",
+      "Campanula di Finale",
+      "Campanula delle Alpi"
+    ],
+    "answer": 0,
+    "explain": "La Campanula sabatia, detta campanula del Savonese, è endemica della Liguria occidentale."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale zona collinare di Genova si trova un osservatorio astronomico dotato di planetario?",
+    "choices": [
+      "Granarolo",
+      "Righi",
+      "Monte Fasce"
+    ],
+    "answer": 1,
+    "explain": "L'Osservatorio Astronomico del Righi dispone anche di un planetario per la divulgazione."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali due venti possono convergere sul Mar Ligure, favorendo precipitazioni particolarmente intense?",
+    "choices": [
+      "Maestrale e libeccio",
+      "Ponente e grecale",
+      "Tramontana e scirocco"
+    ],
+    "answer": 2,
+    "explain": "L'incontro tra aria fredda settentrionale e aria umida proveniente da sud-est può favorire precipitazioni intense."
   }
 );

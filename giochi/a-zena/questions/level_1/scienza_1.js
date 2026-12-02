@@ -624,5 +624,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "L'opera viva è la parte dello scafo sotto la linea di galleggiamento."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale secolo venne fondato il Museo di Storia Naturale Giacomo Doria?",
+    "choices": [
+      "XVIII secolo",
+      "XIX secolo",
+      "XX secolo"
+    ],
+    "answer": 1,
+    "explain": "Il museo fu fondato nel 1867, nel XIX secolo."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale grande mammifero preistorico è rappresentato da uno scheletro fossile nel salone centrale del Museo Doria?",
+    "choices": [
+      "Rinoceronte lanoso",
+      "Orso delle caverne",
+      "Elefante antico"
+    ],
+    "answer": 2,
+    "explain": "Lo scheletro appartiene a un elefante antico, Palaeoloxodon antiquus."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale specie di quercia sempreverde è caratteristica della macchia mediterranea ligure?",
+    "choices": [
+      "Leccio",
+      "Rovere",
+      "Cerro"
+    ],
+    "answer": 0,
+    "explain": "Il leccio (Quercus ilex) mantiene le foglie durante l'inverno ed è tipico degli ambienti mediterranei."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale vento caldo e umido proveniente da sud-est interessa frequentemente la costa ligure?",
+    "choices": [
+      "Libeccio",
+      "Scirocco",
+      "Grecale"
+    ],
+    "answer": 1,
+    "explain": "Lo scirocco soffia da sud-est e può trasportare aria umida verso la costa ligure."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale grande carnivoro è tornato a popolare spontaneamente l'entroterra ligure?",
+    "choices": [
+      "Orso bruno",
+      "Lince",
+      "Lupo"
+    ],
+    "answer": 2,
+    "explain": "Il lupo ha ricolonizzato spontaneamente ampie aree dell'Appennino, comprese quelle liguri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale disciplina scientifica studia i fossili conservati nel Museo Doria?",
+    "choices": [
+      "Paleontologia",
+      "Mineralogia",
+      "Etnologia"
+    ],
+    "answer": 0,
+    "explain": "La paleontologia studia gli organismi del passato attraverso i loro resti e le loro tracce fossili."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale parco naturale ligure è riconosciuto dall'UNESCO come Geoparco mondiale?",
+    "choices": [
+      "Parco dell'Aveto",
+      "Parco del Beigua",
+      "Parco dell'Antola"
+    ],
+    "answer": 1,
+    "explain": "Il Beigua è riconosciuto come UNESCO Global Geopark per il suo patrimonio geologico."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale strumento meteorologico misura la quantità di pioggia caduta?",
+    "choices": [
+      "Igrometro",
+      "Anemometro",
+      "Pluviometro"
+    ],
+    "answer": 2,
+    "explain": "Il pluviometro misura le precipitazioni, normalmente espresse in millimetri."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale istituzione appartiene lo storico Orto Botanico situato nei pressi di Via Balbi?",
+    "choices": [
+      "Università di Genova",
+      "CNR",
+      "Istituto Italiano di Tecnologia"
+    ],
+    "answer": 0,
+    "explain": "L'Orto Botanico appartiene all'Università di Genova e svolge attività di ricerca e divulgazione."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale pianta marina forma importanti praterie sommerse lungo le coste liguri?",
+    "choices": [
+      "Laminaria",
+      "Posidonia oceanica",
+      "Ulva lattuga"
+    ],
+    "answer": 1,
+    "explain": "La Posidonia oceanica è una pianta marina del Mediterraneo, non un'alga, e forma praterie sommerse."
   }
 );

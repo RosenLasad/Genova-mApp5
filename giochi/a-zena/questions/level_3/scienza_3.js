@@ -613,5 +613,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Le prove di traino consentono di misurare la resistenza idrodinamica e stimare le prestazioni dello scafo."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale nobile genovese lasciò al Comune la collezione di rocce, minerali e fossili che contribuì alla nascita del Museo Doria?",
+    "choices": [
+      "Lorenzo Pareto",
+      "Ippolito Durazzo",
+      "Gian Carlo Di Negro"
+    ],
+    "answer": 0,
+    "explain": "Le collezioni geologiche di Lorenzo Pareto contribuirono alla costituzione del museo."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale antico oceano appartenevano le rocce ofiolitiche oggi affioranti nel massiccio del Beigua?",
+    "choices": [
+      "Giapeto",
+      "Tetide",
+      "Pantalassa"
+    ],
+    "answer": 1,
+    "explain": "Le ofioliti del Beigua testimoniano l'antica crosta oceanica della Tetide."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale provincia italiana venne rinvenuto nel 1941 l'elefante antico esposto al Museo Doria?",
+    "choices": [
+      "Grosseto",
+      "Siena",
+      "Viterbo"
+    ],
+    "answer": 2,
+    "explain": "Il reperto proviene dalla provincia di Viterbo."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale caratteristica anatomica distingue i geotritoni presenti nelle grotte liguri?",
+    "choices": [
+      "Sono privi di polmoni",
+      "Sono privi di occhi",
+      "Sono privi di lingua"
+    ],
+    "answer": 0,
+    "explain": "I geotritoni sono salamandre prive di polmoni: respirano attraverso la pelle e le mucose."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale epoca geologica risalgono i coralli fossili della scogliera di Ponte Prina, presso Sassello?",
+    "choices": [
+      "Eocene",
+      "Oligocene",
+      "Pliocene"
+    ],
+    "answer": 1,
+    "explain": "La scogliera fossile di Ponte Prina risale all'Oligocene."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale principe donò, attraverso un lascito testamentario, una collezione di conchiglie che contribuì alla fondazione del Museo Doria?",
+    "choices": [
+      "Amedeo di Savoia",
+      "Eugenio di Savoia",
+      "Odone di Savoia"
+    ],
+    "answer": 2,
+    "explain": "Le raccolte naturalistiche del principe Odone di Savoia contribuirono alla nascita del museo."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale gruppo di minerali, spesso caratterizzati da cristalli rossi, è particolarmente noto negli affioramenti rocciosi del Passo del Faiallo?",
+    "choices": [
+      "Granati",
+      "Feldspati",
+      "Miche"
+    ],
+    "answer": 0,
+    "explain": "I granati sono minerali presenti in diverse rocce metamorfiche, spesso con cristalli rossastri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale insetto protetto, presente in Liguria, è identificato scientificamente come Euplagia quadripunctaria?",
+    "choices": [
+      "Un coleottero",
+      "Una farfalla",
+      "Una libellula"
+    ],
+    "answer": 1,
+    "explain": "Euplagia quadripunctaria è un lepidottero noto anche come falena dell'edera."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale gruppo di alghe microscopiche contribuì alla formazione del sedimento che conservò l'elefante fossile del Museo Doria?",
+    "choices": [
+      "Dinoflagellati",
+      "Coccolitoforidi",
+      "Diatomee"
+    ],
+    "answer": 2,
+    "explain": "Le diatomee sono alghe microscopiche dotate di un involucro siliceo che può accumularsi nei sedimenti."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale docente universitario organizzò nel 1833 l'apparato scientifico dello storico Osservatorio Meteorologico genovese?",
+    "choices": [
+      "Giacomo Garibaldi",
+      "Giovanni Battista Baliani",
+      "Domenico Viviani"
+    ],
+    "answer": 0,
+    "explain": "Giacomo Garibaldi è legato all'avvio delle osservazioni meteorologiche universitarie genovesi nel 1833."
   }
 );
