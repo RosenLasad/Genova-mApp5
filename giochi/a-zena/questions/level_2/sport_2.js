@@ -708,5 +708,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Cavalli ha chiuso undicesima in 4:01,84. Da trent’anni un’italiana mancava dalla finale mondiale di questa specialità."
+  },
+  {
+    "category": "sport",
+    "question": "In quale quartiere genovese si trova il campo di calcio «Italo Ferrando»?",
+    "choices": [
+      "Cornigliano",
+      "Pontedecimo",
+      "Staglieno"
+    ],
+    "answer": 0,
+    "explain": "Il Ferrando è un campo da calcio a undici. Nello stesso quartiere si trova anche il campo a sette di via dell’Acciaio."
+  },
+  {
+    "category": "sport",
+    "question": "Quale città ligure ospita il campo di atletica leggera «Angelo Lagorio»?",
+    "choices": [
+      "Sanremo",
+      "Imperia",
+      "Albenga"
+    ],
+    "answer": 1,
+    "explain": "Il campo Lagorio è l’impianto comunale dedicato all’atletica leggera."
+  },
+  {
+    "category": "sport",
+    "question": "Come si chiama la piscina comunale del centro polisportivo di largo Pessagno, a Chiavari?",
+    "choices": [
+      "Carlo Zanelli",
+      "Felice Cascione",
+      "Mario Ravera"
+    ],
+    "answer": 2,
+    "explain": "Il centro riunisce due impianti con intitolazioni distinte, la piscina Mario Ravera e la palestra G. Figone."
+  },
+  {
+    "category": "sport",
+    "question": "In quale impianto savonese si corre il Memorial di atletica «Giulio Ottolia»?",
+    "choices": [
+      "Campo della Fontanassa",
+      "Stadio Valerio Bacigalupo",
+      "Palasport di Quiliano"
+    ],
+    "answer": 0,
+    "explain": "L’impianto polisportivo ospita il meeting di atletica e la sua pista è intitolata allo stesso Ottolia."
+  },
+  {
+    "category": "sport",
+    "question": "Ai piedi di quale monte si trova Monesi di Triora, località dell’entroterra imperiese legata agli sport di montagna?",
+    "choices": [
+      "Monte Beigua",
+      "Monte Antola",
+      "Monte Saccarello"
+    ],
+    "answer": 2,
+    "explain": "La frazione sorge a circa 1.400 metri, alle pendici della cima più alta della Liguria."
+  },
+  {
+    "category": "sport",
+    "question": "Da quale borgo delle Cinque Terre parte lo Sciacchetrail nel percorso descritto dal Parco nazionale?",
+    "choices": [
+      "Riomaggiore",
+      "Monterosso al Mare",
+      "Corniglia"
+    ],
+    "answer": 1,
+    "explain": "Il percorso ad anello torna a Monterosso dopo aver toccato, tra gli altri borghi, Corniglia e Vernazza."
+  },
+  {
+    "category": "sport",
+    "question": "A quale sport è stato storicamente destinato il Palasprint, nella zona di Mazzetta alla Spezia?",
+    "choices": [
+      "Pallacanestro",
+      "Scherma",
+      "Pallamano"
+    ],
+    "answer": 0,
+    "explain": "Il Comune ricorda che la palestra principale dell’impianto di via Parma è stata storicamente utilizzata per il basket."
+  },
+  {
+    "category": "sport",
+    "question": "Come si chiama la curva dello stadio Alberto Picco che lo Spezia indica come il cuore del tifo di casa?",
+    "choices": [
+      "Curva Piscina",
+      "Curva Ferrovia",
+      "Curva Mare"
+    ],
+    "answer": 1,
+    "explain": "Durante i lavori di ammodernamento del Picco, nel 2024, è stato posato l’arco destinato a sorreggerne la copertura."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport si gioca sul campo centrale circondato dal velodromo dello stadio Carlini–Bollesan?",
+    "choices": [
+      "Baseball",
+      "Hockey su prato",
+      "Rugby"
+    ],
+    "answer": 2,
+    "explain": "La pista ovale del velodromo circonda il campo da rugby in erba sintetica."
+  },
+  {
+    "category": "sport",
+    "question": "Con quale forza armata il Comune della Spezia ha stipulato una convenzione per il Centro sportivo «A. Montagna»?",
+    "choices": [
+      "Marina Militare",
+      "Aeronautica Militare",
+      "Esercito Italiano"
+    ],
+    "answer": 0,
+    "explain": "Il centro sportivo, accanto allo stadio Picco, comprende una pista di atletica e campi per diverse discipline."
   }
 );

@@ -829,5 +829,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Il Finalenduro si è disputato per la prima volta nel 2008. Il territorio ha poi ospitato tappe delle Enduro World Series."
+  },
+  {
+    "category": "sport",
+    "question": "A quale disciplina è dedicato il campo di Villa Gentile, a Genova?",
+    "choices": [
+      "Rugby",
+      "Atletica leggera",
+      "Tennis"
+    ],
+    "answer": 1,
+    "explain": "L’impianto comunale di Sturla è un punto di riferimento per gli allenamenti e le gare dell’atletica genovese."
+  },
+  {
+    "category": "sport",
+    "question": "In quale valle genovese si trova il complesso sportivo della Sciorba?",
+    "choices": [
+      "Val Polcevera",
+      "Val Varenna",
+      "Val Bisagno"
+    ],
+    "answer": 2,
+    "explain": "Il complesso si trova in via Gelasio Adamoli, nel Municipio Media Val Bisagno, e comprende anche una piscina."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport invernale si pratica sulle piste del Monte Bue, a Santo Stefano d’Aveto?",
+    "choices": [
+      "Sci alpino",
+      "Curling",
+      "Hockey su ghiaccio"
+    ],
+    "answer": 0,
+    "explain": "Il comprensorio ha piste da discesa servite dagli impianti di risalita che collegano Rocca d’Aveto al Monte Bue."
+  },
+  {
+    "category": "sport",
+    "question": "Per quale sport è noto l’impianto di Valletta Cambiaso, a Genova?",
+    "choices": [
+      "Pallavolo",
+      "Tennis",
+      "Pallacanestro"
+    ],
+    "answer": 1,
+    "explain": "Il campo centrale in terra rossa ha ospitato diverse sfide di Coppa Davis, tra cui Italia–Francia nel 2018."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città si trova il PalaHockey «Giuliano Tori»?",
+    "choices": [
+      "Chiavari",
+      "Savona",
+      "Sarzana"
+    ],
+    "answer": 2,
+    "explain": "Il palazzetto di piazza Terzi ha ospitato, tra le altre gare, le finali nazionali under 13 di hockey su pista del 2025."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport con la pagaia si pratica sul lago di Osiglia, nell’entroterra savonese?",
+    "choices": [
+      "Canoa",
+      "Canottaggio",
+      "Vela"
+    ],
+    "answer": 0,
+    "explain": "Sul lago si praticano diverse specialità, tra cui la canoa sprint e la canoa polo."
+  },
+  {
+    "category": "sport",
+    "question": "In quale città della Riviera di Ponente si trova lo storico Circolo Golf degli Ulivi?",
+    "choices": [
+      "Albenga",
+      "Diano Marina",
+      "Sanremo"
+    ],
+    "answer": 2,
+    "explain": "Il campo a 18 buche, inaugurato negli anni Trenta, sorge su una collina tra ulivi e mimose."
+  },
+  {
+    "category": "sport",
+    "question": "In quale zona di Genova si trova il Museo della Storia del Genoa?",
+    "choices": [
+      "Porto Antico",
+      "Boccadasse",
+      "Piazza della Vittoria"
+    ],
+    "answer": 0,
+    "explain": "Il museo ha sede nella Palazzina San Giobatta, dove vengono allestite anche mostre sulla storia del club."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sport si pratica sulle falesie del Muzzerone, nel Parco di Porto Venere?",
+    "choices": [
+      "Tiro con l’arco",
+      "Arrampicata sportiva",
+      "Orienteering"
+    ],
+    "answer": 1,
+    "explain": "Le pareti di roccia a picco sul mare formano una palestra naturale con numerose vie di salita."
+  },
+  {
+    "category": "sport",
+    "question": "Da quale infrastruttura è stata ricavata la ciclopedonale Maremonti tra Levanto, Bonassola e Framura?",
+    "choices": [
+      "Un acquedotto",
+      "Una strada militare",
+      "Una ferrovia dismessa"
+    ],
+    "answer": 2,
+    "explain": "Il percorso recupera il vecchio tracciato costiero e attraversa anche alcune delle sue gallerie."
   }
 );

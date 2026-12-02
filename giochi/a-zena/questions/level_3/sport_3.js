@@ -664,5 +664,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "L’Italia vinse 5–3 al Ferraris, in uno dei primi incontri della nazionale documentati a Genova dalla Federazione."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno il Palasport di Genova ospitò gli Europei indoor di atletica leggera?",
+    "choices": [
+      "1988",
+      "1992",
+      "1996"
+    ],
+    "answer": 1,
+    "explain": "Tra i vincitori di quell’edizione ci fu l’italiano Gennaro Di Napoli, oro nei 3.000 metri."
+  },
+  {
+    "category": "sport",
+    "question": "Quale località dà il nome alla storica piscina di Recco che figura come campo di gara della Pro Recco nella guida federale 2007–08?",
+    "choices": [
+      "Punta Chiappa",
+      "Punta Pedale",
+      "Punta Sant’Anna"
+    ],
+    "answer": 2,
+    "explain": "La guida della Federazione Italiana Nuoto indica la piscina di Punta Sant’Anna come impianto della squadra nella stagione 2007–08."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale campo genovese il Genoa affrontò una rappresentativa torinese in una storica amichevole del 1898?",
+    "choices": [
+      "Ponte Carrega",
+      "Villa Scassi",
+      "Piazza d’Armi del Lagaccio"
+    ],
+    "answer": 0,
+    "explain": "Il campo sorse sul sito di un vecchio velodromo. Dell’incontro del 1898 restano resoconti giornalistici e fotografie."
+  },
+  {
+    "category": "sport",
+    "question": "Quale nazionale batté sia la Scozia sia la Svezia al Luigi Ferraris durante i Mondiali di calcio del 1990?",
+    "choices": [
+      "Colombia",
+      "Romania",
+      "Costa Rica"
+    ],
+    "answer": 2,
+    "explain": "All’esordio mondiale i costaricani vinsero 1–0 contro la Scozia e tornarono a Marassi per battere la Svezia 2–1."
+  },
+  {
+    "category": "sport",
+    "question": "Su quale spiaggia genovese si disputarono le finali mondiali di Beach Sprint del 2024?",
+    "choices": [
+      "Sturla",
+      "San Nazaro",
+      "Vernazzola"
+    ],
+    "answer": 1,
+    "explain": "La spiaggia ospitò sia le gare di Beach Sprint sia quelle di durata del Mondiale di canottaggio costiero. Il pubblico seguì le prove anche da corso Italia."
+  },
+  {
+    "category": "sport",
+    "question": "Quale località spezzina è il punto di arrivo dell’itinerario classico dell’Alta Via dei Monti Liguri partendo da Ventimiglia?",
+    "choices": [
+      "Ceparana",
+      "Brugnato",
+      "Varese Ligure"
+    ],
+    "answer": 0,
+    "explain": "L’itinerario collega i due estremi della Liguria seguendo per lunghi tratti il crinale tra il versante tirrenico e quello padano."
+  },
+  {
+    "category": "sport",
+    "question": "Che tipo di tappa inaugurò il Giro d’Italia 2015 sulla ciclabile del Ponente ligure, da San Lorenzo al Mare a Sanremo?",
+    "choices": [
+      "Tappa in linea",
+      "Cronometro individuale",
+      "Cronometro a squadre"
+    ],
+    "answer": 2,
+    "explain": "La prova inaugurale si svolse sul percorso costiero ricavato dalla vecchia ferrovia."
+  },
+  {
+    "category": "sport",
+    "question": "Quale sede del Waterfront di Genova ospitò le eliminatorie nella prima giornata degli Europei di scherma 2025?",
+    "choices": [
+      "Palasport",
+      "Padiglione Blu «Jean Nouvel»",
+      "Magazzini del Cotone"
+    ],
+    "answer": 1,
+    "explain": "Il 14 giugno le eliminatorie di fioretto femminile e sciabola maschile si disputarono nel Padiglione Blu. Le fasi finali si svolsero al Palasport."
+  },
+  {
+    "category": "sport",
+    "question": "In quale anno fu posato sul fondale di San Fruttuoso di Camogli il Cristo degli Abissi, meta delle immersioni nella baia?",
+    "choices": [
+      "1954",
+      "1964",
+      "1974"
+    ],
+    "answer": 0,
+    "explain": "La statua in bronzo si trova sul fondale della baia, a circa 15 metri di profondità."
+  },
+  {
+    "category": "sport",
+    "question": "Da quali mura il pubblico seguì anche la sfida di Coppa Davis tra Italia e Giappone, giocata a Genova nel 1930?",
+    "choices": [
+      "Mura delle Grazie",
+      "Mura di Santa Chiara",
+      "Mura dell’Acquasola"
+    ],
+    "answer": 2,
+    "explain": "Le mura erano accanto ai campi del Tennis Club Genova, dove Uberto De Morpurgo vinse il singolare decisivo."
   }
 );
