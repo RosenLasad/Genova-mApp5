@@ -756,5 +756,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "L'incontro tra aria fredda settentrionale e aria umida proveniente da sud-est può favorire precipitazioni intense."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne inaugurata la funicolare di Sant'Anna?",
+    "choices": [
+      "1881",
+      "1891",
+      "1901"
+    ],
+    "answer": 1,
+    "explain": "La funicolare di Sant'Anna fu inaugurata nel 1891."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali stazioni collegava il primo tratto della metropolitana genovese, inaugurato nel 1990?",
+    "choices": [
+      "Dinegro-Principe",
+      "Principe-Darsena",
+      "Brin-Dinegro"
+    ],
+    "answer": 2,
+    "explain": "Il primo tratto collegava Brin e Dinegro."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale sistema di azionamento utilizzava originariamente la funicolare di Sant'Anna?",
+    "choices": [
+      "Contrappeso ad acqua",
+      "Motore elettrico",
+      "Motore a vapore"
+    ],
+    "answer": 0,
+    "explain": "L'acqua caricata nel serbatoio della vettura superiore forniva il contrappeso necessario al movimento."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne ufficialmente inaugurato l'aeroporto Cristoforo Colombo?",
+    "choices": [
+      "1952",
+      "1962",
+      "1972"
+    ],
+    "answer": 1,
+    "explain": "L'aeroporto fu inaugurato nel 1962."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne costruito il primo ascensore di Montegalletto?",
+    "choices": [
+      "1909",
+      "1919",
+      "1929"
+    ],
+    "answer": 2,
+    "explain": "Il primo impianto di Montegalletto risale al 1929."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale architetto progettò la stazione della metropolitana di Brin?",
+    "choices": [
+      "Renzo Piano",
+      "Gae Aulenti",
+      "Vittorio Gregotti"
+    ],
+    "answer": 0,
+    "explain": "La stazione di Brin è legata al progetto di Renzo Piano per la metropolitana genovese."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno entrò in servizio il primo tronco della funicolare Zecca-Righi?",
+    "choices": [
+      "1885",
+      "1895",
+      "1905"
+    ],
+    "answer": 1,
+    "explain": "Il primo tronco della funicolare entrò in servizio nel 1895."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale soluzione costruttiva caratterizza la superficie su cui sorge l'aeroporto di Genova?",
+    "choices": [
+      "Una piattaforma galleggiante",
+      "Una collina spianata",
+      "Un terrapieno artificiale ricavato dal mare"
+    ],
+    "answer": 2,
+    "explain": "L'aeroporto sorge su un terrapieno artificiale realizzato sottraendo spazio al mare."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale scartamento utilizzano i binari della ferrovia Genova-Casella?",
+    "choices": [
+      "1.000 mm",
+      "1.200 mm",
+      "1.435 mm"
+    ],
+    "answer": 0,
+    "explain": "La linea utilizza lo scartamento metrico di 1.000 millimetri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale ascensore pubblico genovese, inaugurato nel 2015, presenta un percorso inclinato a pendenza variabile?",
+    "choices": [
+      "Castelletto Levante",
+      "Quezzi",
+      "Ponte Monumentale"
+    ],
+    "answer": 1,
+    "explain": "L'ascensore di Quezzi percorre un tracciato inclinato con differenti pendenze."
   }
 );

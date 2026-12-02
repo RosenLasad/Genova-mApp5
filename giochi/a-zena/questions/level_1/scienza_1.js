@@ -734,5 +734,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "La Posidonia oceanica è una pianta marina del Mediterraneo, non un'alga, e forma praterie sommerse."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne inaugurato il primo tratto della metropolitana di Genova?",
+    "choices": [
+      "1980",
+      "1990",
+      "2000"
+    ],
+    "answer": 1,
+    "explain": "Il primo tratto della metropolitana fu inaugurato nel 1990."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno cessò il servizio della storica rete tranviaria genovese?",
+    "choices": [
+      "1956",
+      "1976",
+      "1966"
+    ],
+    "answer": 2,
+    "explain": "Gli ultimi tram della storica rete genovese cessarono il servizio nel 1966."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale sistema permette alla ferrovia Principe-Granarolo di superare forti pendenze?",
+    "choices": [
+      "Cremagliera",
+      "Trazione a fune",
+      "Levitazione magnetica"
+    ],
+    "answer": 0,
+    "explain": "Una ruota dentata ingrana nella cremagliera e permette di affrontare pendenze elevate."
+  },
+  {
+    "category": "scienza",
+    "question": "Da quale piazza parte la funicolare di Sant'Anna?",
+    "choices": [
+      "Piazza Corvetto",
+      "Piazza Portello",
+      "Piazza Manin"
+    ],
+    "answer": 1,
+    "explain": "La stazione inferiore si trova in Piazza Portello."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale fonte di energia alimentava i primi tram genovesi prima dell'elettrificazione?",
+    "choices": [
+      "Vapore",
+      "Gas",
+      "Trazione animale"
+    ],
+    "answer": 2,
+    "explain": "I primi tram genovesi erano trainati da cavalli."
+  },
+  {
+    "category": "scienza",
+    "question": "Come si chiamava il servizio di trasporto pubblico marittimo che collegava il Porto Antico a Pegli?",
+    "choices": [
+      "Navebus",
+      "Metrobus",
+      "Acquabus"
+    ],
+    "answer": 0,
+    "explain": "Il servizio Navebus collegava il Porto Antico a Pegli via mare."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale navigatore genovese è intitolato l'aeroporto cittadino?",
+    "choices": [
+      "Giovanni Caboto",
+      "Cristoforo Colombo",
+      "Enrico Alberto d'Albertis"
+    ],
+    "answer": 1,
+    "explain": "L'aeroporto di Genova è intitolato a Cristoforo Colombo."
+  },
+  {
+    "category": "scienza",
+    "question": "Da quale piazza parte la storica ferrovia Genova-Casella?",
+    "choices": [
+      "Piazza Principe",
+      "Piazza Brignole",
+      "Piazza Manin"
+    ],
+    "answer": 2,
+    "explain": "Il capolinea genovese si trova nei pressi di Piazza Manin."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale caratteristica distingue un filobus da un normale autobus diesel?",
+    "choices": [
+      "L'alimentazione elettrica tramite cavi aerei",
+      "La trasmissione idraulica",
+      "L'utilizzo di rotaie"
+    ],
+    "answer": 0,
+    "explain": "Il filobus riceve energia elettrica da una linea aerea tramite apposite aste di captazione."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale caratteristica tecnica distingue la ferrovia Genova-Casella dalla maggior parte delle ferrovie italiane?",
+    "choices": [
+      "La trazione a fune",
+      "Lo scartamento ridotto",
+      "L'utilizzo di una monorotaia"
+    ],
+    "answer": 1,
+    "explain": "La ferrovia utilizza uno scartamento metrico, inferiore a quello ordinario."
   }
 );

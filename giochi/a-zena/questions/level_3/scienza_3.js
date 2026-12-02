@@ -723,5 +723,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Giacomo Garibaldi è legato all'avvio delle osservazioni meteorologiche universitarie genovesi nel 1833."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno entrò in servizio la ferrovia a cremagliera Principe-Granarolo?",
+    "choices": [
+      "1881",
+      "1891",
+      "1901"
+    ],
+    "answer": 2,
+    "explain": "La ferrovia a cremagliera entrò in servizio nel 1901."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale pendenza massima raggiunge la ferrovia Principe-Granarolo?",
+    "choices": [
+      "Circa il 21%",
+      "Circa il 31%",
+      "Circa il 41%"
+    ],
+    "answer": 0,
+    "explain": "La cremagliera consente di superare una pendenza massima di circa il 21%."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne ufficialmente inaugurata la ferrovia Genova-Casella?",
+    "choices": [
+      "1919",
+      "1929",
+      "1939"
+    ],
+    "answer": 1,
+    "explain": "La ferrovia Genova-Casella venne inaugurata nel 1929."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale quota massima raggiunge la ferrovia Genova-Casella presso Crocetta d'Orero?",
+    "choices": [
+      "258 metri",
+      "358 metri",
+      "458 metri"
+    ],
+    "answer": 2,
+    "explain": "Presso Crocetta d'Orero la linea raggiunge circa 458 metri sul livello del mare."
+  },
+  {
+    "category": "scienza",
+    "question": "Quanto è lungo approssimativamente il percorso della funicolare Zecca-Righi?",
+    "choices": [
+      "1.428 metri",
+      "1.828 metri",
+      "2.228 metri"
+    ],
+    "answer": 0,
+    "explain": "Il percorso della funicolare misura circa 1.428 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno la funicolare di Sant'Anna riprese servizio con un sistema di trazione elettrico, abbandonando quello ad acqua?",
+    "choices": [
+      "1960",
+      "1980",
+      "2000"
+    ],
+    "answer": 1,
+    "explain": "La funicolare riprese servizio con trazione elettrica nel 1980."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale scartamento utilizzano i binari della funicolare di Sant'Anna?",
+    "choices": [
+      "800 mm",
+      "1.000 mm",
+      "1.200 mm"
+    ],
+    "answer": 2,
+    "explain": "La funicolare utilizza uno scartamento di 1.200 millimetri."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne costruito lo storico locomotore numero 29 della ferrovia Genova-Casella?",
+    "choices": [
+      "1924",
+      "1934",
+      "1944"
+    ],
+    "answer": 0,
+    "explain": "Lo storico locomotore numero 29 risale al 1924."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale soluzione tecnica consente alla cabina dell'ascensore di Quezzi di mantenere il pavimento orizzontale durante i cambi di pendenza?",
+    "choices": [
+      "Una piattaforma girevole",
+      "Un sistema basculante",
+      "Un doppio sistema di rotaie orizzontali"
+    ],
+    "answer": 1,
+    "explain": "Il sistema basculante compensa le variazioni di inclinazione del percorso."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale struttura storica genovese veniva attraversata dalla monorotaia Telfer durante l'esposizione del 1914?",
+    "choices": [
+      "Batteria della Lanterna",
+      "Batteria di San Benigno",
+      "Batteria Stella"
+    ],
+    "answer": 2,
+    "explain": "Il percorso della monorotaia Telfer del 1914 attraversava la Batteria Stella."
   }
 );
