@@ -763,5 +763,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "E allora mambo!, diretto da Lucio Pellegrini, uscì nel 1999."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale film del 1914 Bartolomeo Pagano interpretò per la prima volta Maciste?",
+    "choices": [
+      "Quo vadis?",
+      "Cabiria",
+      "Gli ultimi giorni di Pompei"
+    ],
+    "answer": 1,
+    "explain": "Maciste debuttò in Cabiria, il grande film muto diretto da Giovanni Pastrone nel 1914."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale professione svolgeva Bartolomeo Pagano prima di diventare un divo del cinema muto?",
+    "choices": [
+      "Fabbro",
+      "Muratore",
+      "Scaricatore portuale"
+    ],
+    "answer": 2,
+    "explain": "Pagano lavorava nel porto di Genova prima di intraprendere la carriera cinematografica."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale località genovese nacque Bartolomeo Pagano?",
+    "choices": [
+      "Sant'Ilario",
+      "Quarto",
+      "Boccadasse"
+    ],
+    "answer": 0,
+    "explain": "Bartolomeo Pagano nacque a Sant'Ilario, oggi parte del comune di Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale località ligure si svolge il Riviera International Film Festival, dedicato ai giovani registi?",
+    "choices": [
+      "Santa Margherita Ligure",
+      "Sestri Levante",
+      "Rapallo"
+    ],
+    "answer": 1,
+    "explain": "Il Riviera International Film Festival si svolge a Sestri Levante e valorizza i giovani talenti del cinema."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno nacque il Missing Film Festival di Genova?",
+    "choices": [
+      "1982",
+      "2002",
+      "1992"
+    ],
+    "answer": 2,
+    "explain": "Il Missing Film Festival nacque nel 1992 per dare visibilità al cinema italiano meno distribuito."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno nacque il Suq Festival di Genova?",
+    "choices": [
+      "1999",
+      "1989",
+      "2009"
+    ],
+    "answer": 0,
+    "explain": "Il Suq Festival nacque nel 1999 come manifestazione dedicata all'incontro tra culture."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale nome portava originariamente il cinema genovese oggi conosciuto come City?",
+    "choices": [
+      "Verdi",
+      "Carlo Felice",
+      "Margherita"
+    ],
+    "answer": 1,
+    "explain": "Il cinema City era precedentemente conosciuto come Carlo Felice."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale professione esercitava Enrique Balbontin prima di affermarsi come comico?",
+    "choices": [
+      "Commercialista",
+      "Architetto",
+      "Avvocato"
+    ],
+    "answer": 2,
+    "explain": "Enrique Balbontin ha esercitato la professione di avvocato prima di affermarsi nella comicità."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno nacque il festival genovese di teatro e circo contemporaneo Circumnavigando?",
+    "choices": [
+      "2001",
+      "1991",
+      "2011"
+    ],
+    "answer": 0,
+    "explain": "Circumnavigando nacque nel 2001 come festival dedicato al teatro e al circo contemporaneo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attrice del cinema muto legata alla Liguria esordì sul grande schermo nel 1913 con Ma l'amor mio non muore!?",
+    "choices": [
+      "Francesca Bertini",
+      "Lyda Borelli",
+      "Italia Almirante Manzini"
+    ],
+    "answer": 1,
+    "explain": "Lyda Borelli esordì nel cinema con Ma l'amor mio non muore!, diretto da Mario Caserini nel 1913."
   }
 );

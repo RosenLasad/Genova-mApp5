@@ -686,5 +686,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Paolo Paoloni interpretò il megadirettore galattico nella saga di Fantozzi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale comune dell'entroterra genovese nacque il produttore cinematografico Stefano Pittaluga?",
+    "choices": [
+      "Busalla",
+      "Mignanego",
+      "Campomorone"
+    ],
+    "answer": 2,
+    "explain": "Stefano Pittaluga, pioniere dell'industria cinematografica italiana, nacque a Campomorone."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale film del 1930, prodotto da Stefano Pittaluga, rappresentò una pietra miliare del cinema sonoro italiano?",
+    "choices": [
+      "La canzone dell'amore",
+      "Rotaie",
+      "Sole"
+    ],
+    "answer": 0,
+    "explain": "La canzone dell'amore, diretto da Gennaro Righelli, fu una delle opere fondamentali dell'avvento del sonoro in Italia."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Da quali ambienti di Palazzo Doria Spinola venne ricavata la Sala Sivori?",
+    "choices": [
+      "Le cucine",
+      "Le scuderie",
+      "Le cantine"
+    ],
+    "answer": 1,
+    "explain": "La Sala Sivori fu ricavata dagli ambienti delle antiche scuderie di Palazzo Doria Spinola."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale scrittore attribuì il nome Maciste al personaggio interpretato da Bartolomeo Pagano in Cabiria?",
+    "choices": [
+      "Emilio Salgari",
+      "Luigi Pirandello",
+      "Gabriele D'Annunzio"
+    ],
+    "answer": 2,
+    "explain": "Gabriele D'Annunzio collaborò a Cabiria e contribuì alla scelta dei nomi dei personaggi, tra cui Maciste."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno venne fondata a Genova la Società Italiana del Cinematofono, pioniera della produzione cinematografica nazionale?",
+    "choices": [
+      "1905",
+      "1915",
+      "1925"
+    ],
+    "answer": 0,
+    "explain": "La Società Italiana del Cinematofono nacque a Genova nel 1905, agli inizi dell'industria cinematografica italiana."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale nome assunse il Cinema Sivori dalla fine degli anni Trenta fino alla sua riapertura nel 2001?",
+    "choices": [
+      "Cinema Centrale",
+      "Cinema Palazzo",
+      "Cinema Imperiale"
+    ],
+    "answer": 1,
+    "explain": "La sala fu conosciuta come Cinema Palazzo prima di recuperare il nome Sivori."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale edificio genovese si svolse la prima edizione del Suq Festival nel 1999?",
+    "choices": [
+      "Palazzo della Borsa",
+      "Palazzo San Giorgio",
+      "Loggia della Mercanzia"
+    ],
+    "answer": 2,
+    "explain": "La prima edizione del Suq Festival si svolse nella Loggia della Mercanzia."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale poeta fondò nel 1995 il Festival Internazionale di Poesia di Genova?",
+    "choices": [
+      "Claudio Pozzani",
+      "Edoardo Sanguineti",
+      "Giuseppe Conte"
+    ],
+    "answer": 0,
+    "explain": "Il poeta Claudio Pozzani fondò nel 1995 il Festival Internazionale di Poesia di Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale nome portava lo storico cinema genovese Odeon prima di assumere la denominazione attuale?",
+    "choices": [
+      "Edison",
+      "Pittaluga",
+      "Lumière"
+    ],
+    "answer": 1,
+    "explain": "Lo storico cinema Odeon portava in precedenza il nome Pittaluga."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno nacque l'Andersen Festival di Sestri Levante come manifestazione complementare al premio letterario istituito nel 1967?",
+    "choices": [
+      "1978",
+      "1988",
+      "1998"
+    ],
+    "answer": 2,
+    "explain": "L'Andersen Festival nacque nel 1998, affiancandosi al Premio Andersen istituito nel 1967."
   }
 );

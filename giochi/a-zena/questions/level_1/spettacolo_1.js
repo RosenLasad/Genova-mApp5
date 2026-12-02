@@ -719,5 +719,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Beppe Grillo fu il protagonista del programma televisivo Te la do io l'America."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quali inventori francesi realizzarono i filmati proiettati al Sivori nel maggio del 1896?",
+    "choices": [
+      "Fratelli Pathé",
+      "Fratelli Lumière",
+      "Fratelli Méliès"
+    ],
+    "answer": 1,
+    "explain": "I fratelli Auguste e Louis Lumière furono pionieri del cinematografo e i loro filmati furono proiettati al Sivori nel 1896."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale personaggio del cinema muto rese celebre l'attore genovese Bartolomeo Pagano?",
+    "choices": [
+      "Ursus",
+      "Sansone",
+      "Maciste"
+    ],
+    "answer": 2,
+    "explain": "Bartolomeo Pagano divenne celebre grazie al personaggio di Maciste, protagonista di numerosi film muti."
+  },
+  {
+    "category": "spettacolo",
+    "question": "A quale forma di spettacolo era originariamente destinata la Sala Sivori?",
+    "choices": [
+      "Concerti musicali",
+      "Spettacoli di marionette",
+      "Spettacoli circensi"
+    ],
+    "answer": 0,
+    "explain": "La Sala Sivori nacque come sala per concerti musicali, prima di ospitare proiezioni cinematografiche."
+  },
+  {
+    "category": "spettacolo",
+    "question": "A quale forma artistica è principalmente dedicato il festival genovese Parole Spalancate?",
+    "choices": [
+      "Fotografia",
+      "Poesia",
+      "Danza"
+    ],
+    "answer": 1,
+    "explain": "Parole Spalancate è il Festival Internazionale di Poesia di Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quali forme di spettacolo caratterizzano il festival genovese Circumnavigando?",
+    "choices": [
+      "Cinema e fotografia",
+      "Opera e balletto",
+      "Circo contemporaneo e teatro"
+    ],
+    "answer": 2,
+    "explain": "Circumnavigando propone spettacoli di circo contemporaneo e teatro."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale festival genovese riprende nel suo nome la parola araba che significa «mercato»?",
+    "choices": [
+      "Suq Festival",
+      "Goa-Boa Festival",
+      "Andersen Festival"
+    ],
+    "answer": 0,
+    "explain": "Il termine arabo suq indica il mercato e richiama l'incontro tra culture che caratterizza il festival."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale specialità gastronomica è protagonista di un celebre sketch di Enrique Balbontin e Andrea Ceccon sull'accoglienza turistica ligure?",
+    "choices": [
+      "Focaccia al formaggio",
+      "Torta di riso",
+      "Farinata"
+    ],
+    "answer": 1,
+    "explain": "La torta di riso è al centro dello sketch sull'accoglienza ligure, che gioca sullo stereotipo della scarsa ospitalità."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale genere di produzioni valorizza principalmente il Missing Film Festival di Genova?",
+    "choices": [
+      "Film hollywoodiani",
+      "Film di animazione",
+      "Cinema italiano indipendente e poco distribuito"
+    ],
+    "answer": 2,
+    "explain": "Il Missing Film Festival valorizza il cinema italiano indipendente e le opere che trovano poco spazio nella distribuzione."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale strada del centro di Genova si trova lo storico Cinema Sivori?",
+    "choices": [
+      "Salita Santa Caterina",
+      "Via Luccoli",
+      "Via San Vincenzo"
+    ],
+    "answer": 0,
+    "explain": "Il Cinema Sivori si trova in Salita Santa Caterina, nel centro di Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale mezzo di trasporto era protagonista di uno dei filmati dei Lumière proiettati al Sivori nel 1896?",
+    "choices": [
+      "Un piroscafo",
+      "Un treno",
+      "Un'automobile"
+    ],
+    "answer": 1,
+    "explain": "Tra i soggetti celebri delle prime vedute cinematografiche dei Lumière figurava l'arrivo di un treno."
   }
 );
