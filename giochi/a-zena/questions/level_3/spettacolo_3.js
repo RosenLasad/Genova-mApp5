@@ -356,5 +356,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Il film del 1989 è tratto dall'omonimo romanzo di Ennio Flaiano, vincitore del Premio Strega nel 1947."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Qual era il nome completo di Gilberto Govi?",
+    "choices": [
+      "Giovanni Armando Gilberto Govi",
+      "Alberto Amerigo Gilberto Govi",
+      "Amerigo Armando Gilberto Govi"
+    ],
+    "answer": 2,
+    "explain": "Il nome completo dell'attore era Amerigo Armando Gilberto Govi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale spettacolo inaugurò la prima stagione del Teatro della Tosse nel 1975?",
+    "choices": [
+      "Ubu re",
+      "Il rinoceronte",
+      "Aspettando Godot"
+    ],
+    "answer": 0,
+    "explain": "Il Teatro della Tosse esordì con Ubu re, opera di Alfred Jarry."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Gilberto Govi portò la sua compagnia in tournée in America Meridionale?",
+    "choices": [
+      "1916",
+      "1926",
+      "1936"
+    ],
+    "answer": 1,
+    "explain": "La tournée sudamericana del 1926 portò la compagnia di Govi davanti alle comunità di emigrati."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale edificio religioso occupava originariamente l'area in cui venne costruito il Teatro Carlo Felice?",
+    "choices": [
+      "Convento di San Francesco",
+      "Convento di Sant'Agostino",
+      "Convento di San Domenico"
+    ],
+    "answer": 2,
+    "explain": "Il Carlo Felice fu edificato nell'area del precedente complesso di San Domenico."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale opera di Carlo Pedrotti venne inaugurato il Teatro Gustavo Modena nel 1857?",
+    "choices": [
+      "Tutti in maschera",
+      "Il favorito",
+      "Fiorina"
+    ],
+    "answer": 0,
+    "explain": "L'inaugurazione del Teatro Gustavo Modena avvenne con l'opera Tutti in maschera di Carlo Pedrotti."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale teatro milanese Gilberto Govi rappresentò con successo I manezzi pe majâ na figgia nel 1923?",
+    "choices": [
+      "Teatro Manzoni",
+      "Teatro dei Filodrammatici",
+      "Teatro Carcano"
+    ],
+    "answer": 1,
+    "explain": "La rappresentazione del 1923 al Teatro dei Filodrammatici contribuì al successo della compagnia fuori Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale nome era conosciuto nell'Ottocento il teatro all'aperto da cui ebbe origine il Politeama Genovese?",
+    "choices": [
+      "Teatro Popolare",
+      "Teatro dell'Acquasola",
+      "Teatro Diurno"
+    ],
+    "answer": 2,
+    "explain": "Le origini del Politeama risalgono al Teatro Diurno, uno spazio per spettacoli all'aperto."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno il Teatro della Tosse si stabilì presso il Teatro Sant'Agostino?",
+    "choices": [
+      "1987",
+      "1977",
+      "1997"
+    ],
+    "answer": 0,
+    "explain": "Nel 1987 la compagnia si trasferì nel complesso teatrale di Sant'Agostino."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista teatrale affiancò Ivo Chiesa nella direzione del Teatro Stabile di Genova dal 1963 al 1976?",
+    "choices": [
+      "Giorgio Strehler",
+      "Luigi Squarzina",
+      "Luca Ronconi"
+    ],
+    "answer": 1,
+    "explain": "Luigi Squarzina condivise con Ivo Chiesa la direzione dello Stabile in quel periodo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale spettacolo venne ufficialmente reinaugurato il Teatro Gustavo Modena nell'ottobre del 1997?",
+    "choices": [
+      "Il viaggio di G. Mastorna",
+      "La strada",
+      "Snaporaz Fellini"
+    ],
+    "answer": 2,
+    "explain": "La riapertura del Teatro Gustavo Modena fu celebrata con lo spettacolo Snaporaz Fellini."
   }
 );

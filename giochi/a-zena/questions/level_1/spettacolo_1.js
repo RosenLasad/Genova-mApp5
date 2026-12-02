@@ -389,5 +389,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "La gazza ladra, realizzata con Giulio Gianini, fu candidata all'Oscar per il cortometraggio animato."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale quartiere genovese nacque Gilberto Govi?",
+    "choices": [
+      "Oregina-Lagaccio",
+      "Castelletto",
+      "Sampierdarena"
+    ],
+    "answer": 0,
+    "explain": "Gilberto Govi nacque a Genova nel quartiere di Oregina, nel 1885."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale storico teatro genovese è dedicato a un sovrano del Regno di Sardegna?",
+    "choices": [
+      "Teatro Duse",
+      "Teatro Carlo Felice",
+      "Teatro Gustavo Modena"
+    ],
+    "answer": 1,
+    "explain": "Il teatro prende il nome da Carlo Felice di Savoia, re di Sardegna."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale celebre commedia di Govi racconta le vicende di una famiglia alle prese con il matrimonio della figlia?",
+    "choices": [
+      "Colpi di timone",
+      "Pignasecca e Pignaverde",
+      "I manezzi pe majâ na figgia"
+    ],
+    "answer": 2,
+    "explain": "La commedia ruota attorno ai maneggi familiari per combinare il matrimonio della figlia."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale quartiere si trova il Teatro Gustavo Modena?",
+    "choices": [
+      "Sampierdarena",
+      "Sestri Ponente",
+      "Rivarolo"
+    ],
+    "answer": 0,
+    "explain": "Il Teatro Gustavo Modena si trova a Sampierdarena, in piazza Modena."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale scenografo genovese fu tra gli ideatori del Teatro della Tosse?",
+    "choices": [
+      "Mario Labò",
+      "Emanuele Luzzati",
+      "Eugenio Montale"
+    ],
+    "answer": 1,
+    "explain": "Emanuele Luzzati partecipò alla fondazione del Teatro della Tosse nel 1975."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale nome d'arte era conosciuta la moglie di Gilberto Govi?",
+    "choices": [
+      "Rina Parodi",
+      "Rina Bianchi",
+      "Rina Gaioni"
+    ],
+    "answer": 2,
+    "explain": "Rina Gaioni fu attrice e compagna di vita e di scena di Gilberto Govi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale secolo venne inaugurato il Teatro Carlo Felice?",
+    "choices": [
+      "XIX secolo",
+      "XVIII secolo",
+      "XX secolo"
+    ],
+    "answer": 0,
+    "explain": "Il Carlo Felice venne inaugurato nel 1828, nel XIX secolo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale commedia del repertorio di Gilberto Govi contiene nel titolo due soprannomi riferiti all'avarizia?",
+    "choices": [
+      "Quello buonanima",
+      "Pignasecca e Pignaverde",
+      "Colpi di timone"
+    ],
+    "answer": 1,
+    "explain": "Pignasecca e Pignaverde è una celebre commedia dialettale del repertorio di Govi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "A quale celebre attrice italiana è intitolato il Teatro Duse di Genova?",
+    "choices": [
+      "Adelaide Ristori",
+      "Sarah Bernhardt",
+      "Eleonora Duse"
+    ],
+    "answer": 2,
+    "explain": "Il teatro è intitolato a Eleonora Duse, grande interprete del teatro italiano."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Da che cosa deriva il nome del Teatro della Tosse?",
+    "choices": [
+      "Dal nome della strada della sua prima sede",
+      "Dal titolo di una commedia",
+      "Dal soprannome di un attore"
+    ],
+    "answer": 0,
+    "explain": "La prima sede della compagnia si trovava in Salita della Tosse, da cui deriva il nome."
   }
 );

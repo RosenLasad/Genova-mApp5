@@ -433,5 +433,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Mario Monicelli diresse Amici miei, uscito nel 1975, sviluppando il progetto di Germi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Chi scrisse la celebre commedia I manezzi pe majâ na figgia?",
+    "choices": [
+      "Luigi Orengo",
+      "Niccolò Bacigalupo",
+      "Emanuele Canesi"
+    ],
+    "answer": 1,
+    "explain": "La commedia fu scritta da Niccolò Bacigalupo e resa celebre da Gilberto Govi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno venne fondato il Teatro Stabile di Genova?",
+    "choices": [
+      "1941",
+      "1961",
+      "1951"
+    ],
+    "answer": 2,
+    "explain": "Il Teatro Stabile di Genova nacque nel 1951."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale architetto progettò l'originario Teatro Carlo Felice?",
+    "choices": [
+      "Carlo Barabino",
+      "Nicolò Bruno",
+      "Alfredo d'Andrade"
+    ],
+    "answer": 0,
+    "explain": "Carlo Barabino progettò il teatro inaugurato nel 1828."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Gilberto Govi fondò la Compagnia Dialettale Genovese?",
+    "choices": [
+      "1906",
+      "1916",
+      "1926"
+    ],
+    "answer": 1,
+    "explain": "Nel 1916 Govi fondò la propria compagnia dialettale genovese."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno venne fondato il Teatro della Tosse?",
+    "choices": [
+      "1955",
+      "1965",
+      "1975"
+    ],
+    "answer": 2,
+    "explain": "Il Teatro della Tosse nacque nel 1975."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista ideò il Teatro della Tosse insieme a Emanuele Luzzati?",
+    "choices": [
+      "Tonino Conte",
+      "Luigi Squarzina",
+      "Giorgio Gallione"
+    ],
+    "answer": 0,
+    "explain": "Tonino Conte fu tra i fondatori del Teatro della Tosse insieme a Luzzati."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale opera inaugurò il Teatro Carlo Felice nel 1828?",
+    "choices": [
+      "Norma",
+      "Bianca e Fernando",
+      "La sonnambula"
+    ],
+    "answer": 1,
+    "explain": "Il teatro fu inaugurato con Bianca e Fernando, opera di Vincenzo Bellini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale professione svolgeva Gilberto Govi prima di dedicarsi completamente al teatro?",
+    "choices": [
+      "Tipografo",
+      "Impiegato bancario",
+      "Disegnatore tecnico"
+    ],
+    "answer": 2,
+    "explain": "Prima di dedicarsi interamente alla recitazione, Govi lavorò come disegnatore tecnico."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale compagnia teatrale contribuì alla riapertura del Teatro Gustavo Modena nel 1997?",
+    "choices": [
+      "Teatro dell'Archivolto",
+      "Teatro della Tosse",
+      "Compagnia Dialettale Genovese"
+    ],
+    "answer": 0,
+    "explain": "Il Teatro dell'Archivolto contribuì al recupero del Modena come spazio teatrale."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale storico direttore del Teatro Stabile di Genova ha dato il nome al teatro precedentemente chiamato Teatro della Corte?",
+    "choices": [
+      "Carlo Repetti",
+      "Ivo Chiesa",
+      "Marco Sciaccaluga"
+    ],
+    "answer": 1,
+    "explain": "Il Teatro della Corte è stato intitolato a Ivo Chiesa, storico direttore dello Stabile."
   }
 );
