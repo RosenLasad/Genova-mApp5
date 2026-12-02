@@ -26,5 +26,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Lo scalone dell'Hotel Bristol ispirò Alfred Hitchcock per la famosa scena delle scale in Vertigo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale fu il primo lungometraggio diretto da Alfred Hitchcock, girato in parte a Genova nel 1925?",
+    "choices": [
+      "The Lodger",
+      "The Mountain Eagle",
+      "The Pleasure Garden"
+    ],
+    "answer": 2,
+    "explain": "The Pleasure Garden, noto in Italia come Il labirinto delle passioni, fu il primo lungometraggio completato da Hitchcock."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale struttura portuale genovese compare nel primo lungometraggio di Hitchcock?",
+    "choices": [
+      "La stazione marittima di Ponte Federico Guglielmo",
+      "I Magazzini del Cotone",
+      "I silos di Ponte Parodi"
+    ],
+    "answer": 0,
+    "explain": "Nel film The Pleasure Garden compare la storica stazione marittima di Ponte Federico Guglielmo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Qual è il titolo originale francese de Le mura di Malapaga?",
+    "choices": [
+      "Les portes de la nuit",
+      "Au-delà des grilles",
+      "Le quai des brumes"
+    ],
+    "answer": 1,
+    "explain": "Au-delà des grilles è il titolo francese del film diretto da René Clément."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale via del centro storico si reca il protagonista de Le mura di Malapaga per cercare un dentista?",
+    "choices": [
+      "Via Pré",
+      "Via del Campo",
+      "Via San Bernardo"
+    ],
+    "answer": 2,
+    "explain": "La sequenza della ricerca del dentista è ambientata in Via San Bernardo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attrice vinse il premio per la migliore interpretazione femminile a Cannes nel 1949 grazie a Le mura di Malapaga?",
+    "choices": [
+      "Isa Miranda",
+      "Alida Valli",
+      "Anna Magnani"
+    ],
+    "answer": 0,
+    "explain": "Isa Miranda fu premiata a Cannes nel 1949 per la sua interpretazione."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore britannico interpretò lo Sciacallo nel film di Fred Zinnemann del 1973?",
+    "choices": [
+      "Michael Caine",
+      "Edward Fox",
+      "Terence Stamp"
+    ],
+    "answer": 1,
+    "explain": "Edward Fox interpreta il protagonista del thriller."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale struttura commerciale genovese compare nel film La polizia incrimina, la legge assolve durante un'indagine del commissario Belli?",
+    "choices": [
+      "Mercato Orientale",
+      "Mercato di Piazza Scio",
+      "Mercato ortofrutticolo di Corso Sardegna"
+    ],
+    "answer": 2,
+    "explain": "Il film mostra il mercato ortofrutticolo di Corso Sardegna."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale festival cinematografico italiano assegnò nel 2009 il premio per il miglior film a La bocca del lupo?",
+    "choices": [
+      "Torino Film Festival",
+      "Festival di Roma",
+      "Mostra del Cinema di Venezia"
+    ],
+    "answer": 0,
+    "explain": "La bocca del lupo vinse il premio per il miglior film al Torino Film Festival del 2009."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale edificio genovese compare sia in Profumo di donna sia ne Il giorno dello sciacallo?",
+    "choices": [
+      "Palazzo della Meridiana",
+      "Hotel Colombia",
+      "Palazzo San Giorgio"
+    ],
+    "answer": 1,
+    "explain": "L'Hotel Colombia compare in entrambe le produzioni cinematografiche."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista francese diresse il film Grace di Monaco, utilizzando anche i palazzi storici genovesi come ambientazione?",
+    "choices": [
+      "Jean-Jacques Annaud",
+      "Luc Besson",
+      "Olivier Dahan"
+    ],
+    "answer": 2,
+    "explain": "Olivier Dahan diresse Grace di Monaco, con Nicole Kidman."
   }
 );
