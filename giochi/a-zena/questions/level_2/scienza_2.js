@@ -536,5 +536,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "La fusione del 1961 diede origine all’Italsider."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne fondato a Genova l'attuale Istituto Idrografico della Marina?",
+    "choices": [
+      "1852",
+      "1872",
+      "1892"
+    ],
+    "answer": 1,
+    "explain": "L'Ufficio Idrografico della Regia Marina fu istituito nel 1872."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale fu l'ultimo grande transatlantico di linea costruito nei cantieri di Sestri Ponente?",
+    "choices": [
+      "Raffaello",
+      "Cristoforo Colombo",
+      "Michelangelo"
+    ],
+    "answer": 2,
+    "explain": "Il Michelangelo fu costruito a Sestri Ponente ed entrò in servizio nel 1965."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali Stati sottoscrissero l'accordo internazionale per la creazione del Santuario Pelagos?",
+    "choices": [
+      "Italia, Francia e Monaco",
+      "Italia, Francia e Spagna",
+      "Italia, Monaco e Malta"
+    ],
+    "answer": 0,
+    "explain": "L'accordo per la tutela dei mammiferi marini fu firmato da Italia, Francia e Principato di Monaco."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale forte genovese venne stabilita la sede dell'Istituto Idrografico della Marina?",
+    "choices": [
+      "Forte San Benigno",
+      "Forte San Giorgio",
+      "Forte Begato"
+    ],
+    "answer": 1,
+    "explain": "L'Istituto Idrografico ha sede nello storico Forte San Giorgio."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno entrò in servizio il transatlantico Rex?",
+    "choices": [
+      "1922",
+      "1927",
+      "1932"
+    ],
+    "answer": 2,
+    "explain": "Il Rex iniziò il servizio transatlantico nel 1932."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale funzione svolge il bulbo prodiero presente sullo scafo di molte grandi navi?",
+    "choices": [
+      "Riduce la resistenza dovuta alle onde",
+      "Aumenta la stabilità durante il carico",
+      "Facilita le manovre di ormeggio"
+    ],
+    "answer": 0,
+    "explain": "Il bulbo modifica il sistema ondoso generato dallo scafo, riducendo la resistenza in determinate condizioni di navigazione."
+  },
+  {
+    "category": "scienza",
+    "question": "Come si chiama la distanza verticale tra la linea di galleggiamento e il punto più basso dello scafo?",
+    "choices": [
+      "Bordo libero",
+      "Pescaggio",
+      "Dislocamento"
+    ],
+    "answer": 1,
+    "explain": "Il pescaggio indica quanto lo scafo si immerge sotto la linea di galleggiamento."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale cantiere ligure venne costruita la nave oceanografica Ammiraglio Magnaghi, consegnata nel 1975?",
+    "choices": [
+      "Sestri Ponente",
+      "Muggiano",
+      "Riva Trigoso"
+    ],
+    "answer": 2,
+    "explain": "La nave idrografica Ammiraglio Magnaghi fu costruita a Riva Trigoso."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale tecnica utilizzano i ricercatori dell'Acquario di Genova per riconoscere individualmente i delfini attraverso le loro caratteristiche fisiche?",
+    "choices": [
+      "Fotoidentificazione",
+      "Telemetria satellitare",
+      "Rilevamento acustico"
+    ],
+    "answer": 0,
+    "explain": "La fotoidentificazione distingue gli individui attraverso fotografie di caratteristiche riconoscibili, come i segni sulla pinna dorsale."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale caratteristica di una nave viene espressa dalla stazza lorda?",
+    "choices": [
+      "La massa complessiva",
+      "Il volume degli spazi chiusi, attraverso un indice convenzionale",
+      "La capacità di carico in tonnellate"
+    ],
+    "answer": 1,
+    "explain": "La stazza lorda è un indice adimensionale calcolato a partire dal volume degli spazi chiusi della nave."
   }
 );

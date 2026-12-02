@@ -514,5 +514,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Ansaldo Energia produce turbine per la generazione di energia."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale quartiere genovese venne costruito il celebre transatlantico Rex?",
+    "choices": [
+      "Sestri Ponente",
+      "Sampierdarena",
+      "Voltri"
+    ],
+    "answer": 0,
+    "explain": "Il Rex fu costruito nei cantieri Ansaldo di Sestri Ponente e varato nel 1931."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale riconoscimento internazionale conquistò il Rex nel 1933?",
+    "choices": [
+      "Coppa America",
+      "Nastro Azzurro",
+      "Trofeo Atlantico"
+    ],
+    "answer": 1,
+    "explain": "Il Nastro Azzurro premiava la velocità della traversata atlantica; il Rex conquistò il primato nel 1933."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale sommergibile è visitabile presso il Galata Museo del Mare?",
+    "choices": [
+      "Enrico Toti",
+      "Salvatore Todaro",
+      "Nazario Sauro"
+    ],
+    "answer": 2,
+    "explain": "Il Nazario Sauro (S 518) è conservato come nave museo presso il Galata."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale funzione svolgono i bacini di carenaggio del porto di Genova?",
+    "choices": [
+      "Consentono la manutenzione delle navi fuori dall'acqua",
+      "Proteggono le navi dalle mareggiate",
+      "Permettono il trasbordo delle merci"
+    ],
+    "answer": 0,
+    "explain": "I bacini permettono di accedere alla parte normalmente immersa dello scafo per ispezioni e riparazioni."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale gruppo di animali marini viene particolarmente tutelato nel Santuario Pelagos?",
+    "choices": [
+      "Crostacei",
+      "Cetacei",
+      "Molluschi"
+    ],
+    "answer": 1,
+    "explain": "Il Santuario Pelagos è dedicato alla protezione dei mammiferi marini, tra cui balene e delfini."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale unità di misura viene utilizzata per indicare la velocità delle navi?",
+    "choices": [
+      "Miglio nautico",
+      "Fathom",
+      "Nodo"
+    ],
+    "answer": 2,
+    "explain": "Un nodo corrisponde a un miglio nautico all'ora."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale grande azienda cantieristica opera nello storico stabilimento navale di Sestri Ponente?",
+    "choices": [
+      "Fincantieri",
+      "Ansaldo Energia",
+      "Leonardo"
+    ],
+    "answer": 0,
+    "explain": "Fincantieri gestisce lo storico cantiere navale di Sestri Ponente."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale strumento permette di misurare la profondità marina utilizzando onde sonore?",
+    "choices": [
+      "Radar",
+      "Ecoscandaglio",
+      "Barometro"
+    ],
+    "answer": 1,
+    "explain": "L'ecoscandaglio misura il tempo di ritorno dell'impulso acustico riflesso dal fondale."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale principio fisico spiega il galleggiamento delle grandi navi costruite in acciaio?",
+    "choices": [
+      "Principio di Pascal",
+      "Principio di Bernoulli",
+      "Principio di Archimede"
+    ],
+    "answer": 2,
+    "explain": "La spinta verso l'alto equivale al peso del liquido spostato dalla nave."
+  },
+  {
+    "category": "scienza",
+    "question": "Come si chiama la parte dello scafo di una nave normalmente immersa nell'acqua?",
+    "choices": [
+      "Opera viva",
+      "Opera morta",
+      "Bordo libero"
+    ],
+    "answer": 0,
+    "explain": "L'opera viva è la parte dello scafo sotto la linea di galleggiamento."
   }
 );

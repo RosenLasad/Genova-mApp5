@@ -503,5 +503,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Nel 1973 Elsag ricevette l’incarico di meccanizzare la rete postale nazionale."
+  },
+  {
+    "category": "scienza",
+    "question": "Chi fu il primo direttore dell'Ufficio Idrografico della Regia Marina, fondato a Genova nel 1872?",
+    "choices": [
+      "Enrico Alberto d'Albertis",
+      "Giacomo Doria",
+      "Giovanni Battista Magnaghi"
+    ],
+    "answer": 2,
+    "explain": "Giovanni Battista Magnaghi fu il primo direttore dell'Ufficio Idrografico e contribuì allo sviluppo dell'idrografia italiana."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne fondata a Genova la Regia Scuola Superiore Navale?",
+    "choices": [
+      "1870",
+      "1890",
+      "1910"
+    ],
+    "answer": 0,
+    "explain": "La Regia Scuola Superiore Navale nacque nel 1870, contribuendo alla formazione degli ingegneri navali."
+  },
+  {
+    "category": "scienza",
+    "question": "Quali parametri misura una sonda oceanografica CTD, utilizzata anche nelle campagne scientifiche nel Mar Ligure?",
+    "choices": [
+      "Corrente, temperatura e densità",
+      "Conducibilità, temperatura e profondità",
+      "Conducibilità, torbidità e densità"
+    ],
+    "answer": 1,
+    "explain": "CTD significa Conductivity, Temperature, Depth; la profondità viene ricavata dalla pressione."
+  },
+  {
+    "category": "scienza",
+    "question": "Su un fondale di quale profondità approssimativa è ancorata la boa oceanografica ODAS Italia 1, nel Golfo di Genova?",
+    "choices": [
+      "400 metri",
+      "800 metri",
+      "1.200 metri"
+    ],
+    "answer": 2,
+    "explain": "La piattaforma oceanografica è ancorata su un fondale di circa 1.200 metri nel Mar Ligure."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale superficie occupa approssimativamente il Santuario Pelagos?",
+    "choices": [
+      "87.500 km²",
+      "107.500 km²",
+      "127.500 km²"
+    ],
+    "answer": 0,
+    "explain": "Il Santuario si estende per circa 87.500 chilometri quadrati tra le coste italiane, francesi e monegasche."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale fenomeno, studiato nei laboratori di ingegneria navale, provoca la formazione e il collasso di bolle di vapore sulle eliche?",
+    "choices": [
+      "Turbolenza",
+      "Cavitazione",
+      "Risonanza"
+    ],
+    "answer": 1,
+    "explain": "La cavitazione si verifica quando la pressione locale scende sotto la pressione di vapore del liquido."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne sottoscritto l'accordo internazionale per l'istituzione del Santuario Pelagos?",
+    "choices": [
+      "1989",
+      "1994",
+      "1999"
+    ],
+    "answer": 2,
+    "explain": "L'accordo internazionale fu sottoscritto a Roma il 25 novembre 1999."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale strumento nautico perfezionò Giovanni Battista Magnaghi per misurare la direzione magnetica?",
+    "choices": [
+      "Bussola a liquido",
+      "Giroscopio",
+      "Sestante"
+    ],
+    "answer": 0,
+    "explain": "Magnaghi si occupò del perfezionamento delle bussole nautiche a liquido."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale apparecchiatura viene utilizzata nelle campagne oceanografiche per prelevare campioni d'acqua a differenti profondità?",
+    "choices": [
+      "Benna Van Veen",
+      "Rosetta oceanografica",
+      "Correntometro Doppler"
+    ],
+    "answer": 1,
+    "explain": "La rosetta oceanografica dispone di bottiglie campionatrici che possono essere chiuse alle profondità desiderate."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale parametro viene studiato principalmente attraverso il traino di modelli in scala di scafi nelle vasche navali sperimentali?",
+    "choices": [
+      "Resistenza alla corrosione",
+      "Resistenza strutturale alla pressione",
+      "Resistenza idrodinamica all'avanzamento"
+    ],
+    "answer": 2,
+    "explain": "Le prove di traino consentono di misurare la resistenza idrodinamica e stimare le prestazioni dello scafo."
   }
 );
