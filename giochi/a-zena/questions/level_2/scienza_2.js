@@ -316,5 +316,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Villa Boccanegra è una testimonianza storica conservata nell'area ospedaliera."
+  },
+  {
+    "category": "scienza",
+    "question": "Quanto è lungo approssimativamente il Ponte Genova San Giorgio?",
+    "choices": [
+      "870 metri",
+      "1.067 metri",
+      "1.267 metri"
+    ],
+    "answer": 1,
+    "explain": "Il viadotto sul Polcevera è lungo circa 1.067 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quanto è alto il grattacielo genovese soprannominato Matitone?",
+    "choices": [
+      "89 metri",
+      "99 metri",
+      "109 metri"
+    ],
+    "answer": 2,
+    "explain": "Il Matitone raggiunge un'altezza di circa 109 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "Con quale materiale è realizzata la struttura portante della Biosfera del Porto Antico?",
+    "choices": [
+      "Acciaio",
+      "Alluminio",
+      "Legno lamellare"
+    ],
+    "answer": 0,
+    "explain": "La Biosfera è costituita da una struttura sferica in acciaio e vetro."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno Renzo Piano ricevette il prestigioso Premio Pritzker per l'architettura?",
+    "choices": [
+      "1988",
+      "1998",
+      "2008"
+    ],
+    "answer": 1,
+    "explain": "Renzo Piano ricevette il Premio Pritzker nel 1998."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale città europea Renzo Piano progettò il Centre Pompidou insieme a Richard Rogers?",
+    "choices": [
+      "Londra",
+      "Berlino",
+      "Parigi"
+    ],
+    "answer": 2,
+    "explain": "Il Centre Pompidou, progettato da Piano e Rogers, fu inaugurato a Parigi nel 1977."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno entrò in funzione l'Acquedotto Nicolay?",
+    "choices": [
+      "1853",
+      "1873",
+      "1893"
+    ],
+    "answer": 0,
+    "explain": "L'Acquedotto Nicolay entrò in esercizio nel 1853, contribuendo all'approvvigionamento idrico della città."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale forma geometrica caratterizza la sezione delle pile del Ponte San Giorgio?",
+    "choices": [
+      "Rettangolare",
+      "Ellittica",
+      "Trapezoidale"
+    ],
+    "answer": 1,
+    "explain": "Le pile presentano una sezione ellittica, priva di spigoli vivi."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale evento internazionale rappresentò l'occasione per la realizzazione della Biosfera di Genova?",
+    "choices": [
+      "Expo 1992",
+      "Genova Capitale europea della cultura 2004",
+      "G8 del 2001"
+    ],
+    "answer": 2,
+    "explain": "La Biosfera fu realizzata in occasione del vertice G8 del 2001."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale Paese Renzo Piano progettò un terminal aeroportuale costruito su un'isola artificiale?",
+    "choices": [
+      "Giappone",
+      "Cina",
+      "Singapore"
+    ],
+    "answer": 0,
+    "explain": "Il terminal dell'aeroporto internazionale del Kansai si trova su un'isola artificiale in Giappone."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale attrezzatura portuale tradizionale si ispira la struttura del Bigo?",
+    "choices": [
+      "I pontili galleggianti",
+      "Le gru di carico delle navi",
+      "I bacini di carenaggio"
+    ],
+    "answer": 1,
+    "explain": "Il Bigo riprende la forma dei tradizionali apparati di sollevamento utilizzati in porto e sulle navi."
   }
 );

@@ -294,5 +294,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Il rapporto con l'Università di Genova unisce assistenza, didattica e ricerca pediatrica."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale architetto ideò il nuovo Ponte Genova San Giorgio?",
+    "choices": [
+      "Renzo Piano",
+      "Massimiliano Fuksas",
+      "Stefano Boeri"
+    ],
+    "answer": 0,
+    "explain": "Renzo Piano donò alla città l'idea architettonica del nuovo viadotto sul Polcevera."
+  },
+  {
+    "category": "scienza",
+    "question": "In quale anno venne inaugurato il Ponte Genova San Giorgio?",
+    "choices": [
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "answer": 1,
+    "explain": "Il nuovo ponte fu inaugurato il 3 agosto 2020."
+  },
+  {
+    "category": "scienza",
+    "question": "A quale elemento si ispira la forma dell'impalcato del Ponte San Giorgio?",
+    "choices": [
+      "Un'ala d'aereo",
+      "Una lama di coltello",
+      "Lo scafo di una nave"
+    ],
+    "answer": 2,
+    "explain": "La forma dell'impalcato richiama lo scafo di una nave, in omaggio alla tradizione marittima genovese."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale materiale costituisce la struttura portante principale dell'impalcato del Ponte San Giorgio?",
+    "choices": [
+      "Acciaio",
+      "Alluminio",
+      "Calcestruzzo precompresso"
+    ],
+    "answer": 0,
+    "explain": "L'impalcato è costituito da una struttura metallica in acciaio con soletta in calcestruzzo."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale funzione svolge principalmente la diga del Brugneto?",
+    "choices": [
+      "Produzione di energia elettrica",
+      "Approvvigionamento idrico",
+      "Irrigazione agricola"
+    ],
+    "answer": 1,
+    "explain": "Il bacino del Brugneto costituisce una riserva di acqua potabile per Genova."
+  },
+  {
+    "category": "scienza",
+    "question": "Da quale vallata proveniva l'acqua trasportata dall'antico acquedotto genovese?",
+    "choices": [
+      "Val Polcevera",
+      "Valle Stura",
+      "Val Bisagno"
+    ],
+    "answer": 2,
+    "explain": "L'acquedotto storico convogliava verso la città le acque della Val Bisagno."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale materiale costituisce le pile del Ponte San Giorgio?",
+    "choices": [
+      "Cemento armato",
+      "Acciaio",
+      "Muratura di pietra"
+    ],
+    "answer": 0,
+    "explain": "Le pile del viadotto sono realizzate in calcestruzzo armato."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale tecnologia consente al Ponte San Giorgio di sfruttare l'energia del Sole?",
+    "choices": [
+      "Collettori solari termici",
+      "Pannelli fotovoltaici",
+      "Specchi a concentrazione"
+    ],
+    "answer": 1,
+    "explain": "I pannelli fotovoltaici producono energia elettrica per gli impianti del ponte."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale tecnologia innovativa è stata introdotta sul Ponte San Giorgio per effettuare operazioni di ispezione automatizzata?",
+    "choices": [
+      "Droni volanti",
+      "Scanner satellitari",
+      "Robot mobili"
+    ],
+    "answer": 2,
+    "explain": "Il ponte dispone di robot dedicati al monitoraggio e alla manutenzione."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale ingegnere progettò il Ponte Monumentale di Via XX Settembre?",
+    "choices": [
+      "Cesare Gamba",
+      "Marcello Piacentini",
+      "Luigi Carlo Daneri"
+    ],
+    "answer": 0,
+    "explain": "L'ingegnere Cesare Gamba progettò il Ponte Monumentale nell'ambito della trasformazione di Via XX Settembre."
   }
 );

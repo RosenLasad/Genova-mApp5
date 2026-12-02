@@ -283,5 +283,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Il riconoscimento come IRCCS nel 2011 riguardò l'oncologia."
+  },
+  {
+    "category": "scienza",
+    "question": "Quante campate costituiscono l'impalcato principale del Ponte Genova San Giorgio?",
+    "choices": [
+      "15",
+      "17",
+      "19"
+    ],
+    "answer": 2,
+    "explain": "Il viadotto è articolato in 19 campate."
+  },
+  {
+    "category": "scienza",
+    "question": "Con quale materiale furono realizzate le condotte originarie del ponte-sifone sul Geirato?",
+    "choices": [
+      "Ghisa",
+      "Rame",
+      "Piombo"
+    ],
+    "answer": 0,
+    "explain": "Le tubazioni in ghisa del ponte-sifone permettevano di attraversare la valle sfruttando il principio dei vasi comunicanti."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale sistema costruttivo in cemento armato fu utilizzato per il Palazzo della Borsa di Genova?",
+    "choices": [
+      "Sistema Monier",
+      "Sistema Hennebique",
+      "Sistema Freyssinet"
+    ],
+    "answer": 1,
+    "explain": "Il sistema Hennebique rappresentò una delle prime applicazioni moderne del cemento armato."
+  },
+  {
+    "category": "scienza",
+    "question": "Quanto è alta approssimativamente la diga del Brugneto?",
+    "choices": [
+      "37 metri",
+      "57 metri",
+      "77 metri"
+    ],
+    "answer": 2,
+    "explain": "Lo sbarramento del Brugneto ha un'altezza di circa 77 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale studio di architettura statunitense partecipò alla progettazione del Matitone?",
+    "choices": [
+      "Skidmore, Owings & Merrill",
+      "Kohn Pedersen Fox",
+      "HOK"
+    ],
+    "answer": 0,
+    "explain": "Lo studio statunitense SOM partecipò alla progettazione del grattacielo genovese."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale architetto coordinò insieme a Eugenio Fuselli la progettazione del complesso residenziale di Forte Quezzi, noto come Biscione?",
+    "choices": [
+      "Robaldo Morozzo della Rocca",
+      "Luigi Carlo Daneri",
+      "Mario Labò"
+    ],
+    "answer": 1,
+    "explain": "Luigi Carlo Daneri fu tra i coordinatori del progetto del complesso residenziale di Forte Quezzi."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale architetto progettò insieme ad Augusto Cagnardi la ricostruzione dello stadio Luigi Ferraris per i Mondiali del 1990?",
+    "choices": [
+      "Aldo Rossi",
+      "Gae Aulenti",
+      "Vittorio Gregotti"
+    ],
+    "answer": 2,
+    "explain": "La ricostruzione dello stadio per Italia 1990 fu opera dello studio Gregotti Associati."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale materiale, insieme all'acciaio e al vetro, caratterizza la struttura dello studio di Renzo Piano a Punta Nave?",
+    "choices": [
+      "Legno lamellare",
+      "Calcestruzzo precompresso",
+      "Alluminio"
+    ],
+    "answer": 0,
+    "explain": "Il legno lamellare contribuisce alla struttura leggera dello studio terrazzato di Punta Nave."
+  },
+  {
+    "category": "scienza",
+    "question": "Qual è il diametro approssimativo della Biosfera progettata da Renzo Piano?",
+    "choices": [
+      "15 metri",
+      "20 metri",
+      "25 metri"
+    ],
+    "answer": 1,
+    "explain": "La sfera in vetro e acciaio ha un diametro di circa 20 metri."
+  },
+  {
+    "category": "scienza",
+    "question": "Quale lunghezza raggiungono le tre campate maggiori del Ponte Genova San Giorgio?",
+    "choices": [
+      "60 metri",
+      "80 metri",
+      "100 metri"
+    ],
+    "answer": 2,
+    "explain": "Le tre campate maggiori raggiungono una luce di 100 metri."
   }
 );
