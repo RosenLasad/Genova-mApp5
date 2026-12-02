@@ -208,3 +208,116 @@ window.QUIZ_QUESTIONS.push(
     "explain": "Il Porto Antico è stato riqualificato ed è oggi una zona centrale per eventi e turismo."
   }
 );
+
+window.QUIZ_QUESTIONS.push(
+  {
+    "category": "storia",
+    "question": "Quale antico popolo abitava il territorio genovese prima della dominazione romana?",
+    "choices": [
+      "Liguri",
+      "Veneti",
+      "Sanniti"
+    ],
+    "answer": 0,
+    "explain": "I Liguri popolavano l'area prima della conquista romana."
+  },
+  {
+    "category": "storia",
+    "question": "Con quale nome era conosciuta Genova in epoca romana?",
+    "choices": [
+      "Genua",
+      "Genusia",
+      "Genava"
+    ],
+    "answer": 0,
+    "explain": "Genua è il nome latino della città."
+  },
+  {
+    "category": "storia",
+    "question": "Quale civiltà dell'Italia preromana contribuì allo sviluppo commerciale dell'antica Genova?",
+    "choices": [
+      "Umbri",
+      "Piceni",
+      "Etruschi"
+    ],
+    "answer": 2,
+    "explain": "I reperti testimoniano intensi rapporti commerciali con il mondo etrusco."
+  },
+  {
+    "category": "storia",
+    "question": "In quale quartiere si trova il Museo di Archeologia Ligure?",
+    "choices": [
+      "Nervi",
+      "Pegli",
+      "Voltri"
+    ],
+    "answer": 1,
+    "explain": "Il museo ha sede a Villa Durazzo Pallavicini, a Pegli."
+  },
+  {
+    "category": "storia",
+    "question": "Quale potenza mediterranea distrusse Genova durante la seconda guerra punica?",
+    "choices": [
+      "Macedonia",
+      "Siracusa",
+      "Cartagine"
+    ],
+    "answer": 2,
+    "explain": "La città fu attaccata dalle forze cartaginesi guidate da Magone."
+  },
+  {
+    "category": "storia",
+    "question": "Quale strada consolare romana collegava Genova alla Pianura Padana e ad Aquileia?",
+    "choices": [
+      "Via Postumia",
+      "Via Flaminia",
+      "Via Cassia"
+    ],
+    "answer": 0,
+    "explain": "La Via Postumia collegava Genua ad Aquileia attraverso l'Italia settentrionale."
+  },
+  {
+    "category": "storia",
+    "question": "Durante la costruzione di quale strada genovese venne scoperta un'importante necropoli preromana?",
+    "choices": [
+      "Via Balbi",
+      "Via XX Settembre",
+      "Via Garibaldi"
+    ],
+    "answer": 1,
+    "explain": "Gli scavi legati alla costruzione di Via XX Settembre portarono alla luce tombe antiche."
+  },
+  {
+    "category": "storia",
+    "question": "Di quale materiale è costituita l'antica Tavola di Polcevera?",
+    "choices": [
+      "Marmo",
+      "Terracotta",
+      "Bronzo"
+    ],
+    "answer": 2,
+    "explain": "La sentenza romana è incisa su una tavola di bronzo."
+  },
+  {
+    "category": "storia",
+    "question": "Quale attività economica favorì maggiormente lo sviluppo dell'antica Genua grazie alla sua posizione costiera?",
+    "choices": [
+      "Commercio marittimo",
+      "Estrazione mineraria",
+      "Agricoltura cerealicola"
+    ],
+    "answer": 0,
+    "explain": "La posizione costiera favoriva gli scambi attraverso le rotte marittime mediterranee."
+  },
+  {
+    "category": "storia",
+    "question": "Quale importante innovazione caratterizzò le comunità neolitiche della Liguria?",
+    "choices": [
+      "L'introduzione della moneta",
+      "Lo sviluppo dell'agricoltura e dell'allevamento",
+      "La lavorazione del ferro"
+    ],
+    "answer": 1,
+    "explain": "Nel Neolitico si diffusero la coltivazione delle piante e l'allevamento degli animali."
+  }
+);
