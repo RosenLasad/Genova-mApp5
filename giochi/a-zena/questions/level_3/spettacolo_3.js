@@ -466,5 +466,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "La riapertura del Teatro Gustavo Modena fu celebrata con lo spettacolo Snaporaz Fellini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale trasmissione radiofonica a quiz condusse Enzo Tortora tra il 1967 e il 1969?",
+    "choices": [
+      "Il giaguaro",
+      "Il grillo",
+      "Il gambero"
+    ],
+    "answer": 2,
+    "explain": "Il gambero era un quiz radiofonico condotto da Enzo Tortora nella seconda metà degli anni Sessanta."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale quartiere genovese ebbe origine Primocanale nel 1982?",
+    "choices": [
+      "Sturla",
+      "Albaro",
+      "Foce"
+    ],
+    "answer": 0,
+    "explain": "Primocanale ebbe origine nel quartiere genovese di Sturla."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Su quale frequenza FM iniziò a trasmettere Radio Babboleo nel 1976?",
+    "choices": [
+      "92,50 MHz",
+      "88,80 MHz",
+      "101,50 MHz"
+    ],
+    "answer": 1,
+    "explain": "La frequenza iniziale di Radio Babboleo era 88,80 MHz."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale emittente televisiva commerciale genovese nacque nel 1974 trasmettendo via cavo?",
+    "choices": [
+      "TeleGenova",
+      "Telenord",
+      "Telecittà"
+    ],
+    "answer": 2,
+    "explain": "Telecittà nacque nel 1974 come emittente televisiva via cavo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale trasmissione Enzo Tortora fece il suo debutto televisivo nel 1956?",
+    "choices": [
+      "Primo applauso",
+      "Telematch",
+      "Campanile sera"
+    ],
+    "answer": 0,
+    "explain": "Enzo Tortora debuttò in televisione nel 1956 con Primo applauso."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale imprenditore fondò l'emittente televisiva Primocanale?",
+    "choices": [
+      "Beppe Remondini",
+      "Maurizio Rossi",
+      "Walter Miscioscia"
+    ],
+    "answer": 1,
+    "explain": "Maurizio Rossi fondò Primocanale nel 1982."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale programma radiofonico della Rai Fabio Fazio esordì come imitatore nel 1982?",
+    "choices": [
+      "Alto gradimento",
+      "Gran varietà",
+      "Black out"
+    ],
+    "answer": 2,
+    "explain": "Fabio Fazio esordì come imitatore alla radio nel programma Black out."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale programma televisivo condotto da Enzo Tortora nel 1980 proponeva sondaggi su argomenti di attualità?",
+    "choices": [
+      "L'altra campana",
+      "Diritto di replica",
+      "Tribuna libera"
+    ],
+    "answer": 0,
+    "explain": "L'altra campana, condotta da Enzo Tortora, coinvolgeva il pubblico in sondaggi su temi di attualità."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Su quale rete radiofonica della Rai venne trasmessa la prima edizione del Festival di Sanremo nel 1951?",
+    "choices": [
+      "Rete Azzurra",
+      "Rete Rossa",
+      "Terzo Programma"
+    ],
+    "answer": 1,
+    "explain": "La prima edizione del Festival di Sanremo fu trasmessa dalla Rete Rossa della Rai nel 1951."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale personaggio televisivo, successivamente conosciuto con il nome d'arte Platinette, lavorò anche ai microfoni di Radio Babboleo?",
+    "choices": [
+      "Marco Predolin",
+      "Federico l'Olandese Volante",
+      "Mauro Coruzzi"
+    ],
+    "answer": 2,
+    "explain": "Mauro Coruzzi, noto come Platinette, ha lavorato anche nella radiofonia genovese, a Radio Babboleo."
   }
 );

@@ -543,5 +543,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Il Teatro della Corte è stato intitolato a Ivo Chiesa, storico direttore dello Stabile."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno esordì la trasmissione Portobello di Enzo Tortora?",
+    "choices": [
+      "1972",
+      "1977",
+      "1982"
+    ],
+    "answer": 1,
+    "explain": "La prima edizione di Portobello andò in onda nel 1977."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno nacque l'emittente televisiva genovese Primocanale?",
+    "choices": [
+      "1972",
+      "1977",
+      "1982"
+    ],
+    "answer": 2,
+    "explain": "Primocanale nacque a Genova nel 1982."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale castello genovese ebbe la sua prima sede Radio Babboleo?",
+    "choices": [
+      "Castello Mackenzie",
+      "Castello d'Albertis",
+      "Castello Bruzzo"
+    ],
+    "answer": 0,
+    "explain": "Radio Babboleo ebbe la sua prima sede nel Castello Mackenzie."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale cantante Fabio Fazio condusse nel 1997 la trasmissione Anima mia?",
+    "choices": [
+      "Gianni Morandi",
+      "Claudio Baglioni",
+      "Antonello Venditti"
+    ],
+    "answer": 1,
+    "explain": "Fabio Fazio e Claudio Baglioni condussero Anima mia, dedicata ai ricordi e alla cultura popolare degli anni Settanta."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Enzo Tortora tornò a condurre Portobello dopo la sua vicenda giudiziaria?",
+    "choices": [
+      "1985",
+      "1986",
+      "1987"
+    ],
+    "answer": 2,
+    "explain": "Enzo Tortora tornò alla conduzione di Portobello nel 1987."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale strada genovese si trova la sede regionale della Rai inaugurata nel 1966?",
+    "choices": [
+      "Corso Europa",
+      "Corso Italia",
+      "Corso Sardegna"
+    ],
+    "answer": 0,
+    "explain": "La sede regionale della Rai a Genova si trova in Corso Europa."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Fabio Fazio condusse per la prima volta il Festival di Sanremo?",
+    "choices": [
+      "1995",
+      "1999",
+      "2003"
+    ],
+    "answer": 1,
+    "explain": "Fabio Fazio condusse per la prima volta il Festival nel 1999."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale storico personaggio del teatro dialettale genovese interpretava la rubrica radiofonica Il bazar del mugugno?",
+    "choices": [
+      "Gilberto Govi",
+      "Giuseppe Giacobazzi",
+      "Giuseppe Marzari"
+    ],
+    "answer": 2,
+    "explain": "Giuseppe Marzari fu un interprete della comicità genovese anche attraverso la radio e Il bazar del mugugno."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale conduttrice Fabio Fazio esordì in televisione nel 1983?",
+    "choices": [
+      "Raffaella Carrà",
+      "Loretta Goggi",
+      "Sandra Mondaini"
+    ],
+    "answer": 0,
+    "explain": "Fabio Fazio esordì in televisione nel 1983 nel programma Pronto, Raffaella?, condotto da Raffaella Carrà."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale modalità di comunicazione con il pubblico rappresentava una delle principali innovazioni di Portobello?",
+    "choices": [
+      "L’invio di telegrammi",
+      "Le telefonate in diretta",
+      "Le votazioni per corrispondenza"
+    ],
+    "answer": 1,
+    "explain": "Le telefonate in diretta permettevano al pubblico di interagire con gli annunci e le proposte presentate in studio."
   }
 );

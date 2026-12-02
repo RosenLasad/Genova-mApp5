@@ -499,5 +499,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "La prima sede della compagnia si trovava in Salita della Tosse, da cui deriva il nome."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale celebre conduttore genovese ideò e presentò la trasmissione Portobello?",
+    "choices": [
+      "Enzo Tortora",
+      "Mike Bongiorno",
+      "Corrado"
+    ],
+    "answer": 0,
+    "explain": "Enzo Tortora fu ideatore e conduttore di Portobello, celebre trasmissione della Rai."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale conduttore televisivo nato a Savona ha ideato e condotto Che tempo che fa?",
+    "choices": [
+      "Carlo Conti",
+      "Fabio Fazio",
+      "Paolo Bonolis"
+    ],
+    "answer": 1,
+    "explain": "Fabio Fazio, nato a Savona, ha ideato e condotto Che tempo che fa, programma di interviste e intrattenimento."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale animale era il simbolo della trasmissione Portobello?",
+    "choices": [
+      "Un gatto",
+      "Una scimmia",
+      "Un pappagallo"
+    ],
+    "answer": 2,
+    "explain": "Il pappagallo Portobello era il simbolo della trasmissione; gli ospiti cercavano di fargli pronunciare il suo nome."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale storica emittente radiofonica genovese nacque nel 1976 riprendendo il nome di una discoteca cittadina?",
+    "choices": [
+      "Radio Babboleo",
+      "Radio Monte Carlo",
+      "Radio Capital"
+    ],
+    "answer": 0,
+    "explain": "Radio Babboleo nacque nel 1976 e riprese il nome di una discoteca genovese, a sua volta legato a un nomignolo familiare."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale decennio nacque il programma Portobello?",
+    "choices": [
+      "Anni '60",
+      "Anni '70",
+      "Anni '80"
+    ],
+    "answer": 1,
+    "explain": "Portobello debuttò nel 1977, negli anni Settanta."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale emittente televisiva ligure prende il nome dal numero ordinale che precede la parola «canale»?",
+    "choices": [
+      "Telenord",
+      "TeleGenova",
+      "Primocanale"
+    ],
+    "answer": 2,
+    "explain": "Il nome Primocanale è formato dalle parole «primo» e «canale»."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale storico programma sportivo della Rai fu condotto da Enzo Tortora negli anni Sessanta?",
+    "choices": [
+      "La domenica sportiva",
+      "90º minuto",
+      "Dribbling"
+    ],
+    "answer": 0,
+    "explain": "Enzo Tortora condusse La domenica sportiva negli anni Sessanta."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale programma televisivo con Fabio Fazio univa il calcio all'intrattenimento domenicale?",
+    "choices": [
+      "Domenica in",
+      "Quelli che il calcio",
+      "Mai dire Gol"
+    ],
+    "answer": 1,
+    "explain": "Quelli che il calcio, condotto da Fabio Fazio a partire dal 1993, abbinava le notizie sportive allo spettacolo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale città ligure si svolge il celebre Festival della Canzone Italiana trasmesso dalla Rai?",
+    "choices": [
+      "Imperia",
+      "Alassio",
+      "Sanremo"
+    ],
+    "answer": 2,
+    "explain": "Il Festival della Canzone Italiana si svolge a Sanremo, in provincia di Imperia."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale rete televisiva trasmetteva originariamente Portobello?",
+    "choices": [
+      "Rete 2 della Rai",
+      "Rete 1 della Rai",
+      "Rete 3 della Rai"
+    ],
+    "answer": 0,
+    "explain": "Portobello esordì sulla seconda rete televisiva della Rai, allora chiamata Rete 2."
   }
 );
