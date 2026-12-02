@@ -169,5 +169,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 0,
     "explain": "Franco Nero interpreta l'ingegnere Carlo Antonelli nel film Il cittadino si ribella."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale soprannome era conosciuto Vittorio Gassman?",
+    "choices": [
+      "Il Mattatore",
+      "Il Maestro",
+      "Il Professore"
+    ],
+    "answer": 0,
+    "explain": "Il Mattatore è il soprannome associato a Gassman, anche grazie all'omonimo spettacolo televisivo."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale personaggio interpreta Vittorio Gassman nel film Il sorpasso?",
+    "choices": [
+      "Roberto Mariani",
+      "Bruno Cortona",
+      "Antonio Berlinghieri"
+    ],
+    "answer": 1,
+    "explain": "Gassman interpreta Bruno Cortona, che coinvolge il giovane Roberto in un viaggio in automobile."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attrice genovese iniziò la propria carriera nella compagnia teatrale di Gilberto Govi?",
+    "choices": [
+      "Elsa Albani",
+      "Lea Massari",
+      "Lina Volonghi"
+    ],
+    "answer": 2,
+    "explain": "Lina Volonghi esordì nella compagnia di Gilberto Govi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore genovese recitò accanto a Roberto Benigni nel film La voce della luna di Federico Fellini?",
+    "choices": [
+      "Paolo Villaggio",
+      "Tullio Solenghi",
+      "Alberto Lupo"
+    ],
+    "answer": 0,
+    "explain": "Villaggio interpreta il prefetto Gonnella nel film del 1990."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quali artisti Tullio Solenghi formò il celebre Trio?",
+    "choices": [
+      "Cochi Ponzoni e Renato Pozzetto",
+      "Massimo Lopez e Anna Marchesini",
+      "Gigi Proietti ed Enrico Montesano"
+    ],
+    "answer": 1,
+    "explain": "Il Trio era composto da Solenghi, Lopez e Marchesini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale città ligure nacque l'attore Eros Pagni?",
+    "choices": [
+      "Savona",
+      "Genova",
+      "La Spezia"
+    ],
+    "answer": 2,
+    "explain": "Eros Pagni nacque alla Spezia nel 1939."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attrice, storicamente legata al Teatro Stabile di Genova, interpretò la protagonista di Travolti da un insolito destino nell'azzurro mare d'agosto?",
+    "choices": [
+      "Mariangela Melato",
+      "Monica Vitti",
+      "Stefania Sandrelli"
+    ],
+    "answer": 0,
+    "explain": "Mariangela Melato interpreta Raffaella nel film di Lina Wertmüller."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore genovese interpretò il cardinale Rosselli in Che bella giornata con Checco Zalone?",
+    "choices": [
+      "Massimo Ghini",
+      "Tullio Solenghi",
+      "Enzo Iacchetti"
+    ],
+    "answer": 1,
+    "explain": "Tullio Solenghi interpreta il cardinale Rosselli nella commedia del 2011."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale attore genovese interpretò il dottor Manson nello sceneggiato televisivo La cittadella?",
+    "choices": [
+      "Enrico Maria Salerno",
+      "Giulio Bosetti",
+      "Alberto Lupo"
+    ],
+    "answer": 2,
+    "explain": "Alberto Lupo interpreta il medico Andrew Manson nello sceneggiato Rai del 1964."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale figlio di Vittorio Gassman ha intrapreso anch'egli una celebre carriera cinematografica?",
+    "choices": [
+      "Alessandro",
+      "Andrea",
+      "Riccardo"
+    ],
+    "answer": 0,
+    "explain": "Alessandro Gassmann è figlio di Vittorio Gassman e Juliette Mayniel."
   }
 );

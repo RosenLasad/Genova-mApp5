@@ -213,5 +213,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 1,
     "explain": "Entrambi i poliziotteschi furono diretti da Enzo G. Castellari."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale film del 1958 Vittorio Gassman interpretò il pugile Peppe?",
+    "choices": [
+      "La grande guerra",
+      "I soliti ignoti",
+      "I mostri"
+    ],
+    "answer": 1,
+    "explain": "Gassman interpreta Peppe er Pantera nella commedia di Mario Monicelli."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista diresse Paolo Villaggio nel film Il segreto del bosco vecchio?",
+    "choices": [
+      "Pupi Avati",
+      "Mario Monicelli",
+      "Ermanno Olmi"
+    ],
+    "answer": 2,
+    "explain": "Ermanno Olmi diresse il film del 1993 tratto dal romanzo di Dino Buzzati."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale celebre thriller di Dario Argento Eros Pagni interpretò un commissario di polizia?",
+    "choices": [
+      "Profondo rosso",
+      "Tenebre",
+      "Suspiria"
+    ],
+    "answer": 0,
+    "explain": "In Profondo rosso Pagni interpreta il commissario Calcabrini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Paolo Villaggio ricevette il Leone d'oro alla carriera?",
+    "choices": [
+      "1982",
+      "1992",
+      "2002"
+    ],
+    "answer": 1,
+    "explain": "La Mostra del Cinema di Venezia assegnò a Villaggio il Leone d'oro alla carriera nel 1992."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale film di Dino Risi del 1961 recitò Lina Volonghi accanto ad Alberto Sordi?",
+    "choices": [
+      "Il vedovo",
+      "Una vita in vacanza",
+      "Una vita difficile"
+    ],
+    "answer": 2,
+    "explain": "Una vita difficile è il film di Dino Risi del 1961 con Alberto Sordi e Lina Volonghi."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale cantante Alberto Lupo interpretò il celebre brano Parole parole?",
+    "choices": [
+      "Mina",
+      "Ornella Vanoni",
+      "Milva"
+    ],
+    "answer": 0,
+    "explain": "Alberto Lupo recita le parti parlate del celebre duetto con Mina."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Per quale film Vittorio Gassman vinse il premio come miglior attore al Festival di Cannes del 1975?",
+    "choices": [
+      "C'eravamo tanto amati",
+      "Profumo di donna",
+      "La famiglia"
+    ],
+    "answer": 1,
+    "explain": "Gassman fu premiato a Cannes per la sua interpretazione in Profumo di donna."
+  },
+  {
+    "category": "spettacolo",
+    "question": "A quale attrice è stata intitolata nel 2013 la scuola di recitazione del Teatro Stabile di Genova?",
+    "choices": [
+      "Lina Volonghi",
+      "Elsa Albani",
+      "Mariangela Melato"
+    ],
+    "answer": 2,
+    "explain": "La scuola di recitazione è intitolata a Mariangela Melato."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale attore Elsa Albani condivise la vita privata e una lunga carriera teatrale?",
+    "choices": [
+      "Ferruccio De Ceresa",
+      "Alberto Lionello",
+      "Romolo Valli"
+    ],
+    "answer": 0,
+    "explain": "Elsa Albani e Ferruccio De Ceresa furono compagni nella vita e nel teatro."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista diresse Vittorio Gassman nel film C'eravamo tanto amati?",
+    "choices": [
+      "Dino Risi",
+      "Ettore Scola",
+      "Luigi Comencini"
+    ],
+    "answer": 1,
+    "explain": "Ettore Scola diresse il film del 1974, in cui Gassman interpreta Gianni."
   }
 );

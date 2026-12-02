@@ -136,5 +136,115 @@ window.QUIZ_QUESTIONS.push(
     ],
     "answer": 2,
     "explain": "Olivier Dahan diresse Grace di Monaco, con Nicole Kidman."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Qual era il vero cognome dell'attore genovese Alberto Lupo?",
+    "choices": [
+      "Bianchi",
+      "Lombardi",
+      "Zoboli"
+    ],
+    "answer": 2,
+    "explain": "Alberto Lupo era il nome d'arte di Alberto Zoboli."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale località della Riviera ligure nacque l'attrice Lisa Gastoni?",
+    "choices": [
+      "Alassio",
+      "Bordighera",
+      "Varazze"
+    ],
+    "answer": 0,
+    "explain": "Lisa Gastoni nacque ad Alassio nel 1935."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale film diretto dallo stesso Vittorio Gassman nel 1972 recitarono insieme Gassman e Paolo Villaggio?",
+    "choices": [
+      "L'alibi",
+      "Senza famiglia, nullatenenti cercano affetto",
+      "Il divorzio"
+    ],
+    "answer": 1,
+    "explain": "Nel film del 1972 Gassman dirige e recita insieme a Paolo Villaggio."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Qual era il vero cognome dell'attrice genovese Elsa Albani?",
+    "choices": [
+      "Parodi",
+      "Costa",
+      "Lapini"
+    ],
+    "answer": 2,
+    "explain": "Elsa Albani era il nome d'arte di Elsa Lapini."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale film americano del 1996 recitò Vittorio Gassman sotto la direzione di Barry Levinson?",
+    "choices": [
+      "Sleepers",
+      "Casinò",
+      "Philadelphia"
+    ],
+    "answer": 0,
+    "explain": "Gassman interpreta King Benny in Sleepers."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Per quale film di Ettore Scola Eros Pagni ottenne il Nastro d'argento come miglior attore non protagonista?",
+    "choices": [
+      "La terrazza",
+      "La cena",
+      "La famiglia"
+    ],
+    "answer": 1,
+    "explain": "Pagni ricevette il riconoscimento per La cena, diretto da Ettore Scola."
+  },
+  {
+    "category": "spettacolo",
+    "question": "In quale anno Vittorio Gassman ricevette il Leone d'oro alla carriera?",
+    "choices": [
+      "1986",
+      "1991",
+      "1996"
+    ],
+    "answer": 2,
+    "explain": "Il Leone d'oro alla carriera gli fu assegnato a Venezia nel 1996."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale personaggio del film di fantascienza Il pianeta proibito venne doppiato in italiano da Alberto Lupo?",
+    "choices": [
+      "Il robot Robby",
+      "Il comandante Adams",
+      "Il dottor Morbius"
+    ],
+    "answer": 0,
+    "explain": "Alberto Lupo prestò la voce italiana al robot Robby."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Con quale spettacolo di Bertolt Brecht esordì a teatro Tullio Solenghi nel 1970?",
+    "choices": [
+      "L'opera da tre soldi",
+      "Madre Coraggio e i suoi figli",
+      "Vita di Galileo"
+    ],
+    "answer": 1,
+    "explain": "Solenghi esordì in Madre Coraggio e i suoi figli al Teatro Stabile di Genova."
+  },
+  {
+    "category": "spettacolo",
+    "question": "Quale regista diresse Lisa Gastoni nel film Grazie, zia del 1968?",
+    "choices": [
+      "Marco Bellocchio",
+      "Elio Petri",
+      "Salvatore Samperi"
+    ],
+    "answer": 2,
+    "explain": "Grazie, zia è il film d'esordio alla regia di Salvatore Samperi."
   }
 );
