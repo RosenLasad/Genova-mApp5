@@ -443,5 +443,555 @@ window.QUIZ_QUESTIONS.push(
   ],
   "answer": 1,
   "explain": "L’espansione stabile sulle colline oltre le mura cinquecentesche si sviluppò soprattutto nel XIX secolo."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova il quartiere di Quezzi?",
+  "choices": [
+    "Media Val Bisagno",
+    "Bassa Val Bisagno",
+    "Levante"
+  ],
+  "answer": 1,
+  "explain": "Quezzi appartiene al Municipio III Bassa Val Bisagno."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste località appartiene al Municipio VII Ponente?",
+  "choices": [
+    "Campi",
+    "Calcinara",
+    "Crevari"
+  ],
+  "answer": 2,
+  "explain": "Crevari si trova sulle alture di Voltri, nel Municipio Ponente."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova il quartiere di San Teodoro?",
+  "choices": [
+    "Centro Ovest",
+    "Centro Est",
+    "Medio Ponente"
+  ],
+  "answer": 0,
+  "explain": "San Teodoro appartiene al Municipio II Centro Ovest."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri appartiene al Municipio VIII Medio Levante?",
+  "choices": [
+    "Carignano",
+    "San Martino",
+    "Borgoratti"
+  ],
+  "answer": 1,
+  "explain": "San Martino appartiene al Medio Levante."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova Sant'Eusebio?",
+  "choices": [
+    "Levante",
+    "Bassa Val Bisagno",
+    "Media Val Bisagno"
+  ],
+  "answer": 2,
+  "explain": "Sant'Eusebio appartiene al Municipio IV Media Val Bisagno."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri appartiene al Municipio I Centro Est?",
+  "choices": [
+    "Oregina",
+    "Marassi",
+    "Belvedere"
+  ],
+  "answer": 0,
+  "explain": "Oregina appartiene al Centro Est."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova Apparizione?",
+  "choices": [
+    "Medio Levante",
+    "Levante",
+    "Media Val Bisagno"
+  ],
+  "answer": 1,
+  "explain": "Apparizione appartiene al Municipio IX Levante."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste località appartiene al Municipio VI Medio Ponente?",
+  "choices": [
+    "Multedo",
+    "Palmaro",
+    "Calcinara"
+  ],
+  "answer": 2,
+  "explain": "Calcinara appartiene all'area di Sestri Ponente."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste località si trova più a nord lungo la Val Polcevera?",
+  "choices": [
+    "Pontedecimo",
+    "Certosa",
+    "Rivarolo"
+  ],
+  "answer": 0,
+  "explain": "Pontedecimo si trova a monte di Certosa e Rivarolo."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova Begato?",
+  "choices": [
+    "Centro Ovest",
+    "Val Polcevera",
+    "Media Val Bisagno"
+  ],
+  "answer": 1,
+  "explain": "Begato appartiene al Municipio V Val Polcevera."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte rappresenta il punto più elevato del territorio comunale di Genova?",
+  "choices": [
+    "Monte Fasce",
+    "Monte Reixa",
+    "Monte Figogna"
+  ],
+  "answer": 1,
+  "explain": "Il territorio comunale raggiunge la massima quota sul Monte Reixa."
+},
+  {
+  "category": "geografia",
+  "question": "Quale altitudine raggiunge approssimativamente il Monte Fasce?",
+  "choices": [
+    "432 metri",
+    "632 metri",
+    "832 metri"
+  ],
+  "answer": 2,
+  "explain": "Il Monte Fasce raggiunge circa 832 metri."
+},
+  {
+  "category": "geografia",
+  "question": "Quale vallata si sviluppa alle spalle di Voltri, in direzione della località di Fabbriche?",
+  "choices": [
+    "Val Cerusa",
+    "Val Varenna",
+    "Val Geirato"
+  ],
+  "answer": 0,
+  "explain": "Fabbriche si trova nella valle del torrente Cerusa."
+},
+  {
+  "category": "geografia",
+  "question": "Quale valico appenninico si trova tra Mignanego e Busalla?",
+  "choices": [
+    "Passo del Faiallo",
+    "Passo dei Giovi",
+    "Passo del Turchino"
+  ],
+  "answer": 1,
+  "explain": "Il Passo dei Giovi collega la Val Polcevera alla Valle Scrivia."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte del Levante genovese si trova lungo il percorso che da Quinto sale verso il Monte Fasce?",
+  "choices": [
+    "Monte Gazzo",
+    "Monte Diamante",
+    "Monte Moro"
+  ],
+  "answer": 2,
+  "explain": "Il Monte Moro si trova sulle alture del Levante genovese."
+},
+  {
+  "category": "geografia",
+  "question": "Quale collina, situata sopra Cornigliano, è conosciuta anche per la produzione di vino?",
+  "choices": [
+    "Coronata",
+    "Carignano",
+    "Castelletto"
+  ],
+  "answer": 0,
+  "explain": "Coronata è nota per la tradizione vitivinicola."
+},
+  {
+  "category": "geografia",
+  "question": "Quale altitudine raggiunge approssimativamente Punta Martin?",
+  "choices": [
+    "800 metri",
+    "1.000 metri",
+    "1.200 metri"
+  ],
+  "answer": 1,
+  "explain": "Punta Martin raggiunge circa mille metri di quota."
+},
+  {
+  "category": "geografia",
+  "question": "Quale vallata minore si sviluppa nell'entroterra di Sestri Ponente, verso Borzoli e le alture circostanti?",
+  "choices": [
+    "Val Nervi",
+    "Val Cerusa",
+    "Valle del Chiaravagna"
+  ],
+  "answer": 2,
+  "explain": "Il Chiaravagna attraversa l'entroterra di Sestri Ponente."
+},
+  {
+  "category": "geografia",
+  "question": "Quale valico collega l'alta Val Polcevera con il territorio di Voltaggio?",
+  "choices": [
+    "Passo della Bocchetta",
+    "Passo del Bracco",
+    "Colle di Creto"
+  ],
+  "answer": 0,
+  "explain": "La Bocchetta collega l'area genovese al versante di Voltaggio."
+},
+  {
+  "category": "geografia",
+  "question": "Quale altura si trova lungo il crinale che separa la Val Bisagno dalla valle di Sturla ed è caratterizzata dalla presenza di un forte?",
+  "choices": [
+    "Monte Gazzo",
+    "Monte Ratti",
+    "Monte Reixa"
+  ],
+  "answer": 1,
+  "explain": "Il Monte Ratti ospita l'omonima fortificazione."
+},
+  {
+  "category": "geografia",
+  "question": "Nei pressi di quale valico appenninico nasce il torrente Bisagno?",
+  "choices": [
+    "Passo dei Giovi",
+    "Passo della Scoffera",
+    "Passo del Turchino"
+  ],
+  "answer": 1,
+  "explain": "Il Bisagno nasce nell'area del Passo della Scoffera."
+},
+  {
+  "category": "geografia",
+  "question": "Dalla confluenza di quali torrenti nasce il Polcevera?",
+  "choices": [
+    "Geirato e Fereggiano",
+    "Cerusa e Leira",
+    "Verde e Riccò"
+  ],
+  "answer": 2,
+  "explain": "Il Polcevera nasce dall'unione del Verde e del Riccò."
+},
+  {
+  "category": "geografia",
+  "question": "Quale affluente del Bisagno attraversa i quartieri di Quezzi e Marassi?",
+  "choices": [
+    "Fereggiano",
+    "Torbella",
+    "Chiaravagna"
+  ],
+  "answer": 0,
+  "explain": "Il Fereggiano attraversa Quezzi e Marassi prima di confluire nel Bisagno."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere genovese sfociano i torrenti Leira e Cerusa?",
+  "choices": [
+    "Prà",
+    "Voltri",
+    "Pegli"
+  ],
+  "answer": 1,
+  "explain": "Entrambi i torrenti raggiungono il mare a Voltri."
+},
+  {
+  "category": "geografia",
+  "question": "Presso quale località del Levante genovese termina la passeggiata Anita Garibaldi?",
+  "choices": [
+    "Priaruggia",
+    "Vernazzola",
+    "Capolungo"
+  ],
+  "answer": 2,
+  "explain": "La passeggiata termina a Capolungo, a levante di Nervi."
+},
+  {
+  "category": "geografia",
+  "question": "In quale località genovese confluiscono i due torrenti che danno origine al Polcevera?",
+  "choices": [
+    "Pontedecimo",
+    "Bolzaneto",
+    "Rivarolo"
+  ],
+  "answer": 0,
+  "explain": "Verde e Riccò si uniscono a Pontedecimo."
+},
+  {
+  "category": "geografia",
+  "question": "Quale promontorio costiero si trova tra Boccadasse e Vernazzola?",
+  "choices": [
+    "Punta Vagno",
+    "Capo Santa Chiara",
+    "Punta Martin"
+  ],
+  "answer": 1,
+  "explain": "Capo Santa Chiara separa i due borghi costieri."
+},
+  {
+  "category": "geografia",
+  "question": "Di quale torrente è affluente il Geirato?",
+  "choices": [
+    "Polcevera",
+    "Varenna",
+    "Bisagno"
+  ],
+  "answer": 2,
+  "explain": "Il Geirato confluisce nel Bisagno nella zona di Molassana."
+},
+  {
+  "category": "geografia",
+  "question": "Quale spiaggia si incontra procedendo da Boccadasse verso Sturla?",
+  "choices": [
+    "Vernazzola",
+    "Capolungo",
+    "Priaruggia"
+  ],
+  "answer": 0,
+  "explain": "Vernazzola si trova a levante di Boccadasse."
+},
+  {
+  "category": "geografia",
+  "question": "Quale torrente confluisce nel Polcevera nei pressi di Bolzaneto?",
+  "choices": [
+    "Lentro",
+    "Secca",
+    "Cerusa"
+  ],
+  "answer": 1,
+  "explain": "Il Secca è un affluente del Polcevera nella zona di Bolzaneto."
+},
+  {
+  "category": "geografia",
+  "question": "Quale parco storico di Pegli ospita una celebre collezione di camelie secolari?",
+  "choices": [
+    "Villa Doria",
+    "Villa Durazzo Pallavicini",
+    "Villa Rossi Martini"
+  ],
+  "answer": 1,
+  "explain": "Il parco Pallavicini conserva una storica collezione di camelie."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Imperiale Scassi?",
+  "choices": [
+    "San Fruttuoso",
+    "Albaro",
+    "Sampierdarena"
+  ],
+  "answer": 2,
+  "explain": "Villa Imperiale Scassi si trova a Sampierdarena."
+},
+  {
+  "category": "geografia",
+  "question": "Tra quali vallate si estende il Parco delle Mura?",
+  "choices": [
+    "Val Bisagno e Val Polcevera",
+    "Val Varenna e Val Cerusa",
+    "Val Sturla e Val Nervi"
+  ],
+  "answer": 0,
+  "explain": "Il parco occupa le alture tra le due principali vallate genovesi."
+},
+  {
+  "category": "geografia",
+  "question": "In quale strada si trova l'Orto Botanico dell'Università di Genova?",
+  "choices": [
+    "Corso Firenze",
+    "Corso Dogali",
+    "Corso Italia"
+  ],
+  "answer": 1,
+  "explain": "L'Orto Botanico universitario è situato in Corso Dogali."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere genovese si trova il Parco del Basilico?",
+  "choices": [
+    "Pegli",
+    "Voltri",
+    "Prà"
+  ],
+  "answer": 2,
+  "explain": "Il Parco del Basilico valorizza la tradizione agricola di Prà."
+},
+  {
+  "category": "geografia",
+  "question": "Quale parco naturale dell'entroterra genovese comprende il lago artificiale del Brugneto?",
+  "choices": [
+    "Parco dell'Antola",
+    "Parco del Beigua",
+    "Parco di Portofino"
+  ],
+  "answer": 0,
+  "explain": "Il lago del Brugneto si trova nel territorio del Parco dell'Antola."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Imperiale Cattaneo, nella zona di Terralba?",
+  "choices": [
+    "Marassi",
+    "San Fruttuoso",
+    "San Teodoro"
+  ],
+  "answer": 1,
+  "explain": "Villa Imperiale Cattaneo si trova a San Fruttuoso."
+},
+  {
+  "category": "geografia",
+  "question": "Quale stile paesaggistico caratterizza il parco di Villa Rossi Martini?",
+  "choices": [
+    "Giardino alla francese",
+    "Giardino giapponese",
+    "Giardino all'inglese"
+  ],
+  "answer": 2,
+  "explain": "Il parco presenta un impianto paesaggistico all'inglese."
+},
+  {
+  "category": "geografia",
+  "question": "Quale organizzazione internazionale ha riconosciuto il comprensorio del Beigua come geoparco mondiale?",
+  "choices": [
+    "UNESCO",
+    "WWF",
+    "FAO"
+  ],
+  "answer": 0,
+  "explain": "Il Beigua fa parte della rete dei geoparchi mondiali UNESCO."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste ville fa parte del complesso dei Parchi di Nervi?",
+  "choices": [
+    "Villa Gruber",
+    "Villa Gropallo",
+    "Villa Scassi"
+  ],
+  "answer": 1,
+  "explain": "Villa Gropallo è una delle ville del complesso dei Parchi di Nervi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte rappresenta la vetta più elevata della Liguria?",
+  "choices": [
+    "Monte Beigua",
+    "Monte Saccarello",
+    "Monte Maggiorasca"
+  ],
+  "answer": 1,
+  "explain": "Il Monte Saccarello è la cima più elevata della Liguria."
+},
+  {
+  "category": "geografia",
+  "question": "Quale valico segna convenzionalmente il confine tra le Alpi e gli Appennini?",
+  "choices": [
+    "Passo del Turchino",
+    "Colle di Nava",
+    "Colle di Cadibona"
+  ],
+  "answer": 2,
+  "explain": "Il Colle di Cadibona è il limite convenzionale tra le due catene montuose."
+},
+  {
+  "category": "geografia",
+  "question": "Qual è l'isola più estesa della Liguria?",
+  "choices": [
+    "Palmaria",
+    "Gallinara",
+    "Bergeggi"
+  ],
+  "answer": 0,
+  "explain": "Palmaria è la maggiore isola ligure per superficie."
+},
+  {
+  "category": "geografia",
+  "question": "Quale fiume sfocia in mare tra Chiavari e Lavagna?",
+  "choices": [
+    "Vara",
+    "Entella",
+    "Centa"
+  ],
+  "answer": 1,
+  "explain": "L'Entella raggiunge il mare tra Chiavari e Lavagna."
+},
+  {
+  "category": "geografia",
+  "question": "Quale località delle Cinque Terre sorge su un promontorio elevato, senza un accesso diretto al mare dal centro abitato?",
+  "choices": [
+    "Monterosso",
+    "Riomaggiore",
+    "Corniglia"
+  ],
+  "answer": 2,
+  "explain": "Corniglia sorge su un promontorio sopraelevato rispetto al mare."
+},
+  {
+  "category": "geografia",
+  "question": "Quale fiume attraversa Ventimiglia prima di sfociare nel Mar Ligure?",
+  "choices": [
+    "Roia",
+    "Magra",
+    "Argentina"
+  ],
+  "answer": 0,
+  "explain": "Il Roia attraversa Ventimiglia e sfocia nel Mar Ligure."
+},
+  {
+  "category": "geografia",
+  "question": "In quale località ligure si trova la celebre Baia del Silenzio?",
+  "choices": [
+    "Noli",
+    "Sestri Levante",
+    "Lerici"
+  ],
+  "answer": 1,
+  "explain": "La Baia del Silenzio si trova a Sestri Levante."
+},
+  {
+  "category": "geografia",
+  "question": "Quale valle dell'entroterra del Tigullio è particolarmente conosciuta per i giacimenti di ardesia?",
+  "choices": [
+    "Val Nervia",
+    "Val d'Aveto",
+    "Val Fontanabuona"
+  ],
+  "answer": 2,
+  "explain": "La Val Fontanabuona è storicamente nota per l'estrazione dell'ardesia."
+},
+  {
+  "category": "geografia",
+  "question": "In quale golfo si affaccia Camogli?",
+  "choices": [
+    "Golfo Paradiso",
+    "Golfo dei Poeti",
+    "Golfo del Tigullio"
+  ],
+  "answer": 0,
+  "explain": "Camogli si affaccia sul Golfo Paradiso, a ponente del promontorio di Portofino."
+},
+  {
+  "category": "geografia",
+  "question": "Quale fiume attraversa la più importante pianura alluvionale del Ponente ligure, presso Albenga?",
+  "choices": [
+    "Impero",
+    "Centa",
+    "Letimbro"
+  ],
+  "answer": 1,
+  "explain": "Il Centa attraversa la piana di Albenga."
 }
 );

@@ -443,5 +443,555 @@ window.QUIZ_QUESTIONS.push(
   ],
   "answer": 1,
   "explain": "Piazza della Vittoria assunse gran parte del suo assetto monumentale negli anni Trenta."
+},
+  {
+  "category": "geografia",
+  "question": "In quanti municipi è suddiviso il Comune di Genova?",
+  "choices": [
+    "9",
+    "12",
+    "15"
+  ],
+  "answer": 0,
+  "explain": "Il territorio comunale è suddiviso in nove municipi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri si trova più a ponente?",
+  "choices": [
+    "Sampierdarena",
+    "Voltri",
+    "Cornigliano"
+  ],
+  "answer": 1,
+  "explain": "Voltri si trova all'estremità occidentale della città."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri appartiene alla Val Polcevera?",
+  "choices": [
+    "Marassi",
+    "Molassana",
+    "Bolzaneto"
+  ],
+  "answer": 2,
+  "explain": "Bolzaneto sorge nella Val Polcevera."
+},
+  {
+  "category": "geografia",
+  "question": "Quale quartiere si trova tra Sestri Ponente e Prà lungo la costa?",
+  "choices": [
+    "Pegli",
+    "Cornigliano",
+    "Voltri"
+  ],
+  "answer": 0,
+  "explain": "Pegli si trova a ponente di Sestri e a levante di Prà."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri si trova più a levante?",
+  "choices": [
+    "Albaro",
+    "Nervi",
+    "Foce"
+  ],
+  "answer": 1,
+  "explain": "Nervi è il più orientale dei tre quartieri."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri appartiene alla Val Bisagno?",
+  "choices": [
+    "Certosa",
+    "Rivarolo",
+    "Molassana"
+  ],
+  "answer": 2,
+  "explain": "Molassana si trova nella media Val Bisagno."
+},
+  {
+  "category": "geografia",
+  "question": "In quale municipio si trova Sampierdarena?",
+  "choices": [
+    "Centro Ovest",
+    "Centro Est",
+    "Medio Ponente"
+  ],
+  "answer": 0,
+  "explain": "Sampierdarena appartiene al Municipio II Centro Ovest."
+},
+  {
+  "category": "geografia",
+  "question": "Quale quartiere costiero si trova tra Cornigliano e Pegli?",
+  "choices": [
+    "Prà",
+    "Sestri Ponente",
+    "Sampierdarena"
+  ],
+  "answer": 1,
+  "explain": "Sestri Ponente si trova a ovest di Cornigliano e a est di Pegli."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di questi quartieri si trova nell'entroterra del Levante genovese?",
+  "choices": [
+    "Oregina",
+    "Belvedere",
+    "Bavari"
+  ],
+  "answer": 2,
+  "explain": "Bavari sorge sulle alture orientali di Genova."
+},
+  {
+  "category": "geografia",
+  "question": "Quale quartiere si trova tra Quarto e Nervi lungo la costa?",
+  "choices": [
+    "Quinto",
+    "Sturla",
+    "Albaro"
+  ],
+  "answer": 0,
+  "explain": "Quinto si trova tra Quarto e Nervi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale catena montuosa si estende alle spalle della città di Genova?",
+  "choices": [
+    "Appennino Ligure",
+    "Dolomiti",
+    "Alpi Cozie"
+  ],
+  "answer": 0,
+  "explain": "L'Appennino Ligure delimita il territorio genovese verso l'entroterra."
+},
+  {
+  "category": "geografia",
+  "question": "Su quale monte sorge il Santuario di Nostra Signora della Guardia?",
+  "choices": [
+    "Monte Fasce",
+    "Monte Figogna",
+    "Monte Moro"
+  ],
+  "answer": 1,
+  "explain": "Il santuario sorge sulla sommità del Monte Figogna."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte, caratterizzato dalla presenza di numerose antenne, domina il Levante genovese?",
+  "choices": [
+    "Monte Gazzo",
+    "Monte Reixa",
+    "Monte Fasce"
+  ],
+  "answer": 2,
+  "explain": "Il Monte Fasce è riconoscibile per gli impianti di telecomunicazione."
+},
+  {
+  "category": "geografia",
+  "question": "Quale delle due principali vallate genovesi si trova a ponente del centro storico?",
+  "choices": [
+    "Val Polcevera",
+    "Val Bisagno",
+    "Val Fontanabuona"
+  ],
+  "answer": 0,
+  "explain": "La Val Polcevera si sviluppa a occidente del centro storico."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte sovrasta il quartiere di Sestri Ponente?",
+  "choices": [
+    "Monte Ratti",
+    "Monte Gazzo",
+    "Monte Alpesisa"
+  ],
+  "answer": 1,
+  "explain": "Il Monte Gazzo domina Sestri Ponente."
+},
+  {
+  "category": "geografia",
+  "question": "Quale celebre valico appenninico è attraversato dalla classica corsa ciclistica Milano-Sanremo?",
+  "choices": [
+    "Passo del Bracco",
+    "Passo della Cisa",
+    "Passo del Turchino"
+  ],
+  "answer": 2,
+  "explain": "Il Turchino è uno dei valichi tradizionali della Milano-Sanremo."
+},
+  {
+  "category": "geografia",
+  "question": "Quale altura panoramica genovese è raggiungibile mediante la funicolare della Zecca?",
+  "choices": [
+    "Righi",
+    "Monte Moro",
+    "Monte Figogna"
+  ],
+  "answer": 0,
+  "explain": "La funicolare Zecca-Righi collega il centro alle alture del Righi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale vallata si sviluppa nell'entroterra di Pegli?",
+  "choices": [
+    "Val Cerusa",
+    "Val Varenna",
+    "Val Geirato"
+  ],
+  "answer": 1,
+  "explain": "La Val Varenna risale verso San Carlo di Cese."
+},
+  {
+  "category": "geografia",
+  "question": "Quale monte del Ponente genovese è particolarmente riconoscibile per la sua cima rocciosa e appuntita?",
+  "choices": [
+    "Monte Fasce",
+    "Monte Gazzo",
+    "Punta Martin"
+  ],
+  "answer": 2,
+  "explain": "Punta Martin presenta una caratteristica cima rocciosa."
+},
+  {
+  "category": "geografia",
+  "question": "Su quale altura sorge l'omonimo Forte Diamante?",
+  "choices": [
+    "Monte Diamante",
+    "Monte Ratti",
+    "Monte Moro"
+  ],
+  "answer": 0,
+  "explain": "Il forte occupa la sommità del Monte Diamante."
+},
+  {
+  "category": "geografia",
+  "question": "Su quale mare si affaccia Genova?",
+  "choices": [
+    "Mar Ligure",
+    "Mar Ionio",
+    "Mar Adriatico"
+  ],
+  "answer": 0,
+  "explain": "Genova si affaccia sul Mar Ligure, nel Mediterraneo occidentale."
+},
+  {
+  "category": "geografia",
+  "question": "Quale torrente sfocia in mare nel quartiere della Foce?",
+  "choices": [
+    "Polcevera",
+    "Bisagno",
+    "Varenna"
+  ],
+  "answer": 1,
+  "explain": "Il Bisagno sfocia nel quartiere della Foce."
+},
+  {
+  "category": "geografia",
+  "question": "Quale torrente sfocia nell'area portuale tra Cornigliano e Sampierdarena?",
+  "choices": [
+    "Leira",
+    "Chiaravagna",
+    "Polcevera"
+  ],
+  "answer": 2,
+  "explain": "Il Polcevera separa le due aree urbane presso la foce."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere sfocia il torrente Chiaravagna?",
+  "choices": [
+    "Sestri Ponente",
+    "Voltri",
+    "Pegli"
+  ],
+  "answer": 0,
+  "explain": "Il Chiaravagna attraversa Sestri Ponente prima di raggiungere il mare."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova la spiaggia di Priaruggia?",
+  "choices": [
+    "Sturla",
+    "Quarto",
+    "Nervi"
+  ],
+  "answer": 1,
+  "explain": "Priaruggia si trova sul litorale di Quarto."
+},
+  {
+  "category": "geografia",
+  "question": "Quale torrente attraversa la valle alle spalle di Pegli e sfocia presso Multedo?",
+  "choices": [
+    "Cerusa",
+    "Geirato",
+    "Varenna"
+  ],
+  "answer": 2,
+  "explain": "Il Varenna attraversa l'omonima valle e raggiunge il mare presso Multedo."
+},
+  {
+  "category": "geografia",
+  "question": "Quale passeggiata genovese costeggia prevalentemente una scogliera rocciosa?",
+  "choices": [
+    "Passeggiata Anita Garibaldi",
+    "Corso Firenze",
+    "Corso Carbonara"
+  ],
+  "answer": 0,
+  "explain": "La passeggiata Anita Garibaldi si sviluppa lungo la scogliera di Nervi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale dei due maggiori torrenti genovesi possiede il bacino idrografico più esteso?",
+  "choices": [
+    "Bisagno",
+    "Polcevera",
+    "Hanno la stessa estensione"
+  ],
+  "answer": 1,
+  "explain": "Il bacino del Polcevera è più esteso di quello del Bisagno."
+},
+  {
+  "category": "geografia",
+  "question": "In quale zona del litorale genovese si trova la spiaggia di Vesima?",
+  "choices": [
+    "Centro",
+    "Levante",
+    "Ponente"
+  ],
+  "answer": 2,
+  "explain": "Vesima si trova all'estremità occidentale del comune."
+},
+  {
+  "category": "geografia",
+  "question": "Quale materiale naturale caratterizza molte delle spiagge genovesi?",
+  "choices": [
+    "Ciottoli",
+    "Sabbia corallina",
+    "Sabbia vulcanica nera"
+  ],
+  "answer": 0,
+  "explain": "Numerose spiagge genovesi sono caratterizzate da ciottoli."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Durazzo Pallavicini?",
+  "choices": [
+    "Pegli",
+    "Nervi",
+    "Voltri"
+  ],
+  "answer": 0,
+  "explain": "Il parco di Villa Durazzo Pallavicini si trova a Pegli."
+},
+  {
+  "category": "geografia",
+  "question": "Quale parco genovese si estende sulle alture lungo le antiche fortificazioni cittadine?",
+  "choices": [
+    "Parco dell'Acquasola",
+    "Parco delle Mura",
+    "Parco di Villa Croce"
+  ],
+  "answer": 1,
+  "explain": "Il Parco delle Mura comprende le alture lungo le fortificazioni genovesi."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Duchessa di Galliera?",
+  "choices": [
+    "Prà",
+    "Cornigliano",
+    "Voltri"
+  ],
+  "answer": 2,
+  "explain": "Il parco si estende sulle alture di Voltri."
+},
+  {
+  "category": "geografia",
+  "question": "Quale parco storico genovese si trova nei pressi di Piazza Corvetto?",
+  "choices": [
+    "Villetta Di Negro",
+    "Villa Rossi Martini",
+    "Villa Doria"
+  ],
+  "answer": 0,
+  "explain": "Villetta Di Negro si trova a ridosso di Piazza Corvetto."
+},
+  {
+  "category": "geografia",
+  "question": "Quali animali sono tradizionalmente ospitati nel parco di Villa Duchessa di Galliera?",
+  "choices": [
+    "Camosci",
+    "Daini",
+    "Stambecchi"
+  ],
+  "answer": 1,
+  "explain": "Il parco è noto anche per la presenza dei daini."
+},
+  {
+  "category": "geografia",
+  "question": "Quale collezione floreale caratterizza particolarmente i Parchi di Nervi?",
+  "choices": [
+    "Tulipani",
+    "Lavanda",
+    "Rose"
+  ],
+  "answer": 2,
+  "explain": "I Parchi di Nervi ospitano un importante roseto."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Rossi Martini?",
+  "choices": [
+    "Sestri Ponente",
+    "Quinto",
+    "Bolzaneto"
+  ],
+  "answer": 0,
+  "explain": "Villa Rossi Martini si trova a Sestri Ponente."
+},
+  {
+  "category": "geografia",
+  "question": "Quale grande parco naturale si estende nell'entroterra del Ponente genovese e del Savonese?",
+  "choices": [
+    "Parco dell'Aveto",
+    "Parco del Beigua",
+    "Parco di Montemarcello-Magra"
+  ],
+  "answer": 1,
+  "explain": "Il Parco del Beigua interessa territori genovesi e savonesi."
+},
+  {
+  "category": "geografia",
+  "question": "Quale grande parco cittadino si estende lungo la passeggiata Anita Garibaldi?",
+  "choices": [
+    "Parco dell'Acquasola",
+    "Parco del Peralto",
+    "Parchi di Nervi"
+  ],
+  "answer": 2,
+  "explain": "I Parchi di Nervi si trovano a monte della passeggiata sul mare."
+},
+  {
+  "category": "geografia",
+  "question": "In quale quartiere si trova il parco di Villa Croce?",
+  "choices": [
+    "Carignano",
+    "Albaro",
+    "Marassi"
+  ],
+  "answer": 0,
+  "explain": "Villa Croce si trova nel quartiere di Carignano."
+},
+  {
+  "category": "geografia",
+  "question": "Con quale Stato estero confina la Liguria?",
+  "choices": [
+    "Francia",
+    "Svizzera",
+    "Austria"
+  ],
+  "answer": 0,
+  "explain": "La Liguria confina a occidente con la Francia."
+},
+  {
+  "category": "geografia",
+  "question": "Quale città è il capoluogo territoriale più occidentale della Liguria?",
+  "choices": [
+    "Savona",
+    "Imperia",
+    "La Spezia"
+  ],
+  "answer": 1,
+  "explain": "Imperia è il capoluogo provinciale più occidentale della regione."
+},
+  {
+  "category": "geografia",
+  "question": "In quale provincia si trovano le Cinque Terre?",
+  "choices": [
+    "Imperia",
+    "Savona",
+    "La Spezia"
+  ],
+  "answer": 2,
+  "explain": "Le Cinque Terre si trovano nella provincia della Spezia."
+},
+  {
+  "category": "geografia",
+  "question": "Quale città ligure è conosciuta come la «Città dei Fiori»?",
+  "choices": [
+    "Sanremo",
+    "Rapallo",
+    "Albenga"
+  ],
+  "answer": 0,
+  "explain": "Sanremo è nota per la floricoltura e per il soprannome Città dei Fiori."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste regioni italiane non confina con la Liguria?",
+  "choices": [
+    "Piemonte",
+    "Lombardia",
+    "Toscana"
+  ],
+  "answer": 1,
+  "explain": "La Liguria confina con Piemonte, Emilia-Romagna e Toscana, non con la Lombardia."
+},
+  {
+  "category": "geografia",
+  "question": "Quale città ligure si trova presso il confine con la Francia?",
+  "choices": [
+    "Alassio",
+    "Bordighera",
+    "Ventimiglia"
+  ],
+  "answer": 2,
+  "explain": "Il territorio comunale di Ventimiglia arriva al confine francese."
+},
+  {
+  "category": "geografia",
+  "question": "Quale golfo ligure è conosciuto come «Golfo dei Poeti»?",
+  "choices": [
+    "Golfo della Spezia",
+    "Golfo del Tigullio",
+    "Golfo di Genova"
+  ],
+  "answer": 0,
+  "explain": "Il Golfo della Spezia è noto come Golfo dei Poeti."
+},
+  {
+  "category": "geografia",
+  "question": "Quale di queste località appartiene alle Cinque Terre?",
+  "choices": [
+    "Camogli",
+    "Vernazza",
+    "Portofino"
+  ],
+  "answer": 1,
+  "explain": "Vernazza è uno dei cinque borghi delle Cinque Terre."
+},
+  {
+  "category": "geografia",
+  "question": "Quale isola si trova di fronte alla costa di Albenga e Alassio?",
+  "choices": [
+    "Palmaria",
+    "Tino",
+    "Gallinara"
+  ],
+  "answer": 2,
+  "explain": "L'isola Gallinara si trova al largo della costa ingauna."
+},
+  {
+  "category": "geografia",
+  "question": "Quale delle due Riviere liguri si estende da Genova verso la Toscana?",
+  "choices": [
+    "Riviera di Levante",
+    "Riviera di Ponente",
+    "Riviera dei Fiori"
+  ],
+  "answer": 0,
+  "explain": "La Riviera di Levante si estende a est di Genova verso la Toscana."
 }
 );
