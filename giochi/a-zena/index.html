@@ -80,7 +80,7 @@
     }
     .danger { border-color:#6b3d3d !important; }
   </style>
-<link rel="stylesheet" href="style.css?v=20261203-compact-setup1">
+<link rel="stylesheet" href="style.css?v=20261203-pause2">
 </head>
 <body>
   <header class="top">
@@ -297,7 +297,7 @@
       </details>
 
       <div class="row questionActions">
-        <button id="btnBack" class="ghost" type="button">Torna alle categorie</button>
+        <button id="btnBack" class="ghost" type="button">Cambia domanda</button>
         <div class="questionActionsRight">
           <button id="btnPause" class="ghost pauseCta" type="button"><span aria-hidden="true">⏸</span> Pausa</button>
           <button id="btnNext" class="primary hidden" type="button">Continua</button>
@@ -379,19 +379,22 @@
   </div>
 
   <!-- OVERLAY: menu pausa -->
-  <div id="overlayPause" class="overlay hidden" role="dialog" aria-modal="true">
+  <div id="overlayPause" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
     <div class="modal pauseModal">
-      <h2>Menu partita</h2>
+      <div id="pauseActions" class="pauseView">
+      <h2 id="pauseTitle">Menu partita</h2>
       <p class="muted pauseLead">La partita è in pausa.</p>
       <div class="row">
         <button id="btnResume" class="primary" type="button">Riprendi</button>
         <button id="btnRestart" class="ghost" type="button">Ricomincia partita</button>
         <button id="btnToMain" class="ghost danger" type="button">Menu principale</button>
       </div>
-      <div id="confirmMain" class="hidden" style="margin-top:12px; border-top:1px solid #232735; padding-top:12px;">
+      </div>
+      <div id="confirmMain" class="pauseView" aria-hidden="true">
+        <h2 id="confirmMainTitle">Tornare al menu principale?</h2>
         <p class="muted"><b>Attenzione:</b> la partita in corso verrà chiusa.</p>
         <div class="row">
-          <button id="btnConfirmMainYes" class="primary" type="button">Sì, vai al Menu principale</button>
+          <button id="btnConfirmMainYes" class="primary" type="button">Sì, vai al menu principale</button>
           <button id="btnConfirmMainNo" class="ghost" type="button">No, resta qui</button>
         </div>
       </div>
@@ -435,6 +438,6 @@
   <script src="questions/level_3/dialetto-cultura_3.js"></script>
 
   <script>window.QUIZ_QUESTIONS = window.QUIZ_LEVELS[1];</script>
-  <script src="games.js?v=20261006-fullscreen1"></script>
+  <script src="games.js?v=20261203-pause2"></script>
 </body>
 </html>

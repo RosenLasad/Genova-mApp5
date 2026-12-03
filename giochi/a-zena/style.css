@@ -2920,12 +2920,12 @@ body.azena-home .mainCard{
   padding:20px;
 }
 
-#overlayPause .pauseModal > h2,
+#overlayPause .pauseView > h2,
 #overlayPause .pauseLead{
   text-align:center;
 }
 
-#overlayPause .pauseModal > h2{
+#overlayPause .pauseView > h2{
   margin-bottom:6px;
 }
 
@@ -3243,4 +3243,28 @@ body.azena-home .top .gameLogo{
   #screenMain .compactTimer{border-left:0;border-top:1px solid rgba(235,223,202,.13);padding:8px 0 0;}
   #screenMain .compactTimer .timerOptions{grid-template-columns:minmax(0,1fr) minmax(0,120px);align-items:center;}
   #screenMain .compactTimer .timerOptions label{text-align:left;}
+}
+
+/* Menu pausa: due viste nella stessa cella, senza espandere il pannello. */
+#overlayPause .pauseModal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+#overlayPause .pauseView {
+  grid-area: 1 / 1;
+  min-width: 0;
+  align-self: center;
+}
+#overlayPause #confirmMain,
+#overlayPause.is-confirming #pauseActions {
+  visibility: hidden;
+  pointer-events: none;
+}
+#overlayPause.is-confirming #confirmMain {
+  visibility: visible;
+  pointer-events: auto;
+}
+#overlayPause #confirmMain > p {
+  text-align: center;
+  margin: 0 0 16px;
 }

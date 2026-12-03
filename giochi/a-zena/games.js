@@ -304,6 +304,7 @@ const btnResume = $("#btnResume");
 const btnRestart = $("#btnRestart");
 const btnToMain = $("#btnToMain");
 const confirmMain = $("#confirmMain");
+const pauseActions = $("#pauseActions");
 const btnConfirmMainYes = $("#btnConfirmMainYes");
 const btnConfirmMainNo = $("#btnConfirmMainNo");
 
@@ -1352,12 +1353,19 @@ document.addEventListener("keydown", (event) => {
 });
 
 // Menu partita / pausa
+function setPauseConfirmation(visible) {
+  overlayPause.classList.toggle("is-confirming", visible);
+  pauseActions.setAttribute("aria-hidden", String(visible));
+  confirmMain.setAttribute("aria-hidden", String(!visible));
+  overlayPause.setAttribute("aria-labelledby", visible ? "confirmMainTitle" : "pauseTitle");
+}
+
 function openPauseMenu() {
   // Pausa solo se siamo dentro una partita.
   if (!game) return;
   closeSettingsPanel({ resume: false, restoreFocus: false });
   overlayPause.classList.remove("hidden");
-  confirmMain.classList.add("hidden");
+  setPauseConfirmation(false);
   pauseGame();
 }
 
@@ -1366,30 +1374,32 @@ btnPause?.addEventListener("click", openPauseMenu);
 
 btnResume.addEventListener("click", () => {
   overlayPause.classList.add("hidden");
-  confirmMain.classList.add("hidden");
+  setPauseConfirmation(false);
   // Se eravamo in domanda, riprende il timer
   resumeGame();
 });
 
 btnRestart.addEventListener("click", () => {
   overlayPause.classList.add("hidden");
-  confirmMain.classList.add("hidden");
+  setPauseConfirmation(false);
   restartSameMatch();
 });
 
 btnToMain.addEventListener("click", () => {
-  confirmMain.classList.remove("hidden");
+  setPauseConfirmation(true);
+  btnConfirmMainNo.focus({ preventScroll: true });
 });
 
 btnConfirmMainYes.addEventListener("click", () => {
   overlayPause.classList.add("hidden");
-  confirmMain.classList.add("hidden");
+  setPauseConfirmation(false);
   clearSave();
   showMainMenu();
 });
 
 btnConfirmMainNo.addEventListener("click", () => {
-  confirmMain.classList.add("hidden");
+  setPauseConfirmation(false);
+  btnToMain.focus({ preventScroll: true });
 });
 
 // Top reset (riavvia match con stesse impostazioni)
