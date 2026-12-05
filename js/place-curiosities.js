@@ -1,4 +1,4 @@
-/* Genova mApp - pannello Curiosita Premium per luoghi storici. */
+/* Genova mApp - Curiosita: Chiese per iscritti, altri luoghi Premium. */
 (function(){
   'use strict';
   if(window.GenovaPlaceCuriosities) return;
@@ -13,6 +13,16 @@
     ru:{button:'Интересные факты',title:'Интересные факты',close:'Закрыть',prev:'Предыдущая страница',next:'Следующая страница',premiumTitle:'Факты Premium',premiumMessage:'Интересные факты доступны в Genova mApp Premium. Перейдите на Premium, чтобы открыть истории, детали и дополнительные материалы об этом месте.'},
     zh:{button:'趣闻',title:'趣闻',close:'关闭',prev:'上一页',next:'下一页',premiumTitle:'Premium 趣闻',premiumMessage:'“趣闻”内容仅向 Genova mApp Premium 用户开放。升级到 Premium，即可查看这个地点的故事、细节和更多深度内容。'},
     lij:{button:'Curioxitæ',title:'Curioxitæ',close:'Særa',prev:'Pagina precedente',next:'Pagina seguente',premiumTitle:'Curioxitæ Premium',premiumMessage:'E Curioxitæ en disponibili con Genova mApp Premium. Passa a Premium pe descrovî stöie, detaggi e approfondimenti in sce sto pòsto.'}
+  };
+  var CHURCH_ACCESS={
+    it:{title:'Curiosità delle Chiese',message:'Accedi o crea un account gratuito per scoprire storie, dettagli e curiosità sulle chiese di Genova. Non serve un abbonamento.'},
+    en:{title:'Church curiosities',message:'Log in or create a free account to discover stories, details and curiosities about Genoa’s churches. No subscription is required.'},
+    es:{title:'Curiosidades de las iglesias',message:'Inicia sesión o crea una cuenta gratuita para descubrir historias, detalles y curiosidades de las iglesias de Génova. No necesitas una suscripción.'},
+    fr:{title:'Curiosités des églises',message:'Connectez-vous ou créez un compte gratuit pour découvrir les histoires, détails et curiosités des églises de Gênes. Aucun abonnement n’est nécessaire.'},
+    ar:{title:'معلومات عن الكنائس',message:'سجّل الدخول أو أنشئ حساباً مجانياً لاكتشاف قصص وتفاصيل ومعلومات عن كنائس جنوة. لا تحتاج إلى اشتراك.'},
+    ru:{title:'Интересные факты о церквях',message:'Войдите или создайте бесплатный аккаунт, чтобы узнать истории, детали и интересные факты о церквях Генуи. Подписка не требуется.'},
+    zh:{title:'教堂趣闻',message:'登录或创建免费账户，即可探索热那亚教堂的故事、细节和趣闻。无需订阅。'},
+    lij:{title:'Curioxitæ de cexe',message:'Intra ò crea un account gratis pe descrovî stöie, detaggi e curioxitæ de cexe de Zena. No serve un abonamento.'}
   };
   var PAGE_SIZE=5;
   var active={type:null,name:null,page:0};
@@ -41,6 +51,17 @@
     try{if(window.GenovaEntitlements&&typeof window.GenovaEntitlements.allows==='function')return window.GenovaEntitlements.allows('curiosities');if(window.GenovaEntitlements&&window.GenovaEntitlements.currentTier)return window.GenovaEntitlements.currentTier()==='premium';}catch(_e){}
     try{var s=window.GenovaAccount&&window.GenovaAccount.getState();if(s&&s.active)return true;}catch(_e2){}
     return window.isSubscribed===true;
+  }
+  function canAccess(type){
+    if(type!=='church')return isPremium();
+    try{
+      var entitlements=window.GenovaEntitlements;
+      if(entitlements&&typeof entitlements.allows==='function')return entitlements.allows('churchCuriosities');
+      var state=window.GenovaAccount&&window.GenovaAccount.getState();
+      if(state&&(state.user||state.active))return true;
+      if(window.GenovaAuth&&typeof window.GenovaAuth.getUser==='function'&&window.GenovaAuth.getUser())return true;
+    }catch(_e){}
+    return isPremium();
   }
   function splitItem(value){
     value=String(value||'');
@@ -103,11 +124,12 @@
   }
   function open(type,name){
     var d=dataFor(type,name);if(!d)return false;
-    if(!isPremium()){
-      var copy=tx();
+    if(!canAccess(type)){
+      var church=type==='church',copy=tx(),access=CHURCH_ACCESS[lang()]||CHURCH_ACCESS.it;
+      var message=church?access.message:copy.premiumMessage;
       if(window.GenovaAccessNotice&&window.GenovaAccessNotice.show){
-        window.GenovaAccessNotice.show({mode:'limit',title:copy.premiumTitle,message:copy.premiumMessage});
-      }else{window.alert(copy.premiumMessage);}
+        window.GenovaAccessNotice.show({mode:church?'login':'limit',title:church?access.title:copy.premiumTitle,message:message});
+      }else{window.alert(message);}
       return false;
     }
     active={type:type,name:name,page:0};
@@ -124,8 +146,11 @@
     open(b.getAttribute('data-place-type')||'',b.getAttribute('data-place-name')||'');
   },true);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('gm-curiosities-modal');if(m&&!m.hidden)close();}});
+  function refreshAccess(){window.setTimeout(function(){if(active.type&&!canAccess(active.type))close();},0);}
+  document.addEventListener('genova:auth-changed',refreshAccess);
+  document.addEventListener('genova:subscription-changed',refreshAccess);
   document.addEventListener('app:set-lang',function(){var m=document.getElementById('gm-curiosities-modal');if(m&&!m.hidden)window.setTimeout(renderOpen,0);});
   try{new MutationObserver(function(){var m=document.getElementById('gm-curiosities-modal');if(m&&!m.hidden)window.setTimeout(renderOpen,0);}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});}catch(_e3){}
 
-  window.GenovaPlaceCuriosities={has:has,open:open,close:close,buttonLabel:buttonLabel,isPremium:isPremium,dataFor:dataFor};
+  window.GenovaPlaceCuriosities={has:has,open:open,close:close,buttonLabel:buttonLabel,isPremium:isPremium,canAccess:canAccess,dataFor:dataFor};
 })();

@@ -4,6 +4,7 @@ html.access-notice-open{overflow:hidden!important}
   background:rgba(3,8,18,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)
 }
 #genova-access-notice[hidden]{display:none!important}
+.access-notice-progress[hidden]{display:none!important}
 .access-notice-dialog{
   position:relative;box-sizing:border-box;width:min(430px,calc(100vw - 24px));padding:25px 22px 21px;
   color:#eaf2fb;background:radial-gradient(circle at 88% 0,rgba(59,130,246,.16),transparent 38%),linear-gradient(155deg,#17243a,#0b1222 72%);

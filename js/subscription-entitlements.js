@@ -17,7 +17,8 @@
       customRoutes:0,
       miniDocPreviewSeconds:10,
       miniDocFull:false,
-      curiosities:false
+      curiosities:false,
+      churchCuriosities:false
     },
     free:{
       code:'free',
@@ -30,7 +31,8 @@
       customRoutes:1,
       miniDocPreviewSeconds:10,
       miniDocFull:false,
-      curiosities:false
+      curiosities:false,
+      churchCuriosities:true
     },
     premium:{
       code:'premium',
@@ -43,7 +45,8 @@
       customRoutes:null,
       miniDocPreviewSeconds:null,
       miniDocFull:true,
-      curiosities:true
+      curiosities:true,
+      churchCuriosities:true
     }
   };
 

@@ -1,0 +1,54 @@
+GENOVA mApp 1.6.2 — CURIOSITÀ DELLE CHIESE PER GLI ISCRITTI
+Aggiornamento del 5 dicembre 2026
+
+COMPORTAMENTO
+- Visitatore senza account: il bottone Curiosità mostra l'invito ad accedere
+  o creare un account gratuito. Non viene richiesto l'abbonamento.
+- Account gratuito: può aprire le Curiosità delle Chiese.
+- Account Premium, anche admin: mantiene l'accesso.
+- Account con Premium scaduto: mantiene l'accesso alle Curiosità delle Chiese
+  finché resta collegato con il proprio account.
+- Dopo il logout un eventuale pannello Curiosità aperto viene chiuso.
+- Le Curiosità dei Forti mantengono la regola Premium.
+
+È aggiornato anche il riepilogo dei vantaggi di Account gratuito e Premium,
+nelle otto lingue dell'app. L'invito alla registrazione usa i pulsanti esistenti
+“Crea account gratuito” e “Ho già un account”. È nascosta la barra dei limiti
+quando il messaggio richiede soltanto l'accesso con un account.
+
+PUBBLICAZIONE
+Estrarre lo ZIP e copiare il contenuto nella radice del progetto su GitHub,
+mantenendo i percorsi e sostituendo i file omonimi. Pubblicare normalmente.
+Le modifiche sono nei file dell'interfaccia: nessuna nuova funzione server,
+dipendenza o variabile di ambiente. Sono aggiornati i riferimenti alle risorse
+e la versione della cache dell'app.
+index.html e service-worker.js includono anche il precedente aggiornamento
+delle Statistiche Visitatori già applicato a questa cartella.
+
+FILE INCLUSI
+- index.html
+- service-worker.js
+- js/subscription-entitlements.js
+- js/place-curiosities.js
+- js/subscription-v2.js
+- chiese/chiese_curiosities.js
+- css/access-notice.css
+- chiese/LEGGIMI_Curiosita_iscritti.txt
+- tests/church-curiosities.test.mjs
+
+VERIFICHE
+node tests/church-curiosities.test.mjs
+Accessi visitatore, gratuito, Premium e scaduto; esclusività Premium dei Forti;
+logout; compatibilità con componenti precedenti; messaggi nelle otto lingue;
+contenuti reali delle Chiese; altri limiti dell'account gratuito invariati.
+
+node tests/church-curiosities.test.mjs --visual
+Aggiunge una prova in Chrome locale, con account fittizi: pannello Curiosità
+e invito alla registrazione a 320 pixel, senza debordamenti laterali.
+
+DOPO LA PUBBLICAZIONE
+1. Ricaricare l'app. Da visitatore aprire un punto Chiese dotato di Curiosità,
+   per esempio Cattedrale di San Lorenzo, e premere Curiosità.
+2. Controllare che sia proposta la creazione dell'account gratuito o l'accesso.
+3. Accedere con un account gratuito e riaprire Curiosità: il contenuto si apre.
+4. Controllare anche il riepilogo dei vantaggi dell'account.

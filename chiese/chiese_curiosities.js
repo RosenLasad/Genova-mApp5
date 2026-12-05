@@ -1,4 +1,4 @@
-/* Genova mApp - Curiosita Premium delle Chiese. Registro cumulativo. */
+/* Genova mApp - Curiosita delle Chiese per gli iscritti. Registro cumulativo. */
 (function(){
   'use strict';
   var root = window.GENOVA_PLACE_CURIOSITIES = window.GENOVA_PLACE_CURIOSITIES || {};
