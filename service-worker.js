@@ -1,5 +1,5 @@
 // service-worker.js
-const CACHE_NAME = "genova-mapp-2026-12-05-free-25fav-3routes-v1";
+const CACHE_NAME = "genova-mapp-2026-12-05-routes-centered-v1";
 const OFFLINE_URL = "/";
 
 self.addEventListener("install", event => {

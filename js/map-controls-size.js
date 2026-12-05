@@ -69,7 +69,10 @@
     // Keep the top beside its button. On low screens reserve a usable scrollable area.
     var minimumHeight=Math.min(140,Math.max(32,bottom-mapTop));
     var top=Math.ceil(Math.max(mapTop,Math.min(r.top,bottom-minimumHeight)));
-    var maxHeight=Math.max(32,Math.floor(bottom-top));
+    var routes=panel.id==='qt-cat-routes';
+    // Routes may grow with the user's lists. Let this menu use the space
+    // above and below its button; all other menus retain top alignment.
+    var maxHeight=Math.max(32,Math.floor(bottom-(routes?mapTop:top)));
     // Explicit inline geometry also wins over category-specific legacy CSS.
     style(panel,'position','fixed');style(panel,'transform','none');
     style(panel,'top','var(--gm-flyout-top,0px)');style(panel,'left','var(--gm-flyout-left,0px)');
@@ -80,6 +83,11 @@
     // Dedicated variables cannot be overwritten by the old dock-relative offsets.
     style(panel,'--gm-flyout-left','0px');style(panel,'--gm-flyout-top','0px');
     var origin=panel.getBoundingClientRect();
+    if(routes){
+      // Measure after applying width and maximum height: short/collapsed lists
+      // must be centred by their actual height, not by the available space.
+      top=Math.ceil(Math.max(mapTop,Math.min(r.top+r.height/2-origin.height/2,bottom-origin.height)));
+    }
     var left=Math.max(leftEdge,Math.min(rightEdge-origin.width,v.left+v.width-origin.width-6));
     style(panel,'--gm-flyout-left',(left-origin.left)+'px');
     style(panel,'--gm-flyout-top',(top-origin.top)+'px');

@@ -125,9 +125,11 @@
       window.GenovaMapControlsSize.positionPanel(panel,mainButton);
       return;
     }
-    var viewportHeight = window.innerHeight || document.documentElement.clientHeight || 700;
-    var topLimit = 8;
-    var bottomLimit = viewportHeight - 10;
+    var viewport = window.visualViewport;
+    var viewportTop = viewport ? viewport.offsetTop : 0;
+    var viewportHeight = viewport ? viewport.height : (window.innerHeight || document.documentElement.clientHeight || 700);
+    var topLimit = viewportTop + 8;
+    var bottomLimit = viewportTop + viewportHeight - 10;
     var header = document.querySelector('header');
     var bottomBar = document.getElementById('bottom-bar');
     try{
@@ -137,16 +139,18 @@
       }
       if(bottomBar){
         var bottomRect = bottomBar.getBoundingClientRect();
-        if(bottomRect.height && bottomRect.top > 0 && bottomRect.top < viewportHeight){
+        if(bottomRect.height && bottomRect.top > topLimit && bottomRect.top < bottomLimit){
           bottomLimit = Math.min(bottomLimit, bottomRect.top - 10);
         }
       }
     }catch(_e){}
-    var available = Math.max(180, bottomLimit - topLimit);
+    var available = Math.max(32, bottomLimit - topLimit);
     var maxHeight = Math.min(window.innerWidth <= 420 ? 460 : 520, available);
+    panel.style.setProperty('--qt-routes-max-height', Math.floor(maxHeight) + 'px');
+    var panelHeight = panel.getBoundingClientRect().height;
     var buttonRect = mainButton.getBoundingClientRect();
-    var desiredTop = buttonRect.top + (buttonRect.height / 2) - (maxHeight / 2);
-    desiredTop = Math.max(topLimit, Math.min(desiredTop, bottomLimit - maxHeight));
+    var desiredTop = buttonRect.top + (buttonRect.height / 2) - (panelHeight / 2);
+    desiredTop = Math.max(topLimit, Math.min(desiredTop, bottomLimit - panelHeight));
     var dock = document.getElementById('quick-toggles');
     var dockTop = dock ? dock.getBoundingClientRect().top : 0;
     panel.style.setProperty('--qt-routes-top', Math.round(desiredTop - dockTop) + 'px');
