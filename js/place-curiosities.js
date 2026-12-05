@@ -1,4 +1,4 @@
-/* Genova mApp - Curiosita: Chiese per iscritti, altri luoghi Premium. */
+/* Genova mApp - Curiosita: Chiese e Forti per iscritti, altri luoghi Premium. */
 (function(){
   'use strict';
   if(window.GenovaPlaceCuriosities) return;
@@ -23,6 +23,16 @@
     ru:{title:'Интересные факты о церквях',message:'Войдите или создайте бесплатный аккаунт, чтобы узнать истории, детали и интересные факты о церквях Генуи. Подписка не требуется.'},
     zh:{title:'教堂趣闻',message:'登录或创建免费账户，即可探索热那亚教堂的故事、细节和趣闻。无需订阅。'},
     lij:{title:'Curioxitæ de cexe',message:'Intra ò crea un account gratis pe descrovî stöie, detaggi e curioxitæ de cexe de Zena. No serve un abonamento.'}
+  };
+  var FORT_ACCESS={
+    it:{title:'Curiosità dei Forti',message:'Accedi o crea un account gratuito per scoprire storie, dettagli e curiosità sui forti di Genova. Non serve un abbonamento.'},
+    en:{title:'Fort curiosities',message:'Log in or create a free account to discover stories, details and curiosities about Genoa’s forts. No subscription is required.'},
+    es:{title:'Curiosidades de los fuertes',message:'Inicia sesión o crea una cuenta gratuita para descubrir historias, detalles y curiosidades de los fuertes de Génova. No necesitas una suscripción.'},
+    fr:{title:'Curiosités des forts',message:'Connectez-vous ou créez un compte gratuit pour découvrir les histoires, détails et curiosités des forts de Gênes. Aucun abonnement n’est nécessaire.'},
+    ar:{title:'معلومات عن الحصون',message:'سجّل الدخول أو أنشئ حساباً مجانياً لاكتشاف قصص وتفاصيل ومعلومات عن حصون جنوة. لا تحتاج إلى اشتراك.'},
+    ru:{title:'Интересные факты о фортах',message:'Войдите или создайте бесплатный аккаунт, чтобы узнать истории, детали и интересные факты о фортах Генуи. Подписка не требуется.'},
+    zh:{title:'堡垒趣闻',message:'登录或创建免费账户，即可探索热那亚堡垒的故事、细节和趣闻。无需订阅。'},
+    lij:{title:'Curioxitæ di fòrti',message:'Intra ò crea un account gratis pe descrovî stöie, detaggi e curioxitæ di fòrti de Zena. No serve un abonamento.'}
   };
   var PAGE_SIZE=5;
   var active={type:null,name:null,page:0};
@@ -53,10 +63,10 @@
     return window.isSubscribed===true;
   }
   function canAccess(type){
-    if(type!=='church')return isPremium();
+    if(type!=='church'&&type!=='fort')return isPremium();
     try{
       var entitlements=window.GenovaEntitlements;
-      if(entitlements&&typeof entitlements.allows==='function')return entitlements.allows('churchCuriosities');
+      if(entitlements&&typeof entitlements.allows==='function')return entitlements.allows(type==='church'?'churchCuriosities':'fortCuriosities');
       var state=window.GenovaAccount&&window.GenovaAccount.getState();
       if(state&&(state.user||state.active))return true;
       if(window.GenovaAuth&&typeof window.GenovaAuth.getUser==='function'&&window.GenovaAuth.getUser())return true;
@@ -125,10 +135,10 @@
   function open(type,name){
     var d=dataFor(type,name);if(!d)return false;
     if(!canAccess(type)){
-      var church=type==='church',copy=tx(),access=CHURCH_ACCESS[lang()]||CHURCH_ACCESS.it;
-      var message=church?access.message:copy.premiumMessage;
+      var registration=type==='church'||type==='fort',copy=tx(),group=type==='fort'?FORT_ACCESS:CHURCH_ACCESS;
+      var access=group[lang()]||group.it,message=registration?access.message:copy.premiumMessage;
       if(window.GenovaAccessNotice&&window.GenovaAccessNotice.show){
-        window.GenovaAccessNotice.show({mode:church?'login':'limit',title:church?access.title:copy.premiumTitle,message:message});
+        window.GenovaAccessNotice.show({mode:registration?'login':'limit',title:registration?access.title:copy.premiumTitle,message:message});
       }else{window.alert(message);}
       return false;
     }

@@ -1,4 +1,4 @@
-/* Genova mApp - Curiosita Premium dei Forti (pilota). */
+/* Genova mApp - Curiosita dei Forti per gli iscritti (pilota). */
 (function(){
   'use strict';
   var root = window.GENOVA_PLACE_CURIOSITIES = window.GENOVA_PLACE_CURIOSITIES || {};

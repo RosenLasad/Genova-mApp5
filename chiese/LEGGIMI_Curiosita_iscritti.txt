@@ -1,5 +1,6 @@
 GENOVA mApp 1.6.2 — CURIOSITÀ DELLE CHIESE PER GLI ISCRITTI
 Aggiornamento del 5 dicembre 2026
+Esteso anche ai Forti: vedere forti/LEGGIMI_Curiosita_iscritti.txt.
 
 COMPORTAMENTO
 - Visitatore senza account: il bottone Curiosità mostra l'invito ad accedere
@@ -9,7 +10,7 @@ COMPORTAMENTO
 - Account con Premium scaduto: mantiene l'accesso alle Curiosità delle Chiese
   finché resta collegato con il proprio account.
 - Dopo il logout un eventuale pannello Curiosità aperto viene chiuso.
-- Le Curiosità dei Forti mantengono la regola Premium.
+- Anche le Curiosità dei Forti sono accessibili con account gratuito.
 
 È aggiornato anche il riepilogo dei vantaggi di Account gratuito e Premium,
 nelle otto lingue dell'app. L'invito alla registrazione usa i pulsanti esistenti
@@ -32,13 +33,15 @@ FILE INCLUSI
 - js/place-curiosities.js
 - js/subscription-v2.js
 - chiese/chiese_curiosities.js
+- forti/forti_curiosities.js
 - css/access-notice.css
 - chiese/LEGGIMI_Curiosita_iscritti.txt
+- forti/LEGGIMI_Curiosita_iscritti.txt
 - tests/church-curiosities.test.mjs
 
 VERIFICHE
 node tests/church-curiosities.test.mjs
-Accessi visitatore, gratuito, Premium e scaduto; esclusività Premium dei Forti;
+Accessi visitatore, gratuito, Premium e scaduto per Chiese e Forti;
 logout; compatibilità con componenti precedenti; messaggi nelle otto lingue;
 contenuti reali delle Chiese; altri limiti dell'account gratuito invariati.
 

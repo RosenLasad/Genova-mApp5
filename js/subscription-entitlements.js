@@ -18,7 +18,8 @@
       miniDocPreviewSeconds:10,
       miniDocFull:false,
       curiosities:false,
-      churchCuriosities:false
+      churchCuriosities:false,
+      fortCuriosities:false
     },
     free:{
       code:'free',
@@ -32,7 +33,8 @@
       miniDocPreviewSeconds:10,
       miniDocFull:false,
       curiosities:false,
-      churchCuriosities:true
+      churchCuriosities:true,
+      fortCuriosities:true
     },
     premium:{
       code:'premium',
@@ -46,7 +48,8 @@
       miniDocPreviewSeconds:null,
       miniDocFull:true,
       curiosities:true,
-      churchCuriosities:true
+      churchCuriosities:true,
+      fortCuriosities:true
     }
   };
 

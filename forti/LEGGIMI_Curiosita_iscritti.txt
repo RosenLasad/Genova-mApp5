@@ -1,0 +1,45 @@
+GENOVA mApp 1.6.2 — CURIOSITÀ DI CHIESE E FORTI PER GLI ISCRITTI
+Aggiornamento del 5 dicembre 2026
+
+Le Curiosità di Chiese e Forti sono ora disponibili anche con account gratuito.
+Chi non ha effettuato l'accesso vede l'invito a creare un account gratuito o
+ad accedere. Non viene richiesto Premium per queste due categorie.
+Un account con abbonamento scaduto mantiene l'accesso. Il logout chiude il
+pannello Curiosità se è aperto. Gli altri limiti dell'account non cambiano.
+I messaggi e i vantaggi dei piani sono aggiornati nelle otto lingue dell'app.
+
+INSTALLAZIONE
+Questo ZIP è cumulativo: comprende anche l'aggiornamento delle Curiosità delle
+Chiese. Può essere usato direttamente senza applicare lo ZIP precedente.
+Estrarre lo ZIP e copiare il contenuto nella radice del progetto GitHub,
+mantenendo i percorsi e sostituendo i file omonimi. Pubblicare normalmente.
+Non occorrono nuove dipendenze, funzioni server o variabili di ambiente.
+I riferimenti alle risorse e la versione della cache sono aggiornati.
+index.html e service-worker.js conservano le precedenti modifiche alle
+Statistiche Visitatori già presenti in questa cartella.
+
+CONTENUTO DELLO ZIP
+- index.html
+- service-worker.js
+- js/subscription-entitlements.js
+- js/place-curiosities.js
+- js/subscription-v2.js
+- chiese/chiese_curiosities.js
+- forti/forti_curiosities.js
+- css/access-notice.css
+- chiese/LEGGIMI_Curiosita_iscritti.txt
+- forti/LEGGIMI_Curiosita_iscritti.txt
+- tests/church-curiosities.test.mjs
+
+VERIFICHE LOCALI
+node tests/church-curiosities.test.mjs --visual
+Accessi visitatore, gratuito, Premium/scaduto, logout, compatibilità, messaggi
+nelle otto lingue e contenuti reali di Chiese/Forti. Anteprime in Chrome a 320px
+per visitatore e account gratuito, senza debordamenti laterali.
+Controlli di sintassi superati sui file JavaScript aggiornati.
+
+PROVA DOPO LA PUBBLICAZIONE
+Ricaricare l'app. Da visitatore aprire Forte Diamante e premere Curiosità:
+deve apparire l'invito alla registrazione/accesso. Ripetere dopo l'accesso con
+un account gratuito: il pannello si apre senza richiedere Premium.
+La stessa regola vale per le Chiese, per esempio Cattedrale di San Lorenzo.
