@@ -106,8 +106,8 @@
     if(status){status.textContent=code==='premium'?copy.premium:copy.free;status.classList.toggle('is-premium',code==='premium');}
     document.querySelectorAll('.auth-dashboard-label').forEach(function(label){var key=label.getAttribute('data-label');if(copy[key])label.textContent=copy[key];});
 
-    var fav=formatMetric(jsonCount('genova_favstars_v1','object'),code==='premium'?null:Number(ent.favoritePoints||10),copy);
-    var routes=formatMetric(jsonCount('genova_taccuino_routes_v1','array'),code==='premium'?null:Number(ent.customRoutes||1),copy);
+    var fav=formatMetric(jsonCount('genova_favstars_v1','object'),code==='premium'?null:Number(ent.favoritePoints||25),copy);
+    var routes=formatMetric(jsonCount('genova_taccuino_routes_v1','array'),code==='premium'?null:Number(ent.customRoutes||3),copy);
     var favMain=document.getElementById('auth-metric-favorites'),favNote=document.getElementById('auth-metric-favorites-note');
     var routeMain=document.getElementById('auth-metric-routes'),routeNote=document.getElementById('auth-metric-routes-note');
     if(favMain)favMain.textContent=fav.main;if(favNote)favNote.textContent=fav.note;

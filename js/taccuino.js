@@ -352,18 +352,18 @@
   function t(key){ return (TXT[lang()] && TXT[lang()][key]) || TXT.it[key] || key; }
 
   var ROUTE_ACCESS_TEXT = {
-    it:{loginTitle:'Crea i tuoi Percorsi personali',login:'Crea gratuitamente un account Genova mApp per progettare e salvare Percorsi personalizzati.',limitTitle:'Hai raggiunto il limite dei Percorsi',limit:'Con l’Account gratuito puoi salvare 1 Percorso personalizzato. Con Premium puoi crearne senza limiti.'},
-    en:{loginTitle:'Create your personal Routes',login:'Create a free Genova mApp account to plan and save custom Routes.',limitTitle:'You reached the Routes limit',limit:'With a free account you can save 1 custom Route. Premium lets you create unlimited Routes.'},
-    es:{loginTitle:'Crea tus Rutas personales',login:'Crea gratuitamente una cuenta Genova mApp para planificar y guardar Rutas personalizadas.',limitTitle:'Has alcanzado el límite de Rutas',limit:'Con la cuenta gratuita puedes guardar 1 Ruta personalizada. Con Premium puedes crear Rutas ilimitadas.'},
-    fr:{loginTitle:'Créez vos Parcours personnels',login:'Créez gratuitement un compte Genova mApp pour concevoir et enregistrer des Parcours personnalisés.',limitTitle:'Vous avez atteint la limite des Parcours',limit:'Avec le compte gratuit, vous pouvez enregistrer 1 Parcours personnalisé. Avec Premium, vous pouvez en créer sans limite.'},
-    ar:{loginTitle:'أنشئ مساراتك الشخصية',login:'أنشئ حساب Genova mApp مجاناً لتخطيط المسارات المخصصة وحفظها.',limitTitle:'لقد وصلت إلى حد المسارات',limit:'يتيح الحساب المجاني حفظ مسار مخصص واحد. مع Premium يمكنك إنشاء مسارات بلا حدود.'},
-    ru:{loginTitle:'Создавайте личные маршруты',login:'Создайте бесплатный аккаунт Genova mApp, чтобы планировать и сохранять собственные маршруты.',limitTitle:'Достигнут лимит маршрутов',limit:'Бесплатный аккаунт позволяет сохранить 1 собственный маршрут. С Premium можно создавать маршруты без ограничений.'},
-    zh:{loginTitle:'创建你的个人路线',login:'免费创建 Genova mApp 账户，即可规划并保存自定义路线。',limitTitle:'已达到路线数量上限',limit:'免费账户可保存 1 条自定义路线。Premium 可无限创建路线。'},
-    lij:{loginTitle:'Crea i teu Percorsi personâ',login:'Crea gratis un account Genova mApp pe progettâ e sarvâ Percorsi personalizzæ.',limitTitle:'Ti gh’æ arrivou a-o limite di Percorsi',limit:'Con l’Account gratuito ti peu sarvâ 1 Percorso personalizzou. Con Premium ti peu creâne sensa limite.'}
+    it:{loginTitle:'Crea i tuoi Percorsi personali',login:'Crea gratuitamente un account Genova mApp per progettare e salvare Percorsi personalizzati.',limitTitle:'Hai raggiunto il limite dei Percorsi',limit:'Con l’Account gratuito puoi salvare 3 Percorsi personalizzati. Con Premium puoi crearne senza limiti.'},
+    en:{loginTitle:'Create your personal Routes',login:'Create a free Genova mApp account to plan and save custom Routes.',limitTitle:'You reached the Routes limit',limit:'With a free account you can save 3 custom Routes. Premium lets you create unlimited Routes.'},
+    es:{loginTitle:'Crea tus Rutas personales',login:'Crea gratuitamente una cuenta Genova mApp para planificar y guardar Rutas personalizadas.',limitTitle:'Has alcanzado el límite de Rutas',limit:'Con la cuenta gratuita puedes guardar 3 Rutas personalizadas. Con Premium puedes crear Rutas ilimitadas.'},
+    fr:{loginTitle:'Créez vos Parcours personnels',login:'Créez gratuitement un compte Genova mApp pour concevoir et enregistrer des Parcours personnalisés.',limitTitle:'Vous avez atteint la limite des Parcours',limit:'Avec le compte gratuit, vous pouvez enregistrer 3 Parcours personnalisés. Avec Premium, vous pouvez en créer sans limite.'},
+    ar:{loginTitle:'أنشئ مساراتك الشخصية',login:'أنشئ حساب Genova mApp مجاناً لتخطيط المسارات المخصصة وحفظها.',limitTitle:'لقد وصلت إلى حد المسارات',limit:'يتيح الحساب المجاني حفظ 3 مسارات مخصصة. مع Premium يمكنك إنشاء مسارات بلا حدود.'},
+    ru:{loginTitle:'Создавайте личные маршруты',login:'Создайте бесплатный аккаунт Genova mApp, чтобы планировать и сохранять собственные маршруты.',limitTitle:'Достигнут лимит маршрутов',limit:'Бесплатный аккаунт позволяет сохранить 3 собственных маршрута. С Premium можно создавать маршруты без ограничений.'},
+    zh:{loginTitle:'创建你的个人路线',login:'免费创建 Genova mApp 账户，即可规划并保存自定义路线。',limitTitle:'已达到路线数量上限',limit:'免费账户可保存 3 条自定义路线。Premium 可无限创建路线。'},
+    lij:{loginTitle:'Crea i teu Percorsi personâ',login:'Crea gratis un account Genova mApp pe progettâ e sarvâ Percorsi personalizzæ.',limitTitle:'Ti gh’æ arrivou a-o limite di Percorsi',limit:'Con l’Account gratuito ti peu sarvâ 3 Percorsi personalizzæ. Con Premium ti peu creâne sensa limite.'}
   };
   function routeLimit(){
     try{if(window.GenovaEntitlements)return window.GenovaEntitlements.get().customRoutes;}catch(_e){}
-    try{var st=window.GenovaAccount&&window.GenovaAccount.getState?window.GenovaAccount.getState():null;return st&&st.active?null:(st&&st.user?1:0);}catch(_e){return 0;}
+    try{var st=window.GenovaAccount&&window.GenovaAccount.getState?window.GenovaAccount.getState():null;return st&&st.active?null:(st&&st.user?3:0);}catch(_e){return 0;}
   }
   function routeAccessMessage(kind){
     var copy=ROUTE_ACCESS_TEXT[lang()]||ROUTE_ACCESS_TEXT.it;

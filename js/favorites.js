@@ -818,14 +818,14 @@ data.forEach(function(loc){
   }
 
   var FAVORITE_ACCESS_TEXT = {
-    it:{loginTitle:'Salva i tuoi luoghi preferiti',login:'Crea gratuitamente un account Genova mApp per utilizzare i Preferiti e ritrovarli sui tuoi dispositivi.',limitTitle:'Hai raggiunto il limite dei Preferiti',limit:'Con l’Account gratuito puoi salvare fino a 10 punti Preferiti. Con Premium i Preferiti sono illimitati.'},
-    en:{loginTitle:'Save your favourite places',login:'Create a free Genova mApp account to use Favourites and find them again on your devices.',limitTitle:'You reached the Favourites limit',limit:'With a free account you can save up to 10 Favourite points. Premium gives you unlimited Favourites.'},
-    es:{loginTitle:'Guarda tus lugares favoritos',login:'Crea gratuitamente una cuenta Genova mApp para usar Favoritos y encontrarlos de nuevo en tus dispositivos.',limitTitle:'Has alcanzado el límite de Favoritos',limit:'Con la cuenta gratuita puedes guardar hasta 10 puntos Favoritos. Con Premium los Favoritos son ilimitados.'},
-    fr:{loginTitle:'Enregistrez vos lieux favoris',login:'Créez gratuitement un compte Genova mApp pour utiliser les Favoris et les retrouver sur vos appareils.',limitTitle:'Vous avez atteint la limite des Favoris',limit:'Avec le compte gratuit, vous pouvez enregistrer jusqu’à 10 points Favoris. Avec Premium, les Favoris sont illimités.'},
-    ar:{loginTitle:'احفظ أماكنك المفضلة',login:'أنشئ حساب Genova mApp مجاناً لاستخدام المفضلة والعثور عليها مجدداً على أجهزتك.',limitTitle:'لقد وصلت إلى حد المفضلة',limit:'يتيح الحساب المجاني حفظ ما يصل إلى 10 نقاط مفضلة. مع Premium تصبح المفضلة غير محدودة.'},
-    ru:{loginTitle:'Сохраняйте любимые места',login:'Создайте бесплатный аккаунт Genova mApp, чтобы пользоваться Избранным и находить его на своих устройствах.',limitTitle:'Достигнут лимит Избранного',limit:'Бесплатный аккаунт позволяет сохранить до 10 Избранных точек. С Premium количество не ограничено.'},
-    zh:{loginTitle:'保存你喜爱的地点',login:'免费创建 Genova mApp 账户，即可使用收藏并在你的设备上重新找到它们。',limitTitle:'已达到收藏上限',limit:'免费账户最多可保存 10 个收藏点。Premium 可无限收藏。'},
-    lij:{loginTitle:'Sarva i teu pòsti Preferii',login:'Crea gratis un account Genova mApp pe adêuviâ i Preferii e retrovâli in sci teu dispoxitivi.',limitTitle:'Ti gh’æ arrivou a-o limite di Preferii',limit:'Con l’Account gratuito ti peu sarvâ finn-a 10 ponti Preferii. Con Premium i Preferii en sensa limite.'}
+    it:{loginTitle:'Salva i tuoi luoghi preferiti',login:'Crea gratuitamente un account Genova mApp per utilizzare i Preferiti e ritrovarli sui tuoi dispositivi.',limitTitle:'Hai raggiunto il limite dei Preferiti',limit:'Con l’Account gratuito puoi salvare fino a 25 punti Preferiti. Con Premium i Preferiti sono illimitati.'},
+    en:{loginTitle:'Save your favourite places',login:'Create a free Genova mApp account to use Favourites and find them again on your devices.',limitTitle:'You reached the Favourites limit',limit:'With a free account you can save up to 25 Favourite points. Premium gives you unlimited Favourites.'},
+    es:{loginTitle:'Guarda tus lugares favoritos',login:'Crea gratuitamente una cuenta Genova mApp para usar Favoritos y encontrarlos de nuevo en tus dispositivos.',limitTitle:'Has alcanzado el límite de Favoritos',limit:'Con la cuenta gratuita puedes guardar hasta 25 puntos Favoritos. Con Premium los Favoritos son ilimitados.'},
+    fr:{loginTitle:'Enregistrez vos lieux favoris',login:'Créez gratuitement un compte Genova mApp pour utiliser les Favoris et les retrouver sur vos appareils.',limitTitle:'Vous avez atteint la limite des Favoris',limit:'Avec le compte gratuit, vous pouvez enregistrer jusqu’à 25 points Favoris. Avec Premium, les Favoris sont illimités.'},
+    ar:{loginTitle:'احفظ أماكنك المفضلة',login:'أنشئ حساب Genova mApp مجاناً لاستخدام المفضلة والعثور عليها مجدداً على أجهزتك.',limitTitle:'لقد وصلت إلى حد المفضلة',limit:'يتيح الحساب المجاني حفظ ما يصل إلى 25 نقطة مفضلة. مع Premium تصبح المفضلة غير محدودة.'},
+    ru:{loginTitle:'Сохраняйте любимые места',login:'Создайте бесплатный аккаунт Genova mApp, чтобы пользоваться Избранным и находить его на своих устройствах.',limitTitle:'Достигнут лимит Избранного',limit:'Бесплатный аккаунт позволяет сохранить до 25 Избранных точек. С Premium количество не ограничено.'},
+    zh:{loginTitle:'保存你喜爱的地点',login:'免费创建 Genova mApp 账户，即可使用收藏并在你的设备上重新找到它们。',limitTitle:'已达到收藏上限',limit:'免费账户最多可保存 25 个收藏点。Premium 可无限收藏。'},
+    lij:{loginTitle:'Sarva i teu pòsti Preferii',login:'Crea gratis un account Genova mApp pe adêuviâ i Preferii e retrovâli in sci teu dispoxitivi.',limitTitle:'Ti gh’æ arrivou a-o limite di Preferii',limit:'Con l’Account gratuito ti peu sarvâ finn-a 25 ponti Preferii. Con Premium i Preferii en sensa limite.'}
   };
   function favoriteAccessLang(){
     var value='it';try{value=localStorage.getItem('lang')||document.documentElement.lang||'it';}catch(_e){}
@@ -834,7 +834,7 @@ data.forEach(function(loc){
   }
   function favoriteLimit(){
     try{if(window.GenovaEntitlements)return window.GenovaEntitlements.get().favoritePoints;}catch(_e){}
-    try{var st=window.GenovaAccount&&window.GenovaAccount.getState?window.GenovaAccount.getState():null;return st&&st.active?null:(st&&st.user?10:0);}catch(_e){return 0;}
+    try{var st=window.GenovaAccount&&window.GenovaAccount.getState?window.GenovaAccount.getState():null;return st&&st.active?null:(st&&st.user?25:0);}catch(_e){return 0;}
   }
   function favoriteCount(){ return Object.keys(loadFavs()).length; }
   function canAddFavorite(label,name){
