@@ -1,5 +1,6 @@
 import { authenticatedUser, isAdminUser, json } from './_shared/billing-store.mjs';
 import { romeDayKey, visitorStore, listVisitorKeys } from './_shared/visitor-store.mjs';
+import { ACTIVITY_PREFIX, activitySessions, summarizeActivity } from './_shared/visitor-activity.mjs';
 
 const PAGE_SIZE = 50;
 async function parallelMap(items, fn, concurrency = 20) {
@@ -47,8 +48,9 @@ export default async (request) => {
     const requestedPage = Math.max(1, Math.min(10000, Number.parseInt(url.searchParams.get('page') || '1', 10) || 1));
     const showExcluded = url.searchParams.get('showExcluded') === '1';
     const store = visitorStore(), day = romeDayKey(), from = periodStart(period, day);
-    const [visitorKeys, dayKeys, excludedKeys] = await Promise.all([
+    const [visitorKeys, dayKeys, excludedKeys, activityKeys] = await Promise.all([
       listVisitorKeys(store, 'visitor-'), listVisitorKeys(store, 'day-'), listVisitorKeys(store, 'excluded-'),
+      listVisitorKeys(store, ACTIVITY_PREFIX),
     ]);
     const excluded = new Set(excludedKeys.map(k => k.slice('excluded-'.length)));
     const records = (await parallelMap(visitorKeys, async key => {
@@ -60,9 +62,53 @@ export default async (request) => {
         firstDay: romeDayKey(new Date(first)), excluded: excluded.has(hash), periodDays: 0, totalDays: 0 };
     })).filter(Boolean);
     const byHash = new Map(records.map(r => [r.hash, r]));
+    const activities = await parallelMap(activityKeys, key => store.get(key, { type: 'json' }));
+    const eventsByHash = new Map();
+    let collectionSince = null;
+    for (const event of activities) {
+      if (!event || !/^[a-f0-9]{64}$/.test(event.hash) || !Array.isArray(event.intervals) || !Number.isFinite(event.at)) continue;
+      if (collectionSince === null || event.at < collectionSince) collectionSince = event.at;
+      if (!eventsByHash.has(event.hash)) eventsByHash.set(event.hash, []);
+      eventsByHash.get(event.hash).push(event);
+    }
+    const measuredSessions = [], measuredHashes = new Set(), repeatHashes = new Set();
+    const dailyKeys = new Set(dayKeys);
+    for (const [hash, events] of eventsByHash) {
+      const sessions = activitySessions(events);
+      if (!sessions.length) continue;
+      let record = byHash.get(hash);
+      if (!record) {
+        record = { id: hash.slice(0, 12), hash, firstSeenAt: sessions[0].start, lastSeenAt: sessions[0].start,
+          firstDay: romeDayKey(new Date(sessions[0].start)), excluded: excluded.has(hash), periodDays: 0, totalDays: 0 };
+        records.push(record);byHash.set(hash, record);
+      }
+      record.firstSeenAt = Math.min(record.firstSeenAt, sessions[0].start);
+      record.firstDay = romeDayKey(new Date(record.firstSeenAt));
+      record.lastSeenAt = Math.max(record.lastSeenAt, sessions[sessions.length - 1].end);
+      // Include dates touched by activity, even if a tab stays open overnight.
+      for (const event of events) {
+        dailyKeys.add(`day-${romeDayKey(new Date(event.at))}-${hash}`);
+        for (const [a, b] of event.intervals) {
+          dailyKeys.add(`day-${romeDayKey(new Date(a))}-${hash}`);
+          dailyKeys.add(`day-${romeDayKey(new Date(b - 1))}-${hash}`);
+        }
+      }
+      const inPeriod = sessions.filter(s => {
+        const date = romeDayKey(new Date(s.start));return date >= from && date <= day;
+      });
+      record.activity = { ...summarizeActivity(inPeriod), lastActivityAt: sessions[sessions.length - 1].end,
+        lastVisitMs: inPeriod.length ? inPeriod[inPeriod.length - 1].activeMs : null };
+      if (!record.excluded && inPeriod.length) {
+        measuredSessions.push(...inPeriod);measuredHashes.add(hash);
+        if (inPeriod.length >= 2) repeatHashes.add(hash);
+      }
+    }
+    const activity = { ...summarizeActivity(measuredSessions), collectionSince,
+      browsers: measuredHashes.size, repeatBrowsers: repeatHashes.size,
+      repeatRate: measuredHashes.size ? repeatHashes.size / measuredHashes.size : null };
     const byDay = new Map(), periodHashes = new Set();
     let todayCount = 0;
-    for (const key of dayKeys) {
+    for (const key of dailyKeys) {
       const match = /^day-(\d{4}-\d{2}-\d{2})-([a-f0-9]{64})$/.exec(key);
       if (!match || match[1] > day) continue;
       const [, seenDay, hash] = match, record = byHash.get(hash);
@@ -86,7 +132,7 @@ export default async (request) => {
     return json({ period, from, day, todayDate: day, today: todayCount, todayCount,
       total: records.filter(r => !r.excluded).length, excludedCount: excluded.size,
       periodUnique: periodHashes.size, newCount, returningCount: Math.max(0, periodHashes.size - newCount),
-      chart: completeChart(byDay, from, day, period), visitors: list, page, pageSize: PAGE_SIZE,
+      activity, chart: completeChart(byDay, from, day, period), visitors: list, page, pageSize: PAGE_SIZE,
       showExcluded, listTotal: visitors.length, generatedAt: Date.now() });
   } catch (error) {
     console.error('Genova mApp visitors admin details:', error);

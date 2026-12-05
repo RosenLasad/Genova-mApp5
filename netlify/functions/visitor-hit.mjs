@@ -1,5 +1,6 @@
 import { authenticatedUser, isAdminUser, json } from "./_shared/billing-store.mjs";
 import { cleanVisitorId, visitorHash, romeDayKey, visitorStore } from "./_shared/visitor-store.mjs";
+import { ACTIVITY_PREFIX, cleanActivity } from './_shared/visitor-activity.mjs';
 
 export default async (request) => {
   try {
@@ -16,7 +17,9 @@ export default async (request) => {
 
     let payload = {};
     try {
-      payload = await request.json();
+      const raw = await request.text();
+      if (raw.length > 12000) return json({ error: 'payload_too_large' }, 413);
+      payload = JSON.parse(raw);
     } catch (_error) {
       return json({ error: "invalid_json" }, 400);
     }
@@ -31,6 +34,14 @@ export default async (request) => {
     // The exclusion is server-side and applies even when this browser is logged out.
     if (await store.get(`excluded-${hash}`, { type: 'json' })) {
       return json({ ok: true, day, excluded: 'browser' });
+    }
+    if (payload.activity) {
+      const activity = cleanActivity(payload.activity, now);
+      if (!activity) return json({ error: 'invalid_activity' }, 400);
+      // The same batch ID always has the same contents on the client. A retry
+      // overwrites its own key, so lost acknowledgements cannot double-count.
+      await store.setJSON(`${ACTIVITY_PREFIX}${hash}-${activity.id}`, { ...activity, hash });
+      return json({ ok: true, day });
     }
     const visitorKey = `visitor-${hash}`;
     const dayKey = `day-${day}-${hash}`;

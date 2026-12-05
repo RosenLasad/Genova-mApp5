@@ -1,4 +1,8 @@
 GENOVA mApp — STATISTICHE VISITATORI
+NOTA: dal 5 dicembre 2026 questo documento descrive la versione precedente.
+Per il nuovo conteggio di visite, tempo attivo e ritorni leggere LEGGIMI_V2.txt.
+Restano valide le funzioni di esclusione e la distinzione tra browser e persone.
+
 Aggiornamento incrementale del 14 novembre 2026
 
 INSTALLAZIONE

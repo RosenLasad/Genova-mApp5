@@ -1,0 +1,112 @@
+GENOVA mApp — STATISTICHE VISITATORI V2
+Aggiornamento del 5 dicembre 2026
+
+NOVITÀ
+Il pannello mantiene le presenze storiche e aggiunge visite, tempo attivo
+stimato, durata mediana/media, quattro fasce di durata e ritorni nel periodo.
+Non occorre iscriversi: viene utilizzato il codice casuale del browser già
+presente. Non sono aggiunti email, IP, posizione o fingerprint alle statistiche.
+Un browser non corrisponde necessariamente a una persona.
+
+DEFINIZIONI
+- Visita: attività dello stesso codice/browser, unita finché le pause tra gli
+  intervalli rilevati sono inferiori a 30 minuti. A 30 minuti inizia una visita
+  nuova. Ricaricamenti e schede simultanee non sono automaticamente nuove visite.
+- Tempo attivo stimato: intervalli con app visibile; il conteggio si ferma dopo
+  2 minuti senza tocchi, tasti o scorrimenti. La lettura immobile oltre la soglia
+  non può essere distinta dall'inattività. Il contatore non dimostra attenzione.
+  Il tempo passato in secondo piano e le sospensioni lunghe non sono sommati.
+- Più schede nello stesso browser: gli intervalli sovrapposti sono uniti, senza
+  raddoppiare il tempo. Browser diversi restano codici diversi.
+- Periodo: si considerano le visite iniziate nel periodo (fuso Europe/Rome), con
+  tutta la durata misurata fino a quel momento. Una visita attraversa mezzanotte
+  senza essere spezzata. Le presenze giornaliere comprendono i giorni toccati.
+- Mediana: valore centrale delle durate ordinate; media: tempo totale / visite.
+- Fasce: meno di 30 secondi; da 30 secondi inclusi a meno di 2 minuti; da 2 minuti
+  inclusi a meno di 5 minuti; 5 minuti inclusi o più. Si misura il tempo attivo,
+  non la differenza tra apertura e chiusura. Sono comprese le visite in corso.
+- Tornati nel periodo: browser con almeno 2 visite iniziate nel periodo, divisi
+  per i browser con almeno una visita misurata nel periodo. Anche nello stesso
+  giorno. Non coincide con “Già presenti”, che usa la prima presenza storica.
+- Prima raccolta: prima attività disponibile nell'archivio nuovo. Lo storico
+  giornaliero precedente è conservato; non si inventano sessioni o durate.
+- Le visite brevissime possono avere 0 secondi misurati; il primo avvio della
+  raccolta attende 2,5 secondi, come il contatore precedente, per riconoscere admin.
+
+ESCLUSIONI E ACCESSI
+Restano esclusi gli accessi riconosciuti come admin. Le richieste autenticate
+sono controllate anche sul server. L'esclusione del codice/browser vale anche
+senza login: blocca i nuovi invii e rimuove quel browser dai riepiloghi vecchi
+e nuovi. La riammissione ripristina i dati già registrati, senza ricostruire
+quelli non raccolti durante l'esclusione. “Mostra anche gli esclusi” li rende
+consultabili; i loro tempi restano esclusi dai totali.
+Gli elenchi di iscritti/abbonati rimangono separati dalle statistiche browser.
+
+SMARTPHONE
+Riepiloghi su due colonne anche a 320px. Fasce di durata disposte in verticale,
+con numero e percentuale. Dettagli dei browser espandibili; il pannello conserva
+i dettagli aperti durante gli aggiornamenti. Su telefono l'elenco scorre con
+il pannello, senza una seconda area di scorrimento verticale interna.
+I dettagli del metodo di misura sono consultabili in “Come leggere questi dati”.
+
+INVII E COMPLETEZZA
+Campionamento locale ogni 5 secondi; invio degli intervalli circa ogni minuto,
+al passaggio in secondo piano e alla chiusura. La richiesta non blocca l'app.
+Ogni gruppo ha un codice stabile: i tentativi ripetuti non vengono sommati.
+Una coda locale conserva al massimo 120 gruppi in attesa, per massimo 7 giorni.
+Gli invii interrotti riprovano quando la rete torna o al successivo caricamento.
+Uso offline prolungato, chiusure forzate, dati locali disabilitati/cancellati,
+orologio errato o coda esaurita possono rendere il dato incompleto. Alla chiusura
+il browser non garantisce l'invio; per questo non si attende soltanto l'uscita.
+Il dato delle visite ancora in corso cambia al ricevimento di nuovi intervalli;
+gruppi arrivati in ritardo possono anche unire visite prima apparse separate.
+
+PUBBLICAZIONE
+Pubblicare il progetto con il procedimento abituale su Netlify, distribuendo
+anche le funzioni. Non basta aggiornare soltanto HTML, CSS e JavaScript.
+Non servono nuove dipendenze o variabili di ambiente.
+I riferimenti alle risorse e la versione della cache sono stati aggiornati.
+Non sono stati modificati o letti archivi reali online durante questo lavoro.
+
+FILE DELL'AGGIORNAMENTO
+- js/visitor-counter.js
+- netlify/functions/visitor-hit.mjs
+- netlify/functions/visitors-admin.mjs
+- netlify/functions/_shared/visitor-activity.mjs (nuovo)
+- statistiche-visitatori/statistiche.js
+- statistiche-visitatori/statistiche.css
+- statistiche-visitatori/LEGGIMI.txt e LEGGIMI_V2.txt
+- index.html
+- service-worker.js
+- tests/visitors-v2.test.mjs e tests/visitors-preview.mjs
+
+VERIFICHE LOCALI
+node tests/visitors-v2.test.mjs
+Prova con archivi simulati e orologio controllato: unione schede, soglia 30 minuti,
+fasce e mediana, convalida intervalli, esclusioni, autorizzazioni, invii ripetuti,
+aggregazione e ritorni, conservazione storico, riammissione, inattività,
+secondo piano, visite brevi, ripresa dopo sospensione, offline e login admin.
+
+node tests/visitors-preview.mjs
+Anteprima con dati fittizi in Chrome locale: larghezze effettive 320, 390 e 1024px.
+Genera schermate temporanee, controlla il contenuto e l'assenza di debordamenti.
+Non utilizza il sito pubblicato o account reali.
+
+CONTROLLI DOPO LA PUBBLICAZIONE
+1. Ricaricare l'app e aprire Visitatori con admin, su PC e telefono.
+2. Visitare l'app con un browser non admin e non escluso: usarla per un minuto,
+   poi nasconderla e aggiornare il pannello admin. Controllare visita e durata.
+3. Riaprire entro 30 minuti: la visita rimane una. Con una pausa di almeno
+   30 minuti senza attività rilevata viene contata una visita nuova.
+4. Escludere quel browser: anche visite, tempi e ritorni vengono ricalcolati.
+   Riammetterlo: i dati conservati tornano visibili.
+5. Controllare periodi, dettagli espandibili, iscritti e abbonati.
+
+ARCHIVIO E VOLUME
+Si usa lo stesso archivio genova-mapp-visitors-v1, con nuove chiavi activity-v2-.
+Gli intervalli sono conservati in gruppi immutabili per evitare duplicazioni e
+perdite di aggiornamenti tra schede/richieste simultanee. Il pannello li legge
+per ricostruire visite e durate. Rimane il limite di sicurezza di 50.000 chiavi
+per tipo: oltre tale limite viene segnalato un errore, senza risultati parziali.
+Con una crescita consistente occorrerà compattare lo storico e preaggregare
+i dati per contenere letture e tempi; non c'è cancellazione automatica dei dati.
