@@ -272,7 +272,7 @@ const HUMAN_NAMES = ["Doria", "Fieschi", "Spinola", "Grimaldi"];
   }
 
   const LOG_MAX = 200; // cambia numero se vuoi (150, 300, ecc.)
-let _logOpen = true;
+let _logOpen = false;
 
 function log(line){
   const t = new Date();
@@ -436,6 +436,8 @@ async function launch(resume){
   document.body.classList.remove("in-menu");
   window.scrollTo(0,0);
   try {
+    setLogOpen(false);
+    setDetailsOpen(true);
     ensureBoard();
     if (resume) await resumeGameFromSave(saved);
     else await startGame({vsAI:UI.mode.value === "pc"});
@@ -800,6 +802,11 @@ async function showTileModal(square, player){
 
   function nextPlayer(){
     state.current = (state.current + 1) % state.players.length;
+    if (board.compact){
+      const pos = state.players[state.current].pos;
+      showSquare(pos);
+      board.focusOnSquare(pos, {scale:board.scale, duration:360});
+    }
     updateTopBar();
   }
 
@@ -1015,8 +1022,8 @@ icon: ICONS[iconIndex],
     board.positionTokens(state.players);
 
     board.setTransform({tx: 0, ty: 0, scale: 1});
-    board.focusOnSquare(startSquare, {scale: 1.6, duration: 480});
     showSquare(startSquare);
+    board.focusOnSquare(startSquare, {scale: 1.6, duration: 480});
 
     updateTopBar();
     log(vsAI ? `Partita avviata: 1 vs PC • percorso ${pathLen} (partenza ${startSquare}) • ARRIVO ${END_SQUARE} • ${startCoins} monete iniziali.` : `Partita avviata: ${count} giocatori • percorso ${pathLen} (partenza ${startSquare}) • ARRIVO ${END_SQUARE} • ${startCoins} monete iniziali.`);
@@ -1067,8 +1074,8 @@ async function resumeGameFromSave(saved){
   board.setTransform({tx: 0, ty: 0, scale: 1});
 
   const focusId = state.players[state.current]?.pos ?? state.startSquare;
-  board.focusOnSquare(focusId, {scale: 1.6, duration: 420});
   showSquare(focusId);
+  board.focusOnSquare(focusId, {scale: 1.6, duration: 420});
 
   updateTopBar();
   setRollEnabled(true);
@@ -1089,9 +1096,7 @@ function setLogOpen(open){
     UI.log.hidden = !_logOpen;
   }
 
-  try{
-    localStorage.setItem("gog_log_open", _logOpen ? "1" : "0");
-  }catch(_){}
+
 
   // quando riapri, renderizza subito tutto
   if(_logOpen && UI.log){
@@ -1121,6 +1126,7 @@ function applyChoiceOverrides(squares){
 let _resizeTimer = null;
 function _recenterBoard(){
   if (inMenu() || !board) return;
+  if (board.compact) return board.refreshView();
   try{
     const hasPlayers = Array.isArray(state.players) && state.players.length > 0;
     const pos = hasPlayers ? (state.players[state.current]?.pos ?? 0) : 0;
@@ -1217,8 +1223,8 @@ function renderTurnMenu(){
       ev.stopPropagation();
       closeTurnMenu();
       try{
-        board.focusOnSquare(pos, { scale: 1.65, duration: 420 });
         showSquare(pos);
+        board.focusOnSquare(pos, { scale: 1.65, duration: 420 });
       }catch(_e){}
     });
 
@@ -1290,13 +1296,18 @@ UI.btnZoomOut?.addEventListener("click", () => board.zoomBy(0.89));
   UI.btnFit?.addEventListener("click", () => board.fitToView({ duration: 260, padding: 22, zoomOut: 0.80 }));
 
   bindTurnDropdown();
-// stato iniziale dal localStorage
-try{
-  _logOpen = localStorage.getItem("gog_log_open") !== "0";
-}catch(_){ _logOpen = true; }
-
-setLogOpen(_logOpen);
-
+const details = $("#squareDetails");
+function setDetailsOpen(open){
+  details.hidden = !open;
+  UI.squareTitle.setAttribute("aria-expanded", String(open));
+}
+UI.squareTitle.addEventListener("click", () => setDetailsOpen(details.hidden));
+if (window.ResizeObserver) {
+  const panelObserver = new ResizeObserver(() => {
+    if (!inMenu() && board) board.adjustForPanel();
+  });
+  panelObserver.observe($(".panel"));
+}
 UI.logTitle?.addEventListener("click", toggleLogOpen);
 UI.logTitle?.addEventListener("keydown", (ev) => {
   if(ev.key === "Enter" || ev.key === " "){

@@ -6,6 +6,8 @@
   class Board {
     constructor({viewportEl, boardEl, onNodeClick, onLandmarkClick}){
       this.viewportEl = viewportEl;
+      this.smallScreen = window.matchMedia("(max-width: 980px)");
+      this.panel = document.querySelector(".layout > .panel");
       this.boardEl = boardEl;
       this.onNodeClick = onNodeClick;
       this.onLandmarkClick = onLandmarkClick;
@@ -443,6 +445,37 @@ for(const seg of segs){
     }
 
 
+    get compact(){ return this.smallScreen.matches; }
+
+    // Il tabellone occupa tutta la finestra, ma il punto di interesse
+    // va centrato nello spazio libero sopra le schede.
+    freeHeight(){
+      const h = this.viewportEl.clientHeight;
+      if (!this.compact || !this.panel) return h;
+      const top = this.viewportEl.getBoundingClientRect().top + this.viewportEl.clientTop;
+      return clamp(this.panel.getBoundingClientRect().top - top, 0, h);
+    }
+
+    adjustForPanel(){
+      if (!this.compact || !this.anchor || this.animating) return;
+      this.ty = this.freeHeight()/2 - this.anchor.y * this.scale;
+      this._applyTransform();
+    }
+
+    refreshView(){
+      if (this.fitted) return this.fitToView({duration:1});
+      if (!this.anchor) return this._applyTransform();
+      this.tx = this.viewportEl.clientWidth/2 - this.anchor.x * this.scale;
+      this.adjustForPanel();
+    }
+
+    manualView(){
+      cancelAnimationFrame(this.frame);
+      this.animating = false;
+      this.fitted = false;
+      this.anchor = null;
+    }
+
     focusOnPercent(xPct, yPct, opts = {}){
       const {scale = 1.55, duration = 520} = opts;
 
@@ -459,7 +492,9 @@ for(const seg of segs){
       const yy = clamp(yPct, 0, 1) * bh;
 
       const targetTx = (vw/2) - (xx * targetScale);
-      const targetTy = (vh/2) - (yy * targetScale);
+      this.anchor = {x:xx,y:yy};
+      this.fitted = false;
+      const targetTy = this.freeHeight()/2 - yy * targetScale;
 
       this._animateTransform({tx: targetTx, ty: targetTy, scale: targetScale}, duration);
     }
@@ -477,9 +512,12 @@ for(const seg of segs){
 
     zoomBy(factor, center = null){
       const cx = center?.x ?? (this.viewportEl.clientWidth / 2);
-      const cy = center?.y ?? (this.viewportEl.clientHeight / 2);
+      const cy = center?.y ?? (this.freeHeight() / 2);
+      const anchor = this.anchor;
+      this.manualView();
+      if (!center) this.anchor = anchor;
 
-      const newScale = clamp(this.scale * factor, 0.4, 3.2);
+      const newScale = clamp(this.scale * factor, this.compact ? Math.min(0.4,this.viewportEl.clientHeight/this.baseSize) : 0.4, 3.2);
 
       // Zoom verso il centro scelto (zoom a cursore)
       const beforeX = (cx - this.tx) / this.scale;
@@ -512,7 +550,9 @@ for(const seg of segs){
       const scaleX = (vw - pad * 2) / bw;
       const scaleY = (vh - pad * 2) / bh;
 
-      const targetScale = clamp(Math.min(scaleX, scaleY) * zoomOut, 0.4, 3.2);
+      this.anchor = null;
+      this.fitted = true;
+      const targetScale = this.compact ? vh / bh : clamp(Math.min(scaleX, scaleY) * zoomOut, 0.4, 3.2);
       const targetTx = (vw - (bw * targetScale)) / 2;
       const targetTy = (vh - (bh * targetScale)) / 2;
 
@@ -536,6 +576,13 @@ for(const seg of segs){
 
       if(!vw || !vh) return;
 
+      if (this.compact) {
+        // Consentire anche alle caselle sul bordo di raggiungere il centro.
+        this.tx = clamp(this.tx, vw/2 - bw, vw/2);
+        const middle = this.freeHeight() / 2;
+        this.ty = clamp(this.ty, Math.min(0, middle - bh), Math.max(middle, (vh - bh) / 2));
+        return;
+      }
       // Se il board è più piccolo, lo centro.
       if(bw + margin * 2 <= vw){
         this.tx = (vw - bw) / 2;
@@ -560,6 +607,8 @@ for(const seg of segs){
     }
 
     _animateTransform(target, duration){
+      cancelAnimationFrame(this.frame);
+      this.animating = true;
       const start = {tx: this.tx, ty: this.ty, scale: this.scale};
       const t0 = performance.now();
       const ease = (t) => t<0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2;
@@ -571,9 +620,13 @@ for(const seg of segs){
         this.ty = start.ty + (target.ty - start.ty) * e;
         this.scale = start.scale + (target.scale - start.scale) * e;
         this._applyTransform();
-        if(t < 1) requestAnimationFrame(tick);
+        if(t < 1) this.frame = requestAnimationFrame(tick);
+        else {
+          this.animating = false;
+          this.adjustForPanel();
+        }
       };
-      requestAnimationFrame(tick);
+      this.frame = requestAnimationFrame(tick);
     }
 
     _bindPanZoom(){
@@ -581,6 +634,7 @@ for(const seg of segs){
       this.viewportEl.addEventListener("pointerdown", (e) => {
         if(e.target && e.target.closest && e.target.closest(".zoom-controls, button, a, input, select, textarea")) return;
 
+        this.manualView();
         this.viewportEl.setPointerCapture(e.pointerId);
         this.activePointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
 
@@ -615,7 +669,7 @@ for(const seg of segs){
           const dist = Math.hypot(dx, dy);
 
           const factor = dist / Math.max(1, this.pinch.startDist);
-          const targetScale = clamp(this.pinch.startScale * factor, 0.4, 3.2);
+          const targetScale = clamp(this.pinch.startScale * factor, this.compact ? Math.min(0.4,this.viewportEl.clientHeight/this.baseSize) : 0.4, 3.2);
 
           // Zoom verso il centro del pinch
           const cx = this.pinch.centerX;

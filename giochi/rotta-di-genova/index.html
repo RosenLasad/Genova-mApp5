@@ -18,6 +18,7 @@
     }
   </style>
 <link rel="stylesheet" href="css/menu.css?v=1">
+<link rel="stylesheet" href="css/tavola.css?v=1">
 </head>
 <body class="in-menu">
   <header class="topbar">
@@ -107,14 +108,16 @@
 
     <aside class="panel">
       <div class="panel-card">
-        <div class="panel-title" id="squareTitle">Seleziona una casella</div>
+        <button type="button" class="panel-title panel-title-toggle" id="squareTitle" aria-controls="squareDetails" aria-expanded="true">Seleziona una casella</button>
+        <div id="squareDetails">
         <div class="panel-meta" id="squareMeta">—</div>
         <div class="panel-body" id="squareBody">—</div>
+        </div>
       </div>
 
       <div class="panel-card">
-<div class="panel-title panel-title-toggle" id="logTitle" role="button" tabindex="0" aria-expanded="true">Log</div>
-<div class="panel-body panel-log" id="log"></div>
+<div class="panel-title panel-title-toggle" id="logTitle" role="button" tabindex="0" aria-controls="log" aria-expanded="false">Log</div>
+<div class="panel-body panel-log" id="log" hidden></div>
 
       </div>
     </aside>
@@ -222,7 +225,7 @@
   <script defer src="data/squares.js"></script>  
   <script defer src="data/choices.js"></script>
   <script defer src="data/quiz.js"></script>
-  <script defer src="js/board.js"></script>
-  <script defer src="js/game.js?v=menu1"></script>
+  <script defer src="js/board.js?v=tavola1"></script>
+  <script defer src="js/game.js?v=tavola1"></script>
 </body>
 </html>
