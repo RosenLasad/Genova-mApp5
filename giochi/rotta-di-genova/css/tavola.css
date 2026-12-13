@@ -45,3 +45,17 @@
     .zoom-controls.zoom-overlay {flex-direction:row;gap:4px;padding:4px}
   }
 }
+
+/* Il gioco abilita il dado solo quando attende il tiro del giocatore. */
+body:not(.in-menu):not(:has(.modal-open)) #btnRoll:enabled {
+  border-color:#87ffbc;
+  box-shadow:0 0 0 1px #56f797aa, 0 0 14px 2px #24ef817a;
+  animation:rd-roll-ready 1.8s ease-in-out infinite;
+}
+@keyframes rd-roll-ready {
+  0%,100% {box-shadow:0 0 0 1px #56f79780, 0 0 7px 1px #24ef8145}
+  50% {box-shadow:0 0 0 1px #90ffc4, 0 0 17px 3px #24ef81ad}
+}
+@media (prefers-reduced-motion:reduce) {
+  body:not(.in-menu):not(:has(.modal-open)) #btnRoll:enabled {animation:none}
+}
