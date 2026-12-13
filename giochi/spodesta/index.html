@@ -6,6 +6,16 @@
   <title>Spodesta | Genova mApp</title>
   <link rel="stylesheet" href="./css/style.css" />
   <link rel="stylesheet" href="../menu-centrato.css?v=1">
+  <style>
+    #btnRules img { display:none; }
+    body:has(#setup:not([hidden])) #btnRules span { display:none; }
+    body:has(#setup:not([hidden])) #btnRules img {
+      display:block;
+      width:var(--symbol, 28px);
+      height:var(--symbol, 28px);
+      object-fit:contain;
+    }
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -23,7 +33,7 @@
 
   <div class="topbar-actions">
     <button id="btnNew" class="btn btn-secondary" type="button" title="Nuova partita" aria-label="Nuova partita">⟲</button>
-    <button id="btnRules" class="btn btn-secondary" type="button" title="Istruzioni" aria-label="Istruzioni">?</button>
+    <button id="btnRules" class="btn btn-secondary" type="button" title="Istruzioni" aria-label="Istruzioni"><img src="./assets/icon_settings.png" alt=""><span aria-hidden="true">?</span></button>
   </div>
 </header>
 
