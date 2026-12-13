@@ -447,8 +447,8 @@ async function launch(resume){
   window.scrollTo(0,0);
   try {
     setLogOpen(false);
-    setDetailsOpen(true);
     ensureBoard();
+    setDetailsOpen(!board.compact);
     if (resume) await resumeGameFromSave(saved);
     else await startGame({vsAI:UI.mode.value === "pc"});
     saveGame();

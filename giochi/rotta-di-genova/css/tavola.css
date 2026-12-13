@@ -23,7 +23,7 @@
   }
   .layout .panel {
     position:absolute; bottom:max(6px,env(safe-area-inset-bottom));
-    left:50%; transform:translateX(-50%); width:min(600px,calc(100% - 16px));
+    left:max(8px,env(safe-area-inset-left)); right:max(8px,env(safe-area-inset-right)); max-width:600px;
     z-index:1; gap:5px; pointer-events:none;
   }
   .layout .panel-card {
@@ -31,6 +31,13 @@
     backdrop-filter:blur(8px); border:1px solid #e8c88966;
     border-radius:13px; box-shadow:0 4px 14px #0004; pointer-events:auto;
   }
+  .layout .panel-card:has(> .panel-title-toggle[aria-expanded="false"]) {
+    align-self:flex-start; width:fit-content; max-width:100%;
+  }
+  .layout .panel-title-toggle[aria-expanded="false"] {
+    justify-content:flex-start; gap:8px; overflow-wrap:anywhere;
+  }
+  .layout .panel-title-toggle::after {flex:none}
   .panel-title-toggle {min-height:40px;font-size:14px;line-height:1.2}
   .panel-title-toggle::after {color:#f3ce86}
   #squareDetails,#log {
