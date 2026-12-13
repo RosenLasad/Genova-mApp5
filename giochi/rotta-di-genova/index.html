@@ -18,7 +18,7 @@
     }
   </style>
 <link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/tavola.css?v=2">
+<link rel="stylesheet" href="css/tavola.css?v=3">
 </head>
 <body class="in-menu">
   <header class="topbar">
@@ -174,6 +174,30 @@
     </div>
   </div>
 
+  <dialog id="cardReader" aria-labelledby="readerCaption">
+    <div class="reader-page">
+      <div id="readerFlip" class="tile-flip" role="button" tabindex="0" aria-label="Gira la carta" aria-pressed="false">
+        <div class="tile-flip-inner">
+          <div class="tile-face tile-front">
+            <img id="readerImage" alt="">
+            <span class="tile-flip-hint">Tocca per leggere</span>
+          </div>
+          <div class="tile-face tile-back" aria-hidden="true">
+            <div class="tile-back-scroll">
+              <div class="tile-back-title"></div>
+              <div class="tile-back-text"></div>
+            </div>
+            <div class="tile-back-footer">Tocca per tornare all’immagine</div>
+          </div>
+        </div>
+      </div>
+      <button id="readerPrev" type="button" class="btn" aria-label="Carta precedente">‹</button>
+      <div id="readerCaption" aria-live="polite"></div>
+      <button id="readerNext" type="button" class="btn" aria-label="Carta successiva">›</button>
+      <button id="readerClose" type="button" class="btn btn-primary">Chiudi</button>
+    </div>
+  </dialog>
+
   <!-- Modal immagine casella -->
 <div id="tileModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
   <div class="modal-card tile-modal-card">
@@ -225,7 +249,7 @@
   <script defer src="data/squares.js"></script>  
   <script defer src="data/choices.js"></script>
   <script defer src="data/quiz.js"></script>
-  <script defer src="js/board.js?v=tavola1"></script>
-  <script defer src="js/game.js?v=tavola1"></script>
+  <script defer src="js/board.js?v=carte1"></script>
+  <script defer src="js/game.js?v=carte1"></script>
 </body>
 </html>

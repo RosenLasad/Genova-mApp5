@@ -376,7 +376,7 @@ for(const seg of segs){
 
         el.addEventListener("click", (ev) => {
           ev.stopPropagation();
-          this.onNodeClick?.(sq.id);
+          if (ev.detail === 0) this.onNodeClick?.(sq.id);
         });
 
         this.boardEl.appendChild(el);
@@ -424,24 +424,20 @@ for(const seg of segs){
         plist.forEach((p, idx) => {
           const tok = this.tokens.get(p.id);
           if(!tok) return;
-          tok.style.left = `${x + offsets[idx].dx}%`;
-          tok.style.top  = `${y + offsets[idx].dy}%`;
+          tok.style.left = x + "%";
+          tok.style.top = y + "%";
+          tok.style.setProperty("--dx", offsets[idx].dx + "px");
+          tok.style.setProperty("--dy", offsets[idx].dy + "px");
         });
       }
     }
 
     _tokenOffsets(n){
-      const o = [
-        {dx: 0, dy: 0},
-        {dx: -1.1, dy: -0.9},
-        {dx:  1.1, dy:  0.9},
-        {dx: -1.1, dy:  0.9},
-        {dx:  1.1, dy: -0.9},
-      ];
-      if(n <= 1) return [o[0]];
-      if(n === 2) return [o[1], o[2]];
-      if(n === 3) return [o[1], o[0], o[2]];
-      return [o[1], o[2], o[3], o[4]];
+      const d = 13;
+      if(n === 1) return [{dx:0,dy:0}];
+      if(n === 2) return [{dx:-d,dy:0},{dx:d,dy:0}];
+      if(n === 3) return [{dx:0,dy:-d},{dx:-d,dy:d},{dx:d,dy:d}];
+      return [{dx:-d,dy:-d},{dx:d,dy:-d},{dx:-d,dy:d},{dx:d,dy:d}];
     }
 
 
@@ -603,6 +599,8 @@ for(const seg of segs){
 
     _applyTransform(skipConstrain = false){
       if(!skipConstrain) this._constrain();
+      // La scala di partenza è 1,6. Compensare solo sotto questa soglia.
+      this.boardEl.style.setProperty("--pawn-scale", String(Math.max(1, 1.6 / this.scale)));
       this.boardEl.style.transform = `translate(${this.tx}px, ${this.ty}px) scale(${this.scale})`;
     }
 
@@ -634,7 +632,11 @@ for(const seg of segs){
       this.viewportEl.addEventListener("pointerdown", (e) => {
         if(e.target && e.target.closest && e.target.closest(".zoom-controls, button, a, input, select, textarea")) return;
 
-        this.manualView();
+        if (e.button !== 0) return;
+        const node = e.target.closest(".node");
+        this.tap = !this.activePointers.size && node
+          ? {id:e.pointerId, square:Number(node.dataset.id), x:e.clientX, y:e.clientY} : null;
+        if (!this.tap) this.manualView();
         this.viewportEl.setPointerCapture(e.pointerId);
         this.activePointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
 
@@ -660,6 +662,12 @@ for(const seg of segs){
       this.viewportEl.addEventListener("pointermove", (e) => {
         if(!this.activePointers.has(e.pointerId)) return;
         this.activePointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+
+        if (this.tap) {
+          if (Math.hypot(e.clientX-this.tap.x,e.clientY-this.tap.y) < 8) return;
+          this.tap = null;
+          this.manualView();
+        }
 
         // Pinch
         if(this.activePointers.size === 2 && this.pinch){
@@ -700,7 +708,13 @@ for(const seg of segs){
       });
 
       const endPointer = (e) => {
+        const tap = this.tap;
+        this.tap = null;
         this.activePointers.delete(e.pointerId);
+        if (tap && tap.id === e.pointerId && e.type === "pointerup" &&
+            Math.hypot(e.clientX-tap.x,e.clientY-tap.y) < 8) {
+          this.onNodeClick?.(tap.square);
+        }
         if(this.activePointers.size < 2){
           this.pinch = null;
         }

@@ -265,7 +265,7 @@ const HUMAN_NAMES = ["Doria", "Fieschi", "Spinola", "Grimaldi"];
     if (!board) board = new window.GOG_Board({
     viewportEl: $("#viewport"),
     boardEl: $("#board"),
-    onNodeClick: (id) => showSquare(id, {focus:true}),
+    onNodeClick: previewCard,
     onLandmarkClick: (lm) => showLandmark(lm),
   });
 
@@ -613,6 +613,56 @@ async function applySquareEffect(player, decision){
       img.src = url;
     });
   }
+
+// Lettura indipendente dagli effetti e dalle decisioni del turno.
+const reader = $("#cardReader");
+const flip = $("#readerFlip");
+let reading = 0;
+
+function turnPage(back){
+  flip.classList.toggle("is-flipped", back);
+  flip.setAttribute("aria-pressed", String(back));
+  flip.querySelector(".tile-front").setAttribute("aria-hidden", String(back));
+  flip.querySelector(".tile-back").setAttribute("aria-hidden", String(!back));
+}
+function readCard(id){
+  const card = getSquare(id);
+  if (!card) return;
+  reading = id;
+  const title = id + ". " + card.title;
+  flip.classList.add("changing-card");
+  turnPage(false);
+  $("#readerImage").src = card.tile;
+  $("#readerImage").alt = title;
+  $("#readerCaption").textContent = title;
+  flip.querySelector(".tile-back-title").textContent = title;
+  flip.querySelector(".tile-back-text").textContent = card.story || card.text || "Descrizione in arrivo.";
+  flip.querySelector(".tile-back-scroll").scrollTop = 0;
+  $("#readerPrev").disabled = id <= 0;
+  $("#readerNext").disabled = id >= state.total;
+  void flip.offsetWidth;
+  flip.classList.remove("changing-card");
+}
+function previewCard(id){
+  if (inMenu() || finished || state.rolling || UI.btnRoll.disabled ||
+      state.players[state.current]?.isAI || reader.open || document.querySelector(".modal-open")) return;
+  readCard(id);
+  reader.showModal();
+}
+$("#readerPrev").addEventListener("click", () => readCard(reading - 1));
+$("#readerNext").addEventListener("click", () => readCard(reading + 1));
+$("#readerClose").addEventListener("click", () => reader.close());
+reader.addEventListener("click", event => {
+  if (event.target === reader) reader.close();
+});
+flip.addEventListener("click", () => turnPage(!flip.classList.contains("is-flipped")));
+reader.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") readCard(reading - 1);
+  else if (event.key === "ArrowRight") readCard(reading + 1);
+  else if (event.target === flip && (event.key === "Enter" || event.key === " ")) flip.click();
+  else return;
+  event.preventDefault();
+});
 
 async function showTileModal(square, player){
   if(!square || !square.tile) return {picked:"continue"};
