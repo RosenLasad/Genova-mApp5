@@ -30,8 +30,8 @@
     {"key":"rotta-di-genova","title":"Rotta di Genova","note":"Viaggia attraverso la storia di Genova","icon":"giochi/images/game-rotta.svg","href":"giochi/rotta-di-genova/index.html"},
     {"key":"spodesta","title":"Spodesta","note":"Sfida le grandi famiglie genovesi","icon":"giochi/images/game-spodesta.svg","href":"giochi/spodesta/index.html"},
     {"key":"memoia","title":"Memoia","note":"Allena la memoria e scopri Genova","icon":"giochi/images/game-memoia.svg","href":"giochi/memoia/index.html"},
-    {"key":"elenco","title":"Elenco","note":"Abbina immagini e nomi di Genova","icon":"giochi/images/game-elenco.svg","href":"giochi/elenco/index.html"},
-    {"key":"puzzle","title":"Puzzle","note":"Ricomponi le immagini di Genova","icon":"giochi/puzzle/assets/ui/puzzle-title.png","href":"giochi/puzzle/index.html"}
+    {"key":"elenco","title":"Ciappa e abbina","note":"Abbina immagini e nomi di Genova","icon":"giochi/images/game-elenco.svg","href":"giochi/elenco/index.html"},
+    {"key":"puzzle","title":"Puzzle","note":"Ricomponi le immagini di Genova","icon":"giochi/puzzle/assets/ui/puzzle-lanterna.png","href":"giochi/puzzle/index.html"}
   ];
 
   var EVENT_TAGS = [

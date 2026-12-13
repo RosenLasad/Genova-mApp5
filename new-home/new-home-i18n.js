@@ -9,7 +9,7 @@
     ["Sfida le grandi famiglie genovesi","Challenge the great Genoese families","Desafía a las grandes familias genovesas","Défiez les grandes familles génoises","تحدَّ العائلات الجنوية الكبرى","Бросьте вызов великим генуэзским семьям","挑战热那亚的名门望族","Sfida e grandi famigge zeneixi"],
     ["Memoia","Memoia","Memoia","Memoia","Memoia","Memoia","Memoia","Memoia"],
     ["Allena la memoria e scopri Genova","Train your memory and discover Genoa","Entrena la memoria y descubre Génova","Entraînez votre mémoire et découvrez Gênes","درّب ذاكرتك واكتشف جنوة","Тренируйте память и открывайте Геную","锻炼记忆力，探索热那亚","Allena a memöia e descòvri Zena"],
-    ["Elenco","Match the names","Asocia los nombres","Associez les noms","طابق الأسماء","Сопоставьте названия","名称配对","Elenco"],
+    ["Ciappa e abbina","Match the names","Asocia los nombres","Associez les noms","طابق الأسماء","Сопоставьте названия","名称配对","Ciappa e abbina"],
     ["Abbina immagini e nomi di Genova","Match pictures and names from Genoa","Asocia imágenes y nombres de Génova","Associez les images et les noms de Gênes","طابق صور جنوة مع أسمائها","Сопоставьте изображения и названия Генуи","配对热那亚的图片与名称","Abbina e immagini e i nommi de Zena"],
     ["Puzzle","Puzzle","Puzle","Puzzle","أحجية الصور","Пазл","拼图","Puzzle"],
     ["Ricomponi le immagini di Genova","Piece together pictures of Genoa","Reconstruye las imágenes de Génova","Reconstituez les images de Gênes","أعد تركيب صور جنوة","Соберите изображения Генуи","拼出热那亚的图像","Ricomponni e immagini de Zena"],
