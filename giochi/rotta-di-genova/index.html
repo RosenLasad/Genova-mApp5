@@ -17,8 +17,9 @@
       display:block; width:40px; height:40px; border-radius:50%; background:white;
     }
   </style>
+<link rel="stylesheet" href="css/menu.css?v=1">
 </head>
-<body>
+<body class="in-menu">
   <header class="topbar">
     <div class="title-row">
       <div class="header-title" aria-label="Titolo gioco">
@@ -39,7 +40,7 @@
    aria-label="Torna ai Giochi di Genova mApp"><img src="../images/torna-ai-giochi.png" alt="" width="40" height="40"></a>
 
 <div class="controls-left">
-          <button id="btnNew" class="btn btn-secondary toolbtn" aria-label="Nuova partita" title="Nuova partita">
+          <button id="btnNew" class="btn btn-secondary toolbtn" aria-label="Menu principale" title="Menu principale">
             <img class="toolbtn-ico" src="assetes/ui/refresh.svg" alt="" aria-hidden="true">
           </button>
 
@@ -119,62 +120,44 @@
     </aside>
   </main>
 
-  <!-- Modal setup giocatori -->
-  <div id="setupModal" class="modal modal-open" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <div class="modal-title">Nuova partita</div>
-      <div class="modal-body">
-<label class="field">
-  <span>Scegli pedina (Giocatore 1)</span>
+<main id="rdMenu" aria-label="Menu principale di Rotta di Genova">
+  <header>
+    <a data-games-return href="../../index.html?home=giochi" aria-label="Torna ai Giochi di Genova mApp"><img src="assetes/ui/back.png" width="40" height="40" alt=""></a>
+    <img class="rd-logo" src="assetes/ui/rotta-di-genova.svg" alt="Rotta di Genova">
+    <button id="rdGuide" type="button" aria-label="Guida e istruzioni" title="Guida e istruzioni"><img src="../memoia/assets/ui/icon_settings.png" alt=""></button>
+  </header>
+  <div class="rd-card">
+<fieldset id="pawnChoice"><legend>Scegli la tua pedina</legend><div class="rd-options"><button type="button" value="0" aria-pressed="true"><img src="assetes/pedine/doria.svg" alt="">Doria</button>
+<button type="button" value="1" aria-pressed="false"><img src="assetes/pedine/fieschi.svg" alt="">Fieschi</button>
+<button type="button" value="2" aria-pressed="false"><img src="assetes/pedine/spinola.svg" alt="">Spinola</button>
+<button type="button" value="3" aria-pressed="false"><img src="assetes/pedine/grimaldi.svg" alt="">Grimaldi</button>
+</div></fieldset>
+<fieldset id="rdMode"><legend>Modalità</legend><div class="rd-options"><button type="button" value="human" aria-pressed="true">Gioca umani</button>
+<button type="button" value="pc" aria-pressed="false">Gioca contro il PC</button>
+</div></fieldset>
+<fieldset id="playerCount"><legend>Giocatori</legend><div class="rd-options"><button type="button" value="1" aria-pressed="false">1</button>
+<button type="button" value="2" aria-pressed="true">2</button>
+<button type="button" value="3" aria-pressed="false">3</button>
+<button type="button" value="4" aria-pressed="false">4</button>
+</div></fieldset>
+<fieldset id="totalSquares"><legend>Lunghezza percorso</legend><div class="rd-options"><button type="button" value="63" aria-pressed="false">63 caselle</button>
+<button type="button" value="70" aria-pressed="false">70 caselle</button>
+<button type="button" value="80" aria-pressed="true">80 caselle</button>
+</div></fieldset>
 
-  <div class="pawn-picker">
-    <img id="pawnPreview" class="pawn-preview" src="" alt="" />
-    <select id="pawnChoice">
-      <option value="0" selected>Doria</option>
-      <option value="1">Fieschi</option>
-      <option value="2">Spinola</option>
-      <option value="3">Grimaldi</option>
-    </select>
-  </div>
-</label>
-
-        <label class="field">
-          <span>Giocatori (1–4)</span>
-          <select id="playerCount">
-            <option value="1">1</option>
-            <option value="2" selected>2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-          </select>
-        </label>
-
-        <label class="field">
-          <span>Lunghezza percorso (caselle)</span>
-          <select id="totalSquares">
-            <option value="63">63</option>
-            <option value="70">70</option>
-            <option value="80" selected>80</option>
-          </select>
-        </label>
-
-        <label class="field">
-          <span>Monete iniziali</span>
-          <input id="startCoins" type="number" min="0" max="999" value="0" />
-        </label>
-
-        <div class="modal-note">
-          Il percorso da 80 caselle è su tutto il tabellone. I percorsi da 63 e 70 caselle partono rispettivamente dalle caselle 11 e 18.
-        </div>
-      </div>
-      <div class="modal-actions">
-        <button id="btnStartAI" class="btn btn-secondary">Gioca contro il PC</button>
-        <button id="btnStart" class="btn btn-primary">Gioca (umani)</button>
-      </div>
+    <div class="rd-money"><label for="startCoins">Monete iniziali</label>
+      <div><button id="rdLess" type="button" aria-label="Togli una moneta">−</button>
+      <input id="startCoins" type="number" inputmode="numeric" min="0" max="999" value="0">
+      <button id="rdMore" type="button" aria-label="Aggiungi una moneta">+</button></div>
+    </div>
+    <div class="rd-actions">
+      <button id="btnStart" type="button">Nuova partita</button>
+      <button id="rdResume" type="button" hidden>Continua partita</button>
     </div>
   </div>
+</main>
 
-  <!-- Modal quiz -->
-  <div id="quizModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+<div id="quizModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="modal-card">
       <div class="modal-title" id="quizTitle">Quiz</div>
       <div class="modal-body">
@@ -240,6 +223,6 @@
   <script defer src="data/choices.js"></script>
   <script defer src="data/quiz.js"></script>
   <script defer src="js/board.js"></script>
-  <script defer src="js/game.js"></script>
+  <script defer src="js/game.js?v=menu1"></script>
 </body>
 </html>

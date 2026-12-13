@@ -14,9 +14,10 @@
     squareBody: $("#squareBody"),
     logTitle: $("#logTitle"),
 
-    setupModal: $("#setupModal"),
+    menu: $("#rdMenu"),
+    resume: $("#rdResume"),
     btnStart: $("#btnStart"),
-    btnStartAI: $("#btnStartAI"),
+    mode: $("#rdMode"),
     playerCount: $("#playerCount"),
     pawnChoice: $("#pawnChoice"),
     totalSquares: $("#totalSquares"),
@@ -129,12 +130,13 @@ if(UI.helpModal){
 }
 
 // ===== Salvataggio/Caricamento (localStorage) =====
+let finished = false, autoTimer, memorySave = null;
 const SAVE_KEY = "rotta-di-genova.save.v1";
 let _saveTimer = null;
 
 function scheduleSave(){
   clearTimeout(_saveTimer);
-  _saveTimer = setTimeout(saveGame, 150);
+  if (!finished && !inMenu()) _saveTimer = setTimeout(saveGame, 150);
 }
 
 function exportSave(){
@@ -164,9 +166,11 @@ function exportSave(){
 }
 
 function saveGame(){
+  if (finished || inMenu()) return;
   try{
     const payload = exportSave();
     if(!payload) return;
+    memorySave = JSON.parse(JSON.stringify(payload.data));
     localStorage.setItem(SAVE_KEY, JSON.stringify(payload));
   }catch(err){
     // Se localStorage non è disponibile (rare), pazienza: il gioco continua.
@@ -174,16 +178,22 @@ function saveGame(){
 }
 
 function clearSavedGame(){
+  finished = true;
+  clearTimeout(_saveTimer);
+  memorySave = null;
   try{ localStorage.removeItem(SAVE_KEY); }catch(e){}
 }
 
 function getSavedGame(){
+  if (finished) return null;
+  if (memorySave) return memorySave;
   try{
     const raw = localStorage.getItem(SAVE_KEY);
     if(!raw) return null;
     const obj = JSON.parse(raw);
     if(!obj || obj.v !== 1 || !obj.data) return null;
     if(!obj.data.players || !Array.isArray(obj.data.players) || obj.data.players.length === 0) return null;
+    if (obj.data.players.length > 4 || obj.data.players.some(p => !p || !Number.isFinite(+p.pos) || +p.pos >= END_SQUARE)) return null;
     return obj.data;
   }catch(err){
     return null;
@@ -250,12 +260,16 @@ const HUMAN_NAMES = ["Doria", "Fieschi", "Spinola", "Grimaldi"];
   }
 
 
-  const board = new window.GOG_Board({
+  let board;
+  function ensureBoard(){
+    if (!board) board = new window.GOG_Board({
     viewportEl: $("#viewport"),
     boardEl: $("#board"),
     onNodeClick: (id) => showSquare(id, {focus:true}),
     onLandmarkClick: (lm) => showLandmark(lm),
   });
+
+  }
 
   const LOG_MAX = 200; // cambia numero se vuoi (150, 300, ecc.)
 let _logOpen = true;
@@ -360,40 +374,93 @@ function updateTurnButtonIcon(){
   img.alt = `Pedina ${playerName(p)}`;
 }
 
-function updatePawnPreview(){
-  const sel = document.getElementById("pawnChoice");
-  const img = document.getElementById("pawnPreview");
-  if(!sel || !img) return;
+function inMenu(){ return document.body.classList.contains("in-menu"); }
 
-  const idx = Math.max(0, Math.min(ICONS.length - 1, Number(sel.value) || 0));
-  img.src = ICONS[idx];
-  img.alt = "Pedina: " + (sel.options[idx]?.textContent || "");
+function selectOption(group, value){
+  group.value = String(value);
+  for (const btn of group.querySelectorAll("button")){
+    btn.setAttribute("aria-pressed", String(btn.value === group.value));
+  }
 }
 
-// inizializza preview quando si apre la pagina
-updatePawnPreview();
+function bindOptions(group, initial, changed){
+  selectOption(group, initial);
+  for (const btn of group.querySelectorAll("button")){
+    btn.addEventListener("click", () => {
+      if (group.value === btn.value) return;
+      selectOption(group, btn.value);
+      changed?.(btn.value);
+    });
+  }
+}
+let humanCount = "2";
+bindOptions(UI.pawnChoice, 0);
+bindOptions(UI.totalSquares, 80);
+bindOptions(UI.playerCount, humanCount, value => { humanCount = value; });
+bindOptions(UI.mode, "human", value => {
+  const pc = value === "pc";
+  selectOption(UI.playerCount, pc ? 2 : humanCount);
+  UI.playerCount.disabled = pc;
+  UI.playerCount.querySelector("legend").textContent = pc ? "Giocatori (tu e il PC)" : "Giocatori";
+});
+function coins(delta = 0){
+  const n = Math.trunc(Number(UI.startCoins.value) || 0);
+  UI.startCoins.value = String(Math.max(0, Math.min(999, n + delta)));
+}
+$("#rdLess").addEventListener("click", () => coins(-1));
+$("#rdMore").addEventListener("click", () => coins(1));
+UI.startCoins.addEventListener("change", () => coins());
+$("#rdGuide").addEventListener("click", openHelp);
 
-// aggiorna quando cambi selezione
-const pawnSel = document.getElementById("pawnChoice");
-if(pawnSel){
-  pawnSel.addEventListener("change", updatePawnPreview);
+function refreshMenu(){
+  const saved = getSavedGame();
+  UI.resume.hidden = !saved;
+  UI.menu.classList.toggle("has-save", !!saved);
+}
+function showMenu(){
+  clearTimeout(autoTimer);
+  clearTimeout(_saveTimer);
+  closeTurnMenu();
+  document.body.classList.add("in-menu");
+  refreshMenu();
+  setRollEnabled(false);
+  window.scrollTo(0,0);
+}
+async function launch(resume){
+  if (!inMenu()) return;
+  const saved = getSavedGame();
+  if (resume && !saved) return refreshMenu();
+  if (!resume && saved && !confirm("Vuoi iniziare una nuova partita? La partita salvata verrà sostituita.")) return;
+  coins();
+  finished = false;
+  document.body.classList.remove("in-menu");
+  window.scrollTo(0,0);
+  try {
+    ensureBoard();
+    if (resume) await resumeGameFromSave(saved);
+    else await startGame({vsAI:UI.mode.value === "pc"});
+    saveGame();
+    UI.btnRoll.focus({preventScroll:true});
+  } catch (error) {
+    console.error(error);
+    showMenu();
+    alert("Impossibile aprire il tabellone. Riprova.");
+  }
 }
 
-
-
-  
   function maybeAutoPlay(){
     const p = state.players[state.current];
     if(!p || !p.isAI) return;
     // Se un modal è aperto, non forziamo il turno (evita collisioni).
-    if(UI.setupModal?.classList.contains("modal-open")) return;
+    if(inMenu() || finished) return;
     if(UI.quizModal?.classList.contains("modal-open")) return;
     if(UI.tileModal?.classList.contains("modal-open")) return;
 
     if(state.rolling) return;
     setRollEnabled(false);
     // un filo di delay per sembrare "umano" (ridicolo ma utile)
-    setTimeout(() => {
+    autoTimer = setTimeout(() => {
+      if (inMenu() || finished) return;
       // ricontrollo rapido
       if(state.players[state.current]?.isAI && !state.rolling){
         takeTurn();
@@ -737,7 +804,7 @@ async function showTileModal(square, player){
   }
 
   async function takeTurn(){
-    if(state.rolling) return;
+    if(inMenu() || finished || state.rolling) return;
     state.rolling = true;
     setRollEnabled(false);
 
@@ -915,7 +982,8 @@ icon: ICONS[iconIndex],
   async function startGame(opts = {}){
     const vsAI = !!opts.vsAI;
     const count = vsAI ? 2 : parseInt(UI.playerCount.value, 10);
-    if(vsAI) UI.playerCount.value = "2";
+    state.logLines = [];
+    state.quizUsed = {};
     const pathLen = parseInt(UI.totalSquares.value, 10); // 63 / 70 / 80
     const pawnIndexRaw = UI.pawnChoice?.value ?? "0";
     let pawnIndex = parseInt(pawnIndexRaw, 10);
@@ -953,7 +1021,7 @@ icon: ICONS[iconIndex],
     updateTopBar();
     log(vsAI ? `Partita avviata: 1 vs PC • percorso ${pathLen} (partenza ${startSquare}) • ARRIVO ${END_SQUARE} • ${startCoins} monete iniziali.` : `Partita avviata: ${count} giocatori • percorso ${pathLen} (partenza ${startSquare}) • ARRIVO ${END_SQUARE} • ${startCoins} monete iniziali.`);
     setRollEnabled(true);
-    closeModal(UI.setupModal);
+    
     maybeAutoPlay();
   }
 
@@ -1004,9 +1072,10 @@ async function resumeGameFromSave(saved){
 
   updateTopBar();
   setRollEnabled(true);
-  closeModal(UI.setupModal);
+  
 
   log("Partita ripresa da salvataggio.");
+  maybeAutoPlay();
 }
 
 
@@ -1051,6 +1120,7 @@ function applyChoiceOverrides(squares){
 // quindi se non ricentri, il tabellone può finire fuori schermo.
 let _resizeTimer = null;
 function _recenterBoard(){
+  if (inMenu() || !board) return;
   try{
     const hasPlayers = Array.isArray(state.players) && state.players.length > 0;
     const pos = hasPlayers ? (state.players[state.current]?.pos ?? 0) : 0;
@@ -1205,10 +1275,17 @@ function renderTurnMenu(){
 
 
   UI.btnRoll.addEventListener("click", takeTurn);
-  UI.btnNew.addEventListener("click", () => { openModal(UI.setupModal); });
-  UI.btnStart.addEventListener("click", () => startGame({vsAI:false}));
-  UI.btnStartAI?.addEventListener("click", () => startGame({vsAI:true}));
-UI.btnZoomIn?.addEventListener("click", () => board.zoomBy(1.12));
+  UI.btnNew.addEventListener("click", () => {
+    if (state.rolling) return alert("Completa il turno prima di tornare al menu.");
+    if (!finished && !confirm("Tornare al menu principale? Potrai continuare la partita più tardi.")) return;
+    saveGame();
+    showMenu();
+  });
+  UI.btnStart.addEventListener("click", () => launch(false));
+  UI.resume.addEventListener("click", () => launch(true));
+  window.addEventListener("pageshow", () => { if (inMenu()) refreshMenu(); });
+  window.addEventListener("pagehide", () => { if (!state.rolling) saveGame(); });
+  UI.btnZoomIn?.addEventListener("click", () => board.zoomBy(1.12));
 UI.btnZoomOut?.addEventListener("click", () => board.zoomBy(0.89));
   UI.btnFit?.addEventListener("click", () => board.fitToView({ duration: 260, padding: 22, zoomOut: 0.80 }));
 
@@ -1228,13 +1305,5 @@ UI.logTitle?.addEventListener("keydown", (ev) => {
   }
 });
 
-const saved = getSavedGame();
-if(saved){
-  resumeGameFromSave(saved);
-}else{
-  openModal(UI.setupModal);
-  setRollEnabled(false);
-}
-
-
+showMenu();
 })();

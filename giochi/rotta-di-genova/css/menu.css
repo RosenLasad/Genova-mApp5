@@ -1,0 +1,74 @@
+body.in-menu {
+  height:auto;
+  background:radial-gradient(ellipse at 50% 32%,#203956,#0b1727 72%);
+}
+body.in-menu > .topbar, body.in-menu > .layout,
+body:not(.in-menu) #rdMenu, #rdMenu [hidden] {display:none}
+#rdMenu {
+  --gold:#f3ce86;
+  --side:56px;
+  min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  gap:14px;padding:22px 16px 18px;
+}
+#rdMenu header {
+  display:grid;grid-template-columns:var(--side) minmax(0,1fr) var(--side);
+  gap:12px;align-items:center;width:min(720px,100%);min-height:92px;
+}
+.rd-logo {width:min(560px,100%);justify-self:center;filter:drop-shadow(0 6px 12px #0005)}
+#rdMenu a img {border-radius:50%;background:white}
+#rdMenu button, #rdMenu input {
+  font:inherit;font-weight:650;font-size:15px;min-width:0;
+  color:#f6f7fc;background:#ffffff0b;border:1px solid #ffffff2b;
+  border-radius:12px;min-height:44px;padding:6px;cursor:pointer;touch-action:manipulation;
+}
+#rdMenu :focus-visible {outline:3px solid #8bdcff;outline-offset:2px}
+#rdMenu #rdGuide {width:var(--side);height:var(--side);border-radius:16px;display:grid;place-items:center;padding:0}
+#rdGuide img {width:28px;height:28px}
+.rd-card {
+  width:min(560px,100%);padding:clamp(14px,3vw,24px);
+  display:grid;gap:16px;grid-template-columns:minmax(0,1fr);
+  border-radius:22px;border:1px solid #dcb57185;
+  background:#101f32ed;box-shadow:0 16px 48px #0005;
+}
+#rdMenu fieldset {border:0;padding:0;margin:0;min-width:0}
+#rdMenu legend,.rd-money label {font-size:15px;font-weight:650;padding:0;color:#f4e3c4}
+#rdMenu legend {margin-bottom:8px}
+.rd-options,.rd-actions,.rd-money,.rd-money div {display:flex;gap:8px}
+#rdMenu .rd-options button,.rd-actions button {flex:1}
+#rdMenu button[aria-pressed=true] {
+  border-color:var(--gold);color:var(--gold);background:#f9c66118;
+  box-shadow:inset 0 0 0 1px #edc98155;
+}
+#rdMenu button:disabled:not([aria-pressed=true]) {opacity:.42;cursor:default}
+#pawnChoice img {display:block;margin:2px auto 5px;width:100%;height:clamp(44px,7vh,68px);object-fit:contain}
+.rd-money {align-items:center;justify-content:space-between}
+#rdMenu .rd-money button {width:44px;font-size:22px}
+#rdMenu input {width:62px;text-align:center;appearance:textfield;cursor:text}
+#rdMenu input::-webkit-inner-spin-button,#rdMenu input::-webkit-outer-spin-button {appearance:none}
+.rd-actions {padding-top:16px;border-top:1px solid #ffffff20}
+#rdMenu .rd-actions button {min-height:50px;font-weight:750}
+#rdMenu #btnStart,#rdMenu #rdResume {background:linear-gradient(#ffe1a0,#e7b961);color:#182236;border-color:#f8d590}
+#rdMenu.has-save #btnStart {background:transparent;color:var(--gold)}
+@media(hover:hover){#rdMenu button:enabled:hover {filter:brightness(1.15);border-color:var(--gold)}}
+@media(max-width:640px){
+  #rdMenu {--side:48px;gap:12px;padding:18px 12px 16px}
+  #rdMenu header {min-height:74px;gap:10px}
+  #rdGuide img {width:36px;height:36px}
+  .rd-card {gap:13px}
+  #rdMenu button {font-size:14px;padding:5px 2px}
+  .rd-options,.rd-money div {gap:5px}
+}
+@media(max-width:370px){
+  #rdMenu button {font-size:12px}
+  .rd-card {padding:10px}
+  #rdMenu input {width:48px}
+}
+@media(max-height:740px){
+  #rdMenu {padding-block:10px;gap:8px}
+  .rd-logo {max-height:92px;object-fit:contain}
+  .rd-card {gap:10px;padding-block:12px}
+  #rdMenu legend {margin-bottom:5px}
+  .rd-actions {padding-top:10px}
+}
+body.in-menu #helpModal .modal-card {max-height:calc(100dvh - 32px);overflow:auto}
