@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Puzzle | Genova mApp</title>
   <link rel="stylesheet" href="style.css" />
+<style>
+    a[data-games-return] {
+      display:inline-flex; align-items:center; justify-content:center;
+      width:44px; height:44px; flex:0 0 44px; padding:0; border:0;
+      background:transparent; box-shadow:none;
+    }
+    img[src="../images/torna-ai-giochi.png"] {
+      display:block; width:40px; height:40px; border-radius:50%; background:white;
+    }
+  </style>
 </head>
 <body>
 
@@ -12,12 +22,10 @@
   <header class="menu-topbar" aria-label="Barra superiore">
     <a
       class="icon-btn menu-icon-btn"
-      href="../../index.html?home=giochi"
+      data-games-return href="../../index.html?home=giochi"
       title="Torna ai Giochi di Genova mApp"
       aria-label="Torna ai Giochi di Genova mApp"
-    >
-      <img src="../images/menu-giochi.svg" alt="" class="menu-icon-img" />
-    </a>
+    ><img src="../images/torna-ai-giochi.png" alt="" width="40" height="40"></a>
 
     <div class="menu-logo-wrap" aria-label="Titolo del gioco">
       <img

@@ -7,6 +7,16 @@
   <link rel="stylesheet" href="css/style.css" />
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#151925">
+<style>
+    a[data-games-return] {
+      display:inline-flex; align-items:center; justify-content:center;
+      width:44px; height:44px; flex:0 0 44px; padding:0; border:0;
+      background:transparent; box-shadow:none;
+    }
+    img[src="../images/torna-ai-giochi.png"] {
+      display:block; width:40px; height:40px; border-radius:50%; background:white;
+    }
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -24,11 +34,9 @@
         
 <a id="btnBackToMenu"
    class="btn btn-secondary"
-   href="../../index.html?home=giochi"
+   data-games-return href="../../index.html?home=giochi"
    title="Torna ai Giochi di Genova mApp"
-   aria-label="Torna ai Giochi di Genova mApp">
-  ⟵
-</a>
+   aria-label="Torna ai Giochi di Genova mApp"><img src="../images/torna-ai-giochi.png" alt="" width="40" height="40"></a>
 
 <div class="controls-left">
           <button id="btnNew" class="btn btn-secondary toolbtn" aria-label="Nuova partita" title="Nuova partita">
