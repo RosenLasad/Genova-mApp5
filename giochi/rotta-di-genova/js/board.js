@@ -6,7 +6,6 @@
   class Board {
     constructor({viewportEl, boardEl, onNodeClick, onLandmarkClick}){
       this.viewportEl = viewportEl;
-      this.smallScreen = window.matchMedia("(max-width: 980px)");
       this.panel = document.querySelector(".layout > .panel");
       this.boardEl = boardEl;
       this.onNodeClick = onNodeClick;
@@ -441,19 +440,18 @@ for(const seg of segs){
     }
 
 
-    get compact(){ return this.smallScreen.matches; }
 
     // Il tabellone occupa tutta la finestra, ma il punto di interesse
     // va centrato nello spazio libero sopra le schede.
     freeHeight(){
       const h = this.viewportEl.clientHeight;
-      if (!this.compact || !this.panel) return h;
+      if (!this.panel) return h;
       const top = this.viewportEl.getBoundingClientRect().top + this.viewportEl.clientTop;
       return clamp(this.panel.getBoundingClientRect().top - top, 0, h);
     }
 
     adjustForPanel(){
-      if (!this.compact || !this.anchor || this.animating) return;
+      if (!this.anchor || this.animating) return;
       this.ty = this.freeHeight()/2 - this.anchor.y * this.scale;
       this._applyTransform();
     }
@@ -483,7 +481,7 @@ for(const seg of segs){
       const bh = this.boardEl.offsetHeight;
 
       // Con il bordo inferiore bloccato, lascia spazio alla pedina sopra i pannelli.
-      const bottomSpace = this.compact ? vh - this.freeHeight() + 42 : 0;
+      const bottomSpace = vh - this.freeHeight() + 42;
       const visibleScale = bottomSpace / Math.max(1, bh * (1 - yPct));
       const targetScale = this.limitScale(Math.max(scale, visibleScale));
 

@@ -448,7 +448,7 @@ async function launch(resume){
   try {
     setLogOpen(false);
     ensureBoard();
-    setDetailsOpen(!board.compact);
+    setDetailsOpen(false);
     if (resume) await resumeGameFromSave(saved);
     else await startGame({vsAI:UI.mode.value === "pc"});
     saveGame();
@@ -862,11 +862,9 @@ async function showTileModal(square, player){
 
   function nextPlayer(){
     state.current = (state.current + 1) % state.players.length;
-    if (board.compact){
-      const pos = state.players[state.current].pos;
-      showSquare(pos);
-      board.focusOnSquare(pos, {scale:board.scale, duration:360});
-    }
+    const pos = state.players[state.current].pos;
+    showSquare(pos);
+    board.focusOnSquare(pos, {scale:board.scale, duration:360});
     updateTopBar();
   }
 
@@ -1186,18 +1184,7 @@ function applyChoiceOverrides(squares){
 let _resizeTimer = null;
 function _recenterBoard(){
   if (inMenu() || !board) return;
-  if (board.compact || board.fitted) return board.refreshView();
-  try{
-    const hasPlayers = Array.isArray(state.players) && state.players.length > 0;
-    const pos = hasPlayers ? (state.players[state.current]?.pos ?? 0) : 0;
-
-    // su schermi piccoli un pelo meno zoom aiuta
-    const isSmall = window.innerWidth <= 520;
-    const scale = isSmall ? 1.35 : 1.55;
-
-    // durata minima (evita edge-case con duration=0)
-    board.focusOnSquare(pos, { scale, duration: 1 });
-  }catch(_e){}
+  board.refreshView();
 }
 
 window.addEventListener("resize", () => {
