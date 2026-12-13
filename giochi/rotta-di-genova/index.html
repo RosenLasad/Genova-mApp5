@@ -17,8 +17,8 @@
       display:block; width:40px; height:40px; border-radius:50%; background:white;
     }
   </style>
-<link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/tavola.css?v=3">
+<link rel="stylesheet" href="css/menu.css?v=2">
+<link rel="stylesheet" href="css/tavola.css?v=4">
 </head>
 <body class="in-menu">
   <header class="topbar">
@@ -135,8 +135,8 @@
 <button type="button" value="2" aria-pressed="false"><img src="assetes/pedine/spinola.svg" alt="">Spinola</button>
 <button type="button" value="3" aria-pressed="false"><img src="assetes/pedine/grimaldi.svg" alt="">Grimaldi</button>
 </div></fieldset>
-<fieldset id="rdMode"><legend>Modalità</legend><div class="rd-options"><button type="button" value="human" aria-pressed="true">Gioca umani</button>
-<button type="button" value="pc" aria-pressed="false">Gioca contro il PC</button>
+<fieldset id="rdMode"><legend>Modalità</legend><div class="rd-options"><button type="button" value="pc" aria-pressed="true">Gioca contro il PC</button>
+<button type="button" value="human" aria-pressed="false">Gioca umani</button>
 </div></fieldset>
 <fieldset id="playerCount"><legend>Giocatori</legend><div class="rd-options"><button type="button" value="1" aria-pressed="false">1</button>
 <button type="button" value="2" aria-pressed="true">2</button>
@@ -148,9 +148,9 @@
 <button type="button" value="80" aria-pressed="true">80 caselle</button>
 </div></fieldset>
 
-    <div class="rd-money"><label for="startCoins">Monete iniziali</label>
+    <div class="rd-money"><button type="button" id="coinGuide" aria-haspopup="dialog" aria-label="Monete iniziali, apri la guida">Monete iniziali</button>
       <div><button id="rdLess" type="button" aria-label="Togli una moneta">−</button>
-      <input id="startCoins" type="number" inputmode="numeric" min="0" max="999" value="0">
+      <input id="startCoins" aria-label="Monete iniziali per giocatore" type="number" inputmode="numeric" min="0" max="999" value="0">
       <button id="rdMore" type="button" aria-label="Aggiungi una moneta">+</button></div>
     </div>
     <div class="rd-actions">
@@ -234,7 +234,7 @@
 <iframe
   id="helpFrame"
   class="help-frame"
-  src="istruzioni/istruzioni.html"
+  src="istruzioni/istruzioni.html?v=2"
   title="Istruzioni Rotta di Genova"
 ></iframe>
     </div>
@@ -249,7 +249,7 @@
   <script defer src="data/squares.js"></script>  
   <script defer src="data/choices.js"></script>
   <script defer src="data/quiz.js"></script>
-  <script defer src="js/board.js?v=carte1"></script>
-  <script defer src="js/game.js?v=carte1"></script>
+  <script defer src="js/board.js?v=bordi1"></script>
+  <script defer src="js/game.js?v=bordi1"></script>
 </body>
 </html>

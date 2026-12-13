@@ -77,12 +77,13 @@ btnFit: $("#btnFit"),
   quizUsed: {},
 };
 
-function openHelp(){
+function openHelp(section){
   if(!UI.helpModal) return;
 
   // Prefer iframe loading: works even when index.html is opened via file://
   // If the iframe isn't present but there's a helpBody div, we inject it.
-  const url = "istruzioni/istruzioni.html";
+  const coinsHelp = section === "monete";
+  const url = "istruzioni/istruzioni.html?v=2" + (coinsHelp ? "#monete" : "");
 
   if(UI.helpFrame){
     // ensure correct src (and allow updates if you change the file)
@@ -103,6 +104,12 @@ function openHelp(){
   }
 
   openModal(UI.helpModal);
+  // Riposiziona anche se la guida era già aperta sullo stesso indirizzo.
+  try {
+    const doc = UI.helpFrame.contentDocument;
+    if (coinsHelp) doc?.getElementById("monete")?.scrollIntoView();
+    else UI.helpFrame.contentWindow?.scrollTo(0,0);
+  } catch (_) { /* In file:// resta disponibile il collegamento all’ancora. */ }
 }
 
 if(UI.btnHelp){
@@ -397,12 +404,15 @@ let humanCount = "2";
 bindOptions(UI.pawnChoice, 0);
 bindOptions(UI.totalSquares, 80);
 bindOptions(UI.playerCount, humanCount, value => { humanCount = value; });
-bindOptions(UI.mode, "human", value => {
+function applyMode(value){
   const pc = value === "pc";
   selectOption(UI.playerCount, pc ? 2 : humanCount);
   UI.playerCount.disabled = pc;
   UI.playerCount.querySelector("legend").textContent = pc ? "Giocatori (tu e il PC)" : "Giocatori";
-});
+}
+bindOptions(UI.mode, "pc", applyMode);
+applyMode(UI.mode.value);
+$("#coinGuide").addEventListener("click", () => openHelp("monete"));
 function coins(delta = 0){
   const n = Math.trunc(Number(UI.startCoins.value) || 0);
   UI.startCoins.value = String(Math.max(0, Math.min(999, n + delta)));
@@ -1176,7 +1186,7 @@ function applyChoiceOverrides(squares){
 let _resizeTimer = null;
 function _recenterBoard(){
   if (inMenu() || !board) return;
-  if (board.compact) return board.refreshView();
+  if (board.compact || board.fitted) return board.refreshView();
   try{
     const hasPlayers = Array.isArray(state.players) && state.players.length > 0;
     const pos = hasPlayers ? (state.players[state.current]?.pos ?? 0) : 0;
@@ -1343,7 +1353,7 @@ function renderTurnMenu(){
   window.addEventListener("pagehide", () => { if (!state.rolling) saveGame(); });
   UI.btnZoomIn?.addEventListener("click", () => board.zoomBy(1.12));
 UI.btnZoomOut?.addEventListener("click", () => board.zoomBy(0.89));
-  UI.btnFit?.addEventListener("click", () => board.fitToView({ duration: 260, padding: 22, zoomOut: 0.80 }));
+  UI.btnFit?.addEventListener("click", () => board.fitToView({ duration: 260 }));
 
   bindTurnDropdown();
 const details = $("#squareDetails");
@@ -1357,6 +1367,13 @@ if (window.ResizeObserver) {
     if (!inMenu() && board) board.adjustForPanel();
   });
   panelObserver.observe($(".panel"));
+  const viewportObserver = new ResizeObserver(() => {
+    if (!inMenu() && board && !board.animating) {
+      if (board.fitted) board.fitToView({duration:1});
+      else board.setTransform({tx:board.tx, ty:board.ty, scale:board.scale});
+    }
+  });
+  viewportObserver.observe($("#viewport"));
 }
 UI.logTitle?.addEventListener("click", toggleLogOpen);
 UI.logTitle?.addEventListener("keydown", (ev) => {

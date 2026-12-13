@@ -72,3 +72,10 @@ body:not(.in-menu) #rdMenu, #rdMenu [hidden] {display:none}
   .rd-actions {padding-top:10px}
 }
 body.in-menu #helpModal .modal-card {max-height:calc(100dvh - 32px);overflow:auto}
+
+#rdMenu #coinGuide {
+  width:auto; padding:0; border:0; background:none; text-align:left;
+  color:#f4e3c4; font-size:15px; text-decoration:underline dotted;
+  text-underline-offset:4px;
+}
+#rdMenu #coinGuide:hover {color:var(--gold)}

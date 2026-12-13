@@ -482,7 +482,10 @@ for(const seg of segs){
       const bw = this.boardEl.offsetWidth;
       const bh = this.boardEl.offsetHeight;
 
-      const targetScale = clamp(scale, 0.4, 3.2);
+      // Con il bordo inferiore bloccato, lascia spazio alla pedina sopra i pannelli.
+      const bottomSpace = this.compact ? vh - this.freeHeight() + 42 : 0;
+      const visibleScale = bottomSpace / Math.max(1, bh * (1 - yPct));
+      const targetScale = this.limitScale(Math.max(scale, visibleScale));
 
       const xx = clamp(xPct, 0, 1) * bw;
       const yy = clamp(yPct, 0, 1) * bh;
@@ -513,7 +516,7 @@ for(const seg of segs){
       this.manualView();
       if (!center) this.anchor = anchor;
 
-      const newScale = clamp(this.scale * factor, this.compact ? Math.min(0.4,this.viewportEl.clientHeight/this.baseSize) : 0.4, 3.2);
+      const newScale = this.limitScale(this.scale * factor);
 
       // Zoom verso il centro scelto (zoom a cursore)
       const beforeX = (cx - this.tx) / this.scale;
@@ -530,29 +533,26 @@ for(const seg of segs){
       this._applyTransform();
     }
 
-    fitToView(opts = {}){
-      const {padding = 8, duration = 280, zoomOut = 1.0} = opts;
-      const vw = this.viewportEl.clientWidth;
-      const vh = this.viewportEl.clientHeight;
-      const bw = this.boardEl.offsetWidth;
-      const bh = this.boardEl.offsetHeight;
+    // La tavola deve coprire entrambi gli assi, anche dopo una rotazione.
+    minimumScale(){
+      const w = this.boardEl.offsetWidth || this.baseSize;
+      const h = this.boardEl.offsetHeight || this.baseSize;
+      return Math.max(this.viewportEl.clientWidth / w, this.viewportEl.clientHeight / h);
+    }
 
-      if(!vw || !vh || !bw || !bh){
-        this.setTransform({tx: 0, ty: 0, scale: 1});
-        return;
-      }
+    limitScale(scale){
+      const min = this.minimumScale();
+      return clamp(scale, min, Math.max(min, 3.2));
+    }
 
-      const pad = Math.max(0, padding);
-      const scaleX = (vw - pad * 2) / bw;
-      const scaleY = (vh - pad * 2) / bh;
-
+    fitToView({duration = 280} = {}){
+      const scale = this.minimumScale();
+      if (!scale) return;
       this.anchor = null;
       this.fitted = true;
-      const targetScale = this.compact ? vh / bh : clamp(Math.min(scaleX, scaleY) * zoomOut, 0.4, 3.2);
-      const targetTx = (vw - (bw * targetScale)) / 2;
-      const targetTy = (vh - (bh * targetScale)) / 2;
-
-      this._animateTransform({tx: targetTx, ty: targetTy, scale: targetScale}, duration);
+      const tx = (this.viewportEl.clientWidth - this.boardEl.offsetWidth * scale) / 2;
+      const ty = (this.viewportEl.clientHeight - this.boardEl.offsetHeight * scale) / 2;
+      this._animateTransform({tx,ty,scale}, duration);
     }
 
     setTransform({tx, ty, scale}){
@@ -563,38 +563,12 @@ for(const seg of segs){
     }
 
     _constrain(){
-      // Mantiene il tabellone dentro la viewport (stile “mappa”, con un po' di margine)
-      const margin = 90;
       const vw = this.viewportEl.clientWidth;
       const vh = this.viewportEl.clientHeight;
-      const bw = this.boardEl.offsetWidth * this.scale;
-      const bh = this.boardEl.offsetHeight * this.scale;
-
-      if(!vw || !vh) return;
-
-      if (this.compact) {
-        // Consentire anche alle caselle sul bordo di raggiungere il centro.
-        this.tx = clamp(this.tx, vw/2 - bw, vw/2);
-        const middle = this.freeHeight() / 2;
-        this.ty = clamp(this.ty, Math.min(0, middle - bh), Math.max(middle, (vh - bh) / 2));
-        return;
-      }
-      // Se il board è più piccolo, lo centro.
-      if(bw + margin * 2 <= vw){
-        this.tx = (vw - bw) / 2;
-      }else{
-        const minTx = vw - bw - margin;
-        const maxTx = margin;
-        this.tx = clamp(this.tx, minTx, maxTx);
-      }
-
-      if(bh + margin * 2 <= vh){
-        this.ty = (vh - bh) / 2;
-      }else{
-        const minTy = vh - bh - margin;
-        const maxTy = margin;
-        this.ty = clamp(this.ty, minTy, maxTy);
-      }
+      if (!vw || !vh) return;
+      this.scale = this.limitScale(this.scale);
+      this.tx = clamp(this.tx, vw - this.boardEl.offsetWidth * this.scale, 0);
+      this.ty = clamp(this.ty, vh - this.boardEl.offsetHeight * this.scale, 0);
     }
 
     _applyTransform(skipConstrain = false){
@@ -677,7 +651,7 @@ for(const seg of segs){
           const dist = Math.hypot(dx, dy);
 
           const factor = dist / Math.max(1, this.pinch.startDist);
-          const targetScale = clamp(this.pinch.startScale * factor, this.compact ? Math.min(0.4,this.viewportEl.clientHeight/this.baseSize) : 0.4, 3.2);
+          const targetScale = this.limitScale(this.pinch.startScale * factor);
 
           // Zoom verso il centro del pinch
           const cx = this.pinch.centerX;

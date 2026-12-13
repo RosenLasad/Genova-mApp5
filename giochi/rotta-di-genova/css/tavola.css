@@ -1,3 +1,4 @@
+.layout .board {left:0;top:0;border-radius:0}
 #squareTitle {
   appearance:none; padding:0; border:0; background:none; color:inherit;
   font-family:inherit; width:100%; text-align:left;
@@ -15,7 +16,6 @@
     position:relative; flex:1; min-height:0; height:auto;
     padding:0; display:block; isolation:isolate;
   }
-  .layout .board {left:0;top:0}
   .layout .board-wrap {position:absolute;inset:0;display:block;z-index:0}
   .layout .viewport {
     aspect-ratio:auto; width:100%;height:100%; margin:0;
