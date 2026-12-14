@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Memoia | Genova mApp</title>
-  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/style.css?v=stili1" />
 <style>
     a[data-games-return] {
       display:inline-flex; align-items:center; justify-content:center;
@@ -73,9 +73,9 @@
           </label>
         </div>
 
-        <div class="menu-row menu-row-inline">
-          <div class="menu-label">Stile carte</div>
-          <select id="selCardStyle" aria-label="Seleziona stile carte"></select>
+        <div class="menu-row">
+          <div class="menu-label" id="styleTitle">Stile carte</div>
+          <div id="styleChoices" role="radiogroup" aria-labelledby="styleTitle"></div>
         </div>
 
         <button id="btnStartRun" class="primary-btn" type="button">Inizia partita</button>
@@ -149,6 +149,6 @@
 
   <script src="./data/levels.js"></script>
   <script src="./data/card-styles.js"></script>
-  <script src="./js/game.js"></script>
+  <script src="./js/game.js?v=stili1"></script>
 </body>
 </html>

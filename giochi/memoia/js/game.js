@@ -51,7 +51,7 @@
     segBtns: [...document.querySelectorAll('.seg-btn')],
     btnStartRun: document.getElementById('btnStartRun'),
     chkTimerEnabled: document.getElementById('chkTimerEnabled'),
-    selCardStyle: document.getElementById('selCardStyle'),
+    styleChoices: document.getElementById('styleChoices'),
     btnMenuHelp: document.getElementById('btnMenuHelp'),
     btnNewRun: document.getElementById('btnNewRun'),
     btnHelp: document.getElementById('btnHelp'),
@@ -126,34 +126,28 @@
     return styles.find(style => style.id === styleId) || getDefaultCardStyle();
   }
 
-  function populateCardStyleSelect(){
-    if(!UI.selCardStyle) return;
-
-    const styles = getCardStyles();
-    UI.selCardStyle.innerHTML = '';
-
-    styles.forEach(style => {
-      const opt = document.createElement('option');
-      opt.value = style.id;
-      opt.textContent = style.label;
-      UI.selCardStyle.appendChild(opt);
-    });
-
-    const defaultStyle = getDefaultCardStyle();
-    UI.selCardStyle.value = defaultStyle.id;
+  function populateStyleChoices(){
+    const initial = getDefaultCardStyle();
+    UI.styleChoices.replaceChildren();
+    for(const style of getCardStyles()){
+      const label = document.createElement('label');
+      const radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'memoiaStyle';
+      radio.value = style.id;
+      radio.checked = style.id === initial.id;
+      const text = document.createElement('span');
+      text.textContent = style.label;
+      label.append(radio, text);
+      UI.styleChoices.appendChild(label);
+    }
   }
 
   function applySelectedCardStyle(){
-    const defaultStyle = getDefaultCardStyle();
-    const selectedId = UI.selCardStyle?.value || defaultStyle.id;
-    const selectedStyle = getCardStyleById(selectedId);
-
-    state.cardStyleId = selectedStyle.id;
-    state.cardStyleFolder = selectedStyle.folder;
-
-    if(UI.selCardStyle && UI.selCardStyle.value !== selectedStyle.id){
-      UI.selCardStyle.value = selectedStyle.id;
-    }
+    const choice = UI.styleChoices.querySelector('input:checked');
+    const style = getCardStyleById(choice?.value);
+    state.cardStyleId = style.id;
+    state.cardStyleFolder = style.folder;
   }
 
   function setDifficulty(diff){
@@ -658,7 +652,7 @@
     }
 
     state = makeInitialState();
-    populateCardStyleSelect();
+    populateStyleChoices();
     applySelectedCardStyle();
     setDifficulty(state.difficulty);
     showScreen('menu');
